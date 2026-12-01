@@ -104,6 +104,7 @@ class AuditControlPlaneTests(unittest.TestCase):
                 459447446,
                 460364260,
                 461094404,
+                465142662,
             },
         )
         for tag, item in packages.items():
@@ -122,7 +123,7 @@ class AuditControlPlaneTests(unittest.TestCase):
                 "fw-packages-dev-031", "fw-packages-stable-007",
                 "fw-packages-dev-032", "fw-packages-dev-033", "fw-packages-dev-034",
                 "fw-packages-dev-035", "fw-packages-dev-036", "fw-packages-dev-037",
-                "fw-packages-dev-038", "fw-packages-stable-008",
+                "fw-packages-dev-038", "fw-packages-stable-008", "fw-packages-stable-009",
             }:
                 self.assertIn("catalogProvenance", item["assets"])
                 self.assertNotIn("migrationProvenance", item["assets"])
@@ -200,6 +201,21 @@ class AuditControlPlaneTests(unittest.TestCase):
         self.assertEqual({key: asset["id"] for key, asset in target["assets"].items()}, {
             "manifest": 802180917, "archive": 802180946,
             "checksums": 802180880, "catalogProvenance": 802180853,
+        })
+
+    def test_stable009_binds_verified_catalog_to_exact_stable012(self) -> None:
+        contract = validate_targets(
+            json.loads((self.root / "contracts/protected-audit-targets.json").read_text())
+        )
+        target = next(item for item in contract["packages"] if item["releaseTag"] == "fw-packages-stable-009")
+        self.assertEqual(target["githubReleaseId"], 465142662)
+        self.assertEqual(target["tagCommit"], "32a2da1131fd728edb96b14e58fe12d79fa6904a")
+        self.assertEqual(target["manifestSourceCommit"], "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7")
+        self.assertEqual(target["manifestReleaseId"], "fb2892944fffd5fd2c140603d220dd69cb2b212d94ee630e057fa3124a1e9d46")
+        self.assertFalse(target["prerelease"])
+        self.assertEqual({key: asset["id"] for key, asset in target["assets"].items()}, {
+            "manifest": 818503704, "archive": 818503776,
+            "checksums": 818503614, "catalogProvenance": 818503552,
         })
 
     def test_target_contract_rejects_duplicate_release_identity(self) -> None:
