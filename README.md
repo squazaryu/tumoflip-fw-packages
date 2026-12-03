@@ -9,15 +9,16 @@ API88.23/F7 snapshot with143 native payloads plus two preserved publisher data
 files (145 total). The firmware adds configurable Status/Energy/SD/optional Time
 panels and auto-switching; this catalog keeps private feature ABI1005. Install
 Stable012 firmware/resources first, then Stable009. TumoCompanion1.12.0 supports
-installation without a new IPA; the optional phone panel editor needs1.13.0 after
-its separate publication. Native Settings → Desktop remains available. Physical
+installation without a new IPA; the optional phone panel editor needs1.13.0 from
+the existing Feather source. Native Settings → Desktop remains available. Physical
 and long-idle acceptance are separate from automated release checks. Current Dev packages:
-**Dev038**, a complete 143-file snapshot for exact clean **Dev011-006** /
-commit `950d5838` / API88.23 / F7, with Weather Editor2.6, RAW Edit1.10 and
-Field Tools1.1. Install firmware011-006 first, then Dev038 with
+**Dev039**, a complete143-file snapshot for exact clean **Dev012-001** /
+commit `efa9b179` / API88.23 / F7. It reuses the verified native Stable012 payload
+without rebuilding other apps. Install firmware012-001 first, then Dev039 with
 **TumoCompanion 1.12.0 or later** through the existing Feather source; no new
-iOS release is required. This restores the working004-based runtime instead
-of rejected005's Panel/activity/library-LTO experiments. Dev036 remains an
+iOS release is required for this pair;1.13.1 separately fixes fresh catalog checks.
+Dev012-001 preserves the working Stable012 panels/settings, not rejected005's
+runtime. Dev038/Dev011-006 remain an immutable rollback pair. Dev036 remains an
 independent RAW Edit 1.10 delta; the historical Dev035 full snapshot remains
 available for exact clean firmware83f6f3a2/API88.23/F7;
 old private feature FALs must not be mixed across ABI1004→1005. No app-data or
