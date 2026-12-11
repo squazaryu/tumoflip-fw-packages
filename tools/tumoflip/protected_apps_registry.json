@@ -129,7 +129,7 @@
       "author": {
         "repository": "https://github.com/0xchocolate/flipperzero-wifi-marauder.git",
         "ref": "refs/heads/feature_wifi_marauder_app",
-        "lastReviewedCommit": "8f8b79e4a97b283faac41dda4e4da8d260ddc459",
+        "lastReviewedCommit": "13e93181f0d515fcb858cdec555cedc5364c45ea",
         "license": "GPL-3.0"
       },
       "artifacts": [
@@ -199,7 +199,7 @@
       "author": {
         "repository": "https://protopirate.net/ProtoPirate/ProtoPirate.git",
         "ref": "refs/heads/main",
-        "lastReviewedCommit": "4b039064a02d95c9bc23d390caacee1d40efe790",
+        "lastReviewedCommit": "dc3446b99f0174302c3d83c73b2dce0868024d39",
         "license": "GPL-3.0"
       },
       "artifacts": [
@@ -220,7 +220,7 @@
       "author": {
         "repository": "https://github.com/DarkFlippers/flipperzero-subbrute.git",
         "ref": "refs/heads/master",
-        "lastReviewedCommit": "b199dcef9181a220cb665a84f893d1d6a6608099",
+        "lastReviewedCommit": "f05b7d0368d34ba2c154a34d930f99345a9c7e18",
         "license": "MIT"
       },
       "artifacts": [
@@ -241,7 +241,7 @@
       "author": {
         "repository": "https://github.com/xMasterX/all-the-plugins.git",
         "ref": "release-source",
-        "lastReviewedCommit": "0b71d9f34fec8ae3ba763b8de27ef15d1d604c5b",
+        "lastReviewedCommit": "c6bb57f874a2f871209beea0382b765702f44ffe",
         "license": "not-declared"
       },
       "artifacts": [
