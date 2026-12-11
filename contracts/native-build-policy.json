@@ -104,25 +104,7 @@
     "totp_cli_update_plugin": "base",
     "totp_cli_version_plugin": "base"
   },
-  "releasePlans": {
-    "fw-packages-dev-040": {
-      "mode": "firmwareSnapshot",
-      "sourceCommit": "668edf8e81c60ba03dca4d528508c67c7a1be1c6",
-      "preserveDataOverlays": [],
-      "selectedOverlays": [],
-      "selectedDataOverlays": [],
-      "targetFirmware": {
-        "firmwareTag": "t-dev-012-003",
-        "firmwareVersion": "t-dev-012-003",
-        "firmwareCommit": "668edf8e81c60ba03dca4d528508c67c7a1be1c6",
-        "firmwareReleaseId": "b0b2c3ccbd9ef1746ca6cf74b090c1de385f4a02cc29d10ce528ae72701bc6ff",
-        "api": "88.24",
-        "target": 7,
-        "packageManifestSHA256": "42724c7e5082964109bae87c221948476cb5a11d91efd6c763260b84ad03abd7",
-        "packageZipSHA256": "5f85f92d89a0c70e2b1236aa31e095f9faba7c622c7107098fbf7bfb77955533"
-      }
-    }
-  },
+  "releasePlans": {},
   "reviewedDevSourceAncestry": {
     "fw-packages-dev-023": {
       "sourceCommit": "42aad5d7e16cdb430fd7bbed1c37cf5164b3a334",
