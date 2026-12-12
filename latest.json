@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "sourceRepository": "xMasterX/all-the-plugins",
-  "generatedAt": "2026-10-29T20:41:13+00:00",
+  "generatedAt": "2026-12-12T19:01:09+00:00",
   "audits": [
     {
       "sequence": 20260809193105,
@@ -165941,6 +165941,3240 @@
         "subghz_raw_edit:/ext/apps/Sub-GHz/subghz_raw_edit.fap: author source changed or unavailable"
       ],
       "generatedAt": "2026-10-29T20:41:13+00:00"
+    },
+    {
+      "sequence": 20261212122035,
+      "sourceTag": "12dec2026",
+      "sourceCommit": "b6fe5b9ec7e4aaba06a06749df12723bb968b09c",
+      "sourceURL": "https://github.com/xMasterX/all-the-plugins/releases/tag/12dec2026",
+      "publishedAt": "2026-12-12T12:20:35Z",
+      "api": "88.34",
+      "auditIssue": "https://github.com/squazaryu/tumoflip-fw-packages/issues/252",
+      "issue": {
+        "number": 252,
+        "url": "https://github.com/squazaryu/tumoflip-fw-packages/issues/252",
+        "state": "open"
+      },
+      "overallStatus": "pending",
+      "archives": [
+        {
+          "pack": "base",
+          "fileName": "all-the-apps-base.zip",
+          "sha256": "51edd82cbeddb31956f48d6e42979409b8beaf32ca80af5b6b48b9f60935e08c"
+        },
+        {
+          "pack": "extra",
+          "fileName": "all-the-apps-extra.zip",
+          "sha256": "6f775a32bfc445db637d0557acc7f1b694e367301e12e75fd528bcd2b6fd8bec"
+        }
+      ],
+      "entries": [
+        {
+          "remotePath": "/ext/apps/GPIO/ESP32/esp32_wifi_marauder.fap",
+          "targetPath": "/ext/apps/Module One/ESP32 Wi-Fi/esp32_wifi_marauder.fap",
+          "sourceMD5": "78537e5fd648587d09886af42e931ad3",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip keeps its Module One CLI-compatible protected build.",
+          "targetMD5s": [
+            "44ba1e60eec4830ad400357c8bfb8d36",
+            "49c303998f03527d865121b8550592c9",
+            "54b2ffcdb88cf3c25eacd99269c0db52",
+            "79c91ceb33a6b99dbce73845a6d7f529",
+            "7c74b359ad7ff146b15c42f54da8ed8e",
+            "a8f8ea0864112dee977eba5df471e10c",
+            "bc174704da0824e0de4fd3c2403a1fbb",
+            "d99249b30facf06d3277f0c50d207097",
+            "e165b0f4b79f950b0d3e871a92a818f5",
+            "fdeac342e5e5d4838d907685ecc63b5f"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "7c74b359ad7ff146b15c42f54da8ed8e",
+              "channel": "dev",
+              "releaseTag": "t-dev-012-007",
+              "manifestSHA256": "20e437cc340a3ddbec8ff875d3f1acc6f51d1858df1a29d46a5c7f91b9a7c847",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "4f8d7429e9ed7482372946399b57b949d6e93bff6c78039b04afbb9db0cbe4fe",
+              "targetReleaseTag": "t-dev-012-007",
+              "targetSourceCommit": "1d4b21d672a19dc6b65be5250d89c839716a9313",
+              "firmwareVersion": "t-dev-012-007",
+              "resourcesSHA256": "3eca0805e3b2ee047586ac1edd18de2242dcfe452880a25db688ccc3e84df800"
+            },
+            {
+              "targetMD5": "79c91ceb33a6b99dbce73845a6d7f529",
+              "channel": "dev",
+              "releaseTag": "t-dev-004-015",
+              "manifestSHA256": "d79e8508d9c2bd1494cda991e0f3d06300844276510b6df28c5c439a80ec0a48",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "55e23f1976e73e7bff27b345695d484fac8b21cddd522b3c4e96c6b0758028ab",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "2906aad680e5468a9b4adb88cf4f356850d61c8d",
+              "firmwareVersion": "t-dev-004-015",
+              "resourcesSHA256": "ed6532ae775a63efa56c4847719821b93b7f01c28100530b304400bb368d3386"
+            },
+            {
+              "targetMD5": "e165b0f4b79f950b0d3e871a92a818f5",
+              "channel": "dev",
+              "releaseTag": "t-dev-007-001",
+              "manifestSHA256": "87a5e52b76d0b8e2f3fee704a9f546a80c5c2d1d13c4d3a66c25734901055d0d",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "9253d71a9fe3396bf9afe81c2a174ad6d08898cdcb17c64139077dd4e86257a4",
+              "targetReleaseTag": "t-dev-007-001",
+              "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
+              "firmwareVersion": "t-dev-007-001",
+              "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "44ba1e60eec4830ad400357c8bfb8d36",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-029",
+              "manifestSHA256": "97829eb43f1962db8ef3499bd35c9f0198a62f22fd6831d71e4445e94a2d237d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "02d2cb15aef2887e21980806812c4f6a2a56cb9d33c1cc6141bcd287fa0de1cb",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "d8b4500ccf97014b079d2161f7d98b39d33978aa"
+            },
+            {
+              "targetMD5": "49c303998f03527d865121b8550592c9",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-035",
+              "manifestSHA256": "0e95e47a6f8eeaf0a48df793893335f22bef6ff065e566b137cb35dd7d6b2bf7",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "2073be6f86bab3aaa85b3a417c56fd2dea0ef3cd1af8fb9ea89665805a757127",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "83f6f3a24bd25f2a2b3726d5920e4c2d30e12d2c"
+            },
+            {
+              "targetMD5": "49c303998f03527d865121b8550592c9",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-036",
+              "manifestSHA256": "a1acf5655cb700e0b215291146d8132ebc8a7da9661e172f5f514f2e73e04bcf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "31c85e01382a29d5652e4ddee5a33132fa0decf7916d6cd150598e3d5ca7ebda",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "8e89b9b1e390614c64629ab415f77b18cb6f2a54"
+            },
+            {
+              "targetMD5": "79c91ceb33a6b99dbce73845a6d7f529",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-015",
+              "manifestSHA256": "61782a3fdc9d43af8118105d7428a118b87109fe44f69a448915f31afe9e7627",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "3852ed60544a03798323eb0e79d0a89a1c84048252bb9193a9e2606d5a06a7cf",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "e2d03acda01a8f71f9b80719fc788f2cf6a42f6a"
+            },
+            {
+              "targetMD5": "49c303998f03527d865121b8550592c9",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-034",
+              "manifestSHA256": "99ebcc711246af75e0a6dc2b35f7727b7a8e4d2a9ff6b1b72f306157aa1ff30d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4a72be97601ef7a8748e68a175958bfd0a3417df6d7df2f32d88867e5eeb7ced",
+              "targetReleaseTag": "t-dev-011-003",
+              "targetSourceCommit": "6ce06b32fd834111b0bcdd1d951c40b700923314"
+            },
+            {
+              "targetMD5": "44ba1e60eec4830ad400357c8bfb8d36",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-026",
+              "manifestSHA256": "d98d9f9ec9003e1f945ab4ecb6bc74706fcdf3160cbb28825698287748a0b853",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ab230f03611f857bb1fcbc225e4c6f2e131ff7fe12158385d36109190fed5d4",
+              "targetReleaseTag": "t-dev-009-029",
+              "targetSourceCommit": "fa3b71d8518a182909ea7c5834613752687bbb12"
+            },
+            {
+              "targetMD5": "44ba1e60eec4830ad400357c8bfb8d36",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-028",
+              "manifestSHA256": "f88c28cfd75d2be766f1b1772847644c514583516203e293db9db438d4885aaf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "49c303998f03527d865121b8550592c9",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-038",
+              "manifestSHA256": "eaeea6050e1326b993f0aeb7619b2960897c18552df6eca45b667bc2aed33e1b",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4dbb24280267afb55896d8935eab41cb2835ce9cec5a3c8cf9ee192ba2b55031",
+              "targetReleaseTag": "t-dev-011-006",
+              "targetSourceCommit": "950d58388b5574421c27a733562a671e8ec40b3c"
+            },
+            {
+              "targetMD5": "79c91ceb33a6b99dbce73845a6d7f529",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-005",
+              "manifestSHA256": "f469e91db78f77449f1d6ff2853a8b70479a6cb635f5f6205818cef421b759be",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ed1b743291a06c5fb45ce95a5843fcadf3de96a75811fb50a9ddad808bfc19c",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "8458827d6f0fd385661ce9da52cd73ce5ec21286"
+            },
+            {
+              "targetMD5": "44ba1e60eec4830ad400357c8bfb8d36",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-031",
+              "manifestSHA256": "8ad9754f3576bbf690e7515f6dd5a3a3c71bb455658173dbbf70fb4b36382287",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "546c647a20f07c6277657a5c0a309041f67d59875b7e78ef189005a4ea7662c3",
+              "targetReleaseTag": "t-dev-009-034",
+              "targetSourceCommit": "dba75d725d5cca882758150d9b0dc0041f8e7d0b"
+            },
+            {
+              "targetMD5": "fdeac342e5e5d4838d907685ecc63b5f",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-040",
+              "manifestSHA256": "17249d919aae297b5d9b5819eed5f3602a2d4593a13a6ce1ede95af36724ce3c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "5f85f92d89a0c70e2b1236aa31e095f9faba7c622c7107098fbf7bfb77955533",
+              "targetReleaseTag": "t-dev-012-003",
+              "targetSourceCommit": "668edf8e81c60ba03dca4d528508c67c7a1be1c6"
+            },
+            {
+              "targetMD5": "79c91ceb33a6b99dbce73845a6d7f529",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-023",
+              "manifestSHA256": "3a7e1b81c2f8a7e3a83a9967833fd4e4e683b2f3ebb9d8b7679d4b91117787e0",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "60cafe6a6bcd2e900e228aa5d4f17308eada0a01260d823010c3fdcbdb75eefe",
+              "targetReleaseTag": "t-dev-009-016",
+              "targetSourceCommit": "42aad5d7e16cdb430fd7bbed1c37cf5164b3a334"
+            },
+            {
+              "targetMD5": "49c303998f03527d865121b8550592c9",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-033",
+              "manifestSHA256": "ecb75b8af3757a4d366d78a50c718421cd53df16211e72a936a880b63ee31f25",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "6a5f3ea0ca082afb49e48941719cfd6577966710d6560301812f29c4c8af8169",
+              "targetReleaseTag": "t-dev-011-002",
+              "targetSourceCommit": "1867a7e6774dcf180e2164ccbb735b4526c5922c"
+            },
+            {
+              "targetMD5": "44ba1e60eec4830ad400357c8bfb8d36",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-025",
+              "manifestSHA256": "cec17d1ace6ffe59509efc637e9d1fa57419706ac0dbb38534fe9f0663ad5594",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7067259ec94778bf5c3286fb3621e7088874eed7fd4931b187b8d1a48077ec2e",
+              "targetReleaseTag": "t-dev-009-025",
+              "targetSourceCommit": "69eb0bd34a69630eec76cabeb638da31c09fa0df"
+            },
+            {
+              "targetMD5": "7c74b359ad7ff146b15c42f54da8ed8e",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-041",
+              "manifestSHA256": "0c1e616b0e30502b1216285c18203935510edc64b5cd96e7ff7720d07c2ee06f",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-004",
+              "targetSourceCommit": "64ec5f3785c787d7af8fafc85609234c9d3c6ff0"
+            },
+            {
+              "targetMD5": "7c74b359ad7ff146b15c42f54da8ed8e",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-042",
+              "manifestSHA256": "712b305ac77a5a82f67ff453f85cccd60560fa6427c9f1be7a8fd863700582a1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-005",
+              "targetSourceCommit": "6b18445fad203dfa108a9d6057b615f1e251860f"
+            },
+            {
+              "targetMD5": "bc174704da0824e0de4fd3c2403a1fbb",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-039",
+              "manifestSHA256": "0a70ab4f09fc71b97f540cfe008d5b198d0a5b644524d0d47b214253ca822ac5",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7bf8bfb8c8256e04f13f7cfac51ba2d975970cb6e54b69e4ec0e5748e95f92e3",
+              "targetReleaseTag": "t-dev-012-001",
+              "targetSourceCommit": "efa9b179cf28d5b77d98c1e9e98c8452728c09f1"
+            },
+            {
+              "targetMD5": "79c91ceb33a6b99dbce73845a6d7f529",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-008",
+              "manifestSHA256": "1d2d9cf822e08cd9f2c76a75d9a5fc8a468779ce0076f69cf02c15c2cb40090c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7e66feae8a2431172b2e30894905c37a25893a14b2ba073ac72fe3d556a2592f",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "cf5f27221bf42d3dd98a5634c62feaabf305e34b"
+            },
+            {
+              "targetMD5": "44ba1e60eec4830ad400357c8bfb8d36",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-030",
+              "manifestSHA256": "a00fa7c82f0422e55f4eb7aa9989acded013301c6501cb2572d2703a1ed57774",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8287a940e0c41966f88df8fbbb1a441bb129b386ff2657a461f84c795b3fa878",
+              "targetReleaseTag": "t-dev-009-033",
+              "targetSourceCommit": "513a55a3615f5d80e2ecb029a92f8e3c08d26e1a"
+            },
+            {
+              "targetMD5": "a8f8ea0864112dee977eba5df471e10c",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-037",
+              "manifestSHA256": "9b4d4346cf3800a91bf291f426a2b6ec652ea341d7bfc35c27978963d86b15cc",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "88eec3e4be678fb825846b66a7ecc96a3aa4243e929ada4478cda54d6efa291b",
+              "targetReleaseTag": "t-dev-011-005",
+              "targetSourceCommit": "85f6dbace5cb40e0420e290ff2ef4dd4136da2ea"
+            },
+            {
+              "targetMD5": "44ba1e60eec4830ad400357c8bfb8d36",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-024",
+              "manifestSHA256": "112f51a0e1eacdc37d580a7efe03aa83066c1dd4ba1912c585f399390c9bd8c3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "898e2241edd146f6569e5f9c71f71061999f1b866fa97fc326a1b555a5871360",
+              "targetReleaseTag": "t-dev-009-018",
+              "targetSourceCommit": "1c99acf242fee7d9e30b3b7ee0a61d15599e5790"
+            },
+            {
+              "targetMD5": "79c91ceb33a6b99dbce73845a6d7f529",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-007",
+              "manifestSHA256": "f2ab7b5b164780c313a268043a3115bac6e7b41d9b746fee47def242ad3cd6c1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d0d08d4728d9ace2b3fae62c7e5b903d8e1296cc176fb924025cb0148c0aed0",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "89905fa8da20f1ad165b6b2615578d5b66326e75"
+            },
+            {
+              "targetMD5": "49c303998f03527d865121b8550592c9",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-032",
+              "manifestSHA256": "7ae29d906915083e6c3254de265b7335a600836a2e482a823f164ab1c15550bd",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "c1ad8bbd9effb9acaf1961df3c44fa9fa2891105b63b8c7c031088927846a386",
+              "targetReleaseTag": "t-dev-011-001",
+              "targetSourceCommit": "76c5a734fb5988109f4258c08face7c77fd2b6b2"
+            },
+            {
+              "targetMD5": "44ba1e60eec4830ad400357c8bfb8d36",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-027",
+              "manifestSHA256": "77a9d43a617a03c839bfa23401c68b91e4217aeabe884e993fa51363e86f9d6d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "eb3c182d138689c053bc0c7584a6d4bc8506cd698d675484ee7e20dd0360478a",
+              "targetReleaseTag": "t-dev-009-030",
+              "targetSourceCommit": "6c07f477ea651541d9fcfa7f06c23d8a8ff43c85"
+            },
+            {
+              "targetMD5": "54b2ffcdb88cf3c25eacd99269c0db52",
+              "channel": "stable",
+              "releaseTag": "v1.0.6",
+              "manifestSHA256": "d887e3aabfff457dc9b4a3e8b53c2ad51a97d7da251892325dfbac1d0c914258",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "1c4d89691cd373e3b074cd4fce6a1e4967fb70ecb84faf676b6a510ab5346335",
+              "targetReleaseTag": "v1.0.6",
+              "targetSourceCommit": "8ab2ccdf7a34bbf3e07f2d4cbd459de1c6de8758",
+              "firmwareVersion": "t-flppr-fw-006",
+              "resourcesSHA256": "09c42a4719e2d0a30942b8f71ac51da739c5a30d5ed75c2ff1ac2dbe3397dd8c"
+            },
+            {
+              "targetMD5": "bc174704da0824e0de4fd3c2403a1fbb",
+              "channel": "stable",
+              "releaseTag": "v1.0.12",
+              "manifestSHA256": "25008379c4df0f8277bf1390f03b4f34d05eb27b27867bd93bf9688fd3c0a5b6",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "fb942465a6acbb46f1d4db833018a5e3e3ce4bcac6328cdefc69aed43345d492",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7",
+              "firmwareVersion": "t-flppr-fw-012",
+              "resourcesSHA256": "ffc6b07002fdf4a597c8728cc08ade877ab960607048b31858374814f3151ad8"
+            },
+            {
+              "targetMD5": "54b2ffcdb88cf3c25eacd99269c0db52",
+              "channel": "stable",
+              "releaseTag": "v1.0.4",
+              "manifestSHA256": "dc71dde47d3f68c38ec771ba8b6b3fb1409cab708a95b332df79f5fd1637a7f9",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "fe2580df2aaad3991a225fc5f2637bb5f6d775990880307490158c36729f240a",
+              "targetReleaseTag": "v1.0.4",
+              "targetSourceCommit": "b5f8f76ea564fe0e4d447b1f3d85dbac168bad25",
+              "firmwareVersion": "t-flppr-fw-004",
+              "resourcesSHA256": "267c7a2c86d98f383a3898b25ad38337088e0af581b8be2d0561220affd4996a"
+            },
+            {
+              "targetMD5": "d99249b30facf06d3277f0c50d207097",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-006",
+              "manifestSHA256": "962681d695a8211bfe2e4b5ee403155bbaf2e48f1a4016ada870a3bc5a0c4b66",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "052dfe22f75c1c83180636a49aa9009d499b8e44b51b2b8aed696117a37bbd06",
+              "targetReleaseTag": "v1.0.7",
+              "targetSourceCommit": "e2cf3ba8fa96f36d05b86cee973ea36d0e55403d"
+            },
+            {
+              "targetMD5": "d99249b30facf06d3277f0c50d207097",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-004",
+              "manifestSHA256": "ecb111e05784eff7b57d1e5e0fef25152d74a6829ad8c11387886eea4e3df8f8",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0b28b0d8d5dc00764a30280bf78545cffbb526f227cb5da42df27801a011206e",
+              "targetReleaseTag": "v1.0.7",
+              "targetSourceCommit": "eba1cfd8cfb022d788433bd540a82cc2e4e25245"
+            },
+            {
+              "targetMD5": "bc174704da0824e0de4fd3c2403a1fbb",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-009",
+              "manifestSHA256": "88d79ac428f6ee9f45c2cc6d7969265f140f994548aab9bf79dc7e87f0d1dad3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0ec60b7050a7f67cac5c56c6d1c2595d1a71b070d217da33bdeb301c246cbd69",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7"
+            },
+            {
+              "targetMD5": "bc174704da0824e0de4fd3c2403a1fbb",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-008",
+              "manifestSHA256": "c3b98f47cae9b0d500bcea4e6b4db29c3c6dbc1925d6d33c0e22037ce1c46a18",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8ec10f40179f4e5fb8ecf1088deb1b1911e89ffe6fdf482af3bb5619e110115b",
+              "targetReleaseTag": "v1.0.11",
+              "targetSourceCommit": "c550fb6c7ea0d4a857d9f6adf14a54409ef93ef4"
+            },
+            {
+              "targetMD5": "54b2ffcdb88cf3c25eacd99269c0db52",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-003",
+              "manifestSHA256": "28d771c6017aa9e630dbfe6cc2e63423e2ef1018b58c4f57515ee99f8f5dc918",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "d658cb783f8c4a38493e5c6dd5f4ac1ca0dd6a5113394a71eb86e0cc455573c0",
+              "targetReleaseTag": "v1.0.6",
+              "targetSourceCommit": "8ab2ccdf7a34bbf3e07f2d4cbd459de1c6de8758"
+            },
+            {
+              "targetMD5": "54b2ffcdb88cf3c25eacd99269c0db52",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-001",
+              "manifestSHA256": "62fc425cfb89417fbfc3b0c5ecc83bd3daeaf3dc8ed2b80a6a850137edc214a2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "efb1d259115fcd938eb16b7548231052d75a739870a9fb66af075116aca9b552",
+              "targetReleaseTag": "v1.0.4",
+              "targetSourceCommit": "49b47de9044c1b135b31c0612740f4533c8d6eef"
+            },
+            {
+              "targetMD5": "bc174704da0824e0de4fd3c2403a1fbb",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-007",
+              "manifestSHA256": "485336699dbf4292ed97ad78a4f34e244063e515c06d4ba3feb82c4e6343c7aa",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "f7cd43b0f4f94dfa31861d6ea24ff2d411ee70a29bcdcd21187b480ba88274cd",
+              "targetReleaseTag": "v1.0.10",
+              "targetSourceCommit": "b3e9aacd75a342d66fd0f9dea0467b1217726a59"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps/GPIO/ESP32/esp_flasher.fap",
+          "targetPath": "/ext/apps/Module One/ESP32 Wi-Fi/esp_flasher.fap",
+          "sourceMD5": "6152bfad037278b172cb7dae4159967e",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip ships a package-aware protected ESP Flasher through FW Packages.",
+          "targetMD5s": [
+            "0721d8da59efdfdf05c08e97b5e5b501",
+            "103a4aca9cce985b798bb705549c2ed0",
+            "14ce6ad6cea9d523ad764a3c228e9551",
+            "33a1027b4494c131a56f7b5f068487e4",
+            "3cd7570861222c457edaeefeb8cc89d4",
+            "456526bc4c7af33325e962d5a0657e73",
+            "5025d556d84b7438440d95a54e4d78ab",
+            "75b144d45cc6c3c0bce329e14367a5a4",
+            "9b19a8412ecc5fadc2a6b574c272ae5a",
+            "c5f49dae1b9a1cd0decbf023d054a1c6",
+            "d147ec629ed4416ec659bc2c408c07e4",
+            "eb52b150a58600cad3a630f9bd2e992e"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "103a4aca9cce985b798bb705549c2ed0",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-004",
+              "manifestSHA256": "b7ec500ffb58c620c253327d950d6dece1ef3e9c4be0da2b7bb433e210d5c425",
+              "containerKind": "fwPackagesCompatibleBuild",
+              "containerSHA256": "f469e91db78f77449f1d6ff2853a8b70479a6cb635f5f6205818cef421b759be",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "2906aad680e5468a9b4adb88cf4f356850d61c8d",
+              "compatibilityCatalogTag": "fw-packages-dev-005"
+            },
+            {
+              "targetMD5": "33a1027b4494c131a56f7b5f068487e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-029",
+              "manifestSHA256": "97829eb43f1962db8ef3499bd35c9f0198a62f22fd6831d71e4445e94a2d237d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "02d2cb15aef2887e21980806812c4f6a2a56cb9d33c1cc6141bcd287fa0de1cb",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "d8b4500ccf97014b079d2161f7d98b39d33978aa"
+            },
+            {
+              "targetMD5": "eb52b150a58600cad3a630f9bd2e992e",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-035",
+              "manifestSHA256": "0e95e47a6f8eeaf0a48df793893335f22bef6ff065e566b137cb35dd7d6b2bf7",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "2073be6f86bab3aaa85b3a417c56fd2dea0ef3cd1af8fb9ea89665805a757127",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "83f6f3a24bd25f2a2b3726d5920e4c2d30e12d2c"
+            },
+            {
+              "targetMD5": "eb52b150a58600cad3a630f9bd2e992e",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-036",
+              "manifestSHA256": "a1acf5655cb700e0b215291146d8132ebc8a7da9661e172f5f514f2e73e04bcf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "31c85e01382a29d5652e4ddee5a33132fa0decf7916d6cd150598e3d5ca7ebda",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "8e89b9b1e390614c64629ab415f77b18cb6f2a54"
+            },
+            {
+              "targetMD5": "3cd7570861222c457edaeefeb8cc89d4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-015",
+              "manifestSHA256": "61782a3fdc9d43af8118105d7428a118b87109fe44f69a448915f31afe9e7627",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "3852ed60544a03798323eb0e79d0a89a1c84048252bb9193a9e2606d5a06a7cf",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "e2d03acda01a8f71f9b80719fc788f2cf6a42f6a"
+            },
+            {
+              "targetMD5": "eb52b150a58600cad3a630f9bd2e992e",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-034",
+              "manifestSHA256": "99ebcc711246af75e0a6dc2b35f7727b7a8e4d2a9ff6b1b72f306157aa1ff30d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4a72be97601ef7a8748e68a175958bfd0a3417df6d7df2f32d88867e5eeb7ced",
+              "targetReleaseTag": "t-dev-011-003",
+              "targetSourceCommit": "6ce06b32fd834111b0bcdd1d951c40b700923314"
+            },
+            {
+              "targetMD5": "33a1027b4494c131a56f7b5f068487e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-026",
+              "manifestSHA256": "d98d9f9ec9003e1f945ab4ecb6bc74706fcdf3160cbb28825698287748a0b853",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ab230f03611f857bb1fcbc225e4c6f2e131ff7fe12158385d36109190fed5d4",
+              "targetReleaseTag": "t-dev-009-029",
+              "targetSourceCommit": "fa3b71d8518a182909ea7c5834613752687bbb12"
+            },
+            {
+              "targetMD5": "33a1027b4494c131a56f7b5f068487e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-028",
+              "manifestSHA256": "f88c28cfd75d2be766f1b1772847644c514583516203e293db9db438d4885aaf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "eb52b150a58600cad3a630f9bd2e992e",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-038",
+              "manifestSHA256": "eaeea6050e1326b993f0aeb7619b2960897c18552df6eca45b667bc2aed33e1b",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4dbb24280267afb55896d8935eab41cb2835ce9cec5a3c8cf9ee192ba2b55031",
+              "targetReleaseTag": "t-dev-011-006",
+              "targetSourceCommit": "950d58388b5574421c27a733562a671e8ec40b3c"
+            },
+            {
+              "targetMD5": "456526bc4c7af33325e962d5a0657e73",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-005",
+              "manifestSHA256": "f469e91db78f77449f1d6ff2853a8b70479a6cb635f5f6205818cef421b759be",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ed1b743291a06c5fb45ce95a5843fcadf3de96a75811fb50a9ddad808bfc19c",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "8458827d6f0fd385661ce9da52cd73ce5ec21286"
+            },
+            {
+              "targetMD5": "33a1027b4494c131a56f7b5f068487e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-031",
+              "manifestSHA256": "8ad9754f3576bbf690e7515f6dd5a3a3c71bb455658173dbbf70fb4b36382287",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "546c647a20f07c6277657a5c0a309041f67d59875b7e78ef189005a4ea7662c3",
+              "targetReleaseTag": "t-dev-009-034",
+              "targetSourceCommit": "dba75d725d5cca882758150d9b0dc0041f8e7d0b"
+            },
+            {
+              "targetMD5": "d147ec629ed4416ec659bc2c408c07e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-040",
+              "manifestSHA256": "17249d919aae297b5d9b5819eed5f3602a2d4593a13a6ce1ede95af36724ce3c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "5f85f92d89a0c70e2b1236aa31e095f9faba7c622c7107098fbf7bfb77955533",
+              "targetReleaseTag": "t-dev-012-003",
+              "targetSourceCommit": "668edf8e81c60ba03dca4d528508c67c7a1be1c6"
+            },
+            {
+              "targetMD5": "3cd7570861222c457edaeefeb8cc89d4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-023",
+              "manifestSHA256": "3a7e1b81c2f8a7e3a83a9967833fd4e4e683b2f3ebb9d8b7679d4b91117787e0",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "60cafe6a6bcd2e900e228aa5d4f17308eada0a01260d823010c3fdcbdb75eefe",
+              "targetReleaseTag": "t-dev-009-016",
+              "targetSourceCommit": "42aad5d7e16cdb430fd7bbed1c37cf5164b3a334"
+            },
+            {
+              "targetMD5": "eb52b150a58600cad3a630f9bd2e992e",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-033",
+              "manifestSHA256": "ecb75b8af3757a4d366d78a50c718421cd53df16211e72a936a880b63ee31f25",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "6a5f3ea0ca082afb49e48941719cfd6577966710d6560301812f29c4c8af8169",
+              "targetReleaseTag": "t-dev-011-002",
+              "targetSourceCommit": "1867a7e6774dcf180e2164ccbb735b4526c5922c"
+            },
+            {
+              "targetMD5": "33a1027b4494c131a56f7b5f068487e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-025",
+              "manifestSHA256": "cec17d1ace6ffe59509efc637e9d1fa57419706ac0dbb38534fe9f0663ad5594",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7067259ec94778bf5c3286fb3621e7088874eed7fd4931b187b8d1a48077ec2e",
+              "targetReleaseTag": "t-dev-009-025",
+              "targetSourceCommit": "69eb0bd34a69630eec76cabeb638da31c09fa0df"
+            },
+            {
+              "targetMD5": "d147ec629ed4416ec659bc2c408c07e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-041",
+              "manifestSHA256": "0c1e616b0e30502b1216285c18203935510edc64b5cd96e7ff7720d07c2ee06f",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-004",
+              "targetSourceCommit": "64ec5f3785c787d7af8fafc85609234c9d3c6ff0"
+            },
+            {
+              "targetMD5": "d147ec629ed4416ec659bc2c408c07e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-042",
+              "manifestSHA256": "712b305ac77a5a82f67ff453f85cccd60560fa6427c9f1be7a8fd863700582a1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-005",
+              "targetSourceCommit": "6b18445fad203dfa108a9d6057b615f1e251860f"
+            },
+            {
+              "targetMD5": "5025d556d84b7438440d95a54e4d78ab",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-039",
+              "manifestSHA256": "0a70ab4f09fc71b97f540cfe008d5b198d0a5b644524d0d47b214253ca822ac5",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7bf8bfb8c8256e04f13f7cfac51ba2d975970cb6e54b69e4ec0e5748e95f92e3",
+              "targetReleaseTag": "t-dev-012-001",
+              "targetSourceCommit": "efa9b179cf28d5b77d98c1e9e98c8452728c09f1"
+            },
+            {
+              "targetMD5": "75b144d45cc6c3c0bce329e14367a5a4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-008",
+              "manifestSHA256": "1d2d9cf822e08cd9f2c76a75d9a5fc8a468779ce0076f69cf02c15c2cb40090c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7e66feae8a2431172b2e30894905c37a25893a14b2ba073ac72fe3d556a2592f",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "cf5f27221bf42d3dd98a5634c62feaabf305e34b"
+            },
+            {
+              "targetMD5": "33a1027b4494c131a56f7b5f068487e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-030",
+              "manifestSHA256": "a00fa7c82f0422e55f4eb7aa9989acded013301c6501cb2572d2703a1ed57774",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8287a940e0c41966f88df8fbbb1a441bb129b386ff2657a461f84c795b3fa878",
+              "targetReleaseTag": "t-dev-009-033",
+              "targetSourceCommit": "513a55a3615f5d80e2ecb029a92f8e3c08d26e1a"
+            },
+            {
+              "targetMD5": "14ce6ad6cea9d523ad764a3c228e9551",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-037",
+              "manifestSHA256": "9b4d4346cf3800a91bf291f426a2b6ec652ea341d7bfc35c27978963d86b15cc",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "88eec3e4be678fb825846b66a7ecc96a3aa4243e929ada4478cda54d6efa291b",
+              "targetReleaseTag": "t-dev-011-005",
+              "targetSourceCommit": "85f6dbace5cb40e0420e290ff2ef4dd4136da2ea"
+            },
+            {
+              "targetMD5": "33a1027b4494c131a56f7b5f068487e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-024",
+              "manifestSHA256": "112f51a0e1eacdc37d580a7efe03aa83066c1dd4ba1912c585f399390c9bd8c3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "898e2241edd146f6569e5f9c71f71061999f1b866fa97fc326a1b555a5871360",
+              "targetReleaseTag": "t-dev-009-018",
+              "targetSourceCommit": "1c99acf242fee7d9e30b3b7ee0a61d15599e5790"
+            },
+            {
+              "targetMD5": "c5f49dae1b9a1cd0decbf023d054a1c6",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-007",
+              "manifestSHA256": "f2ab7b5b164780c313a268043a3115bac6e7b41d9b746fee47def242ad3cd6c1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d0d08d4728d9ace2b3fae62c7e5b903d8e1296cc176fb924025cb0148c0aed0",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "89905fa8da20f1ad165b6b2615578d5b66326e75"
+            },
+            {
+              "targetMD5": "eb52b150a58600cad3a630f9bd2e992e",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-032",
+              "manifestSHA256": "7ae29d906915083e6c3254de265b7335a600836a2e482a823f164ab1c15550bd",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "c1ad8bbd9effb9acaf1961df3c44fa9fa2891105b63b8c7c031088927846a386",
+              "targetReleaseTag": "t-dev-011-001",
+              "targetSourceCommit": "76c5a734fb5988109f4258c08face7c77fd2b6b2"
+            },
+            {
+              "targetMD5": "33a1027b4494c131a56f7b5f068487e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-027",
+              "manifestSHA256": "77a9d43a617a03c839bfa23401c68b91e4217aeabe884e993fa51363e86f9d6d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "eb3c182d138689c053bc0c7584a6d4bc8506cd698d675484ee7e20dd0360478a",
+              "targetReleaseTag": "t-dev-009-030",
+              "targetSourceCommit": "6c07f477ea651541d9fcfa7f06c23d8a8ff43c85"
+            },
+            {
+              "targetMD5": "9b19a8412ecc5fadc2a6b574c272ae5a",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-006",
+              "manifestSHA256": "962681d695a8211bfe2e4b5ee403155bbaf2e48f1a4016ada870a3bc5a0c4b66",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "052dfe22f75c1c83180636a49aa9009d499b8e44b51b2b8aed696117a37bbd06",
+              "targetReleaseTag": "v1.0.7",
+              "targetSourceCommit": "e2cf3ba8fa96f36d05b86cee973ea36d0e55403d"
+            },
+            {
+              "targetMD5": "9b19a8412ecc5fadc2a6b574c272ae5a",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-004",
+              "manifestSHA256": "ecb111e05784eff7b57d1e5e0fef25152d74a6829ad8c11387886eea4e3df8f8",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0b28b0d8d5dc00764a30280bf78545cffbb526f227cb5da42df27801a011206e",
+              "targetReleaseTag": "v1.0.7",
+              "targetSourceCommit": "eba1cfd8cfb022d788433bd540a82cc2e4e25245"
+            },
+            {
+              "targetMD5": "5025d556d84b7438440d95a54e4d78ab",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-009",
+              "manifestSHA256": "88d79ac428f6ee9f45c2cc6d7969265f140f994548aab9bf79dc7e87f0d1dad3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0ec60b7050a7f67cac5c56c6d1c2595d1a71b070d217da33bdeb301c246cbd69",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7"
+            },
+            {
+              "targetMD5": "5025d556d84b7438440d95a54e4d78ab",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-008",
+              "manifestSHA256": "c3b98f47cae9b0d500bcea4e6b4db29c3c6dbc1925d6d33c0e22037ce1c46a18",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8ec10f40179f4e5fb8ecf1088deb1b1911e89ffe6fdf482af3bb5619e110115b",
+              "targetReleaseTag": "v1.0.11",
+              "targetSourceCommit": "c550fb6c7ea0d4a857d9f6adf14a54409ef93ef4"
+            },
+            {
+              "targetMD5": "75b144d45cc6c3c0bce329e14367a5a4",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-003",
+              "manifestSHA256": "28d771c6017aa9e630dbfe6cc2e63423e2ef1018b58c4f57515ee99f8f5dc918",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "d658cb783f8c4a38493e5c6dd5f4ac1ca0dd6a5113394a71eb86e0cc455573c0",
+              "targetReleaseTag": "v1.0.6",
+              "targetSourceCommit": "8ab2ccdf7a34bbf3e07f2d4cbd459de1c6de8758"
+            },
+            {
+              "targetMD5": "0721d8da59efdfdf05c08e97b5e5b501",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-001",
+              "manifestSHA256": "62fc425cfb89417fbfc3b0c5ecc83bd3daeaf3dc8ed2b80a6a850137edc214a2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "efb1d259115fcd938eb16b7548231052d75a739870a9fb66af075116aca9b552",
+              "targetReleaseTag": "v1.0.4",
+              "targetSourceCommit": "49b47de9044c1b135b31c0612740f4533c8d6eef"
+            },
+            {
+              "targetMD5": "5025d556d84b7438440d95a54e4d78ab",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-007",
+              "manifestSHA256": "485336699dbf4292ed97ad78a4f34e244063e515c06d4ba3feb82c4e6343c7aa",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "f7cd43b0f4f94dfa31861d6ea24ff2d411ee70a29bcdcd21187b480ba88274cd",
+              "targetReleaseTag": "v1.0.10",
+              "targetSourceCommit": "b3e9aacd75a342d66fd0f9dea0467b1217726a59"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps/GPIO/ESP32/wifi_map.fap",
+          "targetPath": "/ext/apps/Module One/ESP32 Wi-Fi/wifi_map.fap",
+          "sourceMD5": "91ab90631ba10abdd505ba8670ae793e",
+          "disposition": "intentionallyReplaced",
+          "note": "TumoSurvey replaces the legacy UART-only WIFI Mapping app; the duplicate target remains absent.",
+          "targetMD5s": [],
+          "targetProvenance": []
+        },
+        {
+          "remotePath": "/ext/apps/GPIO/GPS/nearby_files.fap",
+          "targetPath": "/ext/apps/GPIO/nearby_files.fap",
+          "sourceMD5": "50fb380a2885d291765a4c255c1cc3b4",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip ships a package-owned Nearby Files build with one-shot TumoCompanion GPS over BLE and a retained Flipper GPS/NMEA fallback; the Community Pack binary is protected from overwriting it.",
+          "targetMD5s": [
+            "169a3744875fb45beb4e4b5392c3cbcf",
+            "6ca99a9c007c923fba70edfc99153db2",
+            "6f60ad0539dd4dd43c6e17ce07ffe679",
+            "89b0018831ab110dd894fb7f339be0ab",
+            "c119ae732e7a1a7bc2f9de4cd981df70",
+            "db7c116e68c466bc373bc325a9b731ee",
+            "e45970244d066173838f58e7b5df595c"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "169a3744875fb45beb4e4b5392c3cbcf",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-029",
+              "manifestSHA256": "97829eb43f1962db8ef3499bd35c9f0198a62f22fd6831d71e4445e94a2d237d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "02d2cb15aef2887e21980806812c4f6a2a56cb9d33c1cc6141bcd287fa0de1cb",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "d8b4500ccf97014b079d2161f7d98b39d33978aa"
+            },
+            {
+              "targetMD5": "6f60ad0539dd4dd43c6e17ce07ffe679",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-035",
+              "manifestSHA256": "0e95e47a6f8eeaf0a48df793893335f22bef6ff065e566b137cb35dd7d6b2bf7",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "2073be6f86bab3aaa85b3a417c56fd2dea0ef3cd1af8fb9ea89665805a757127",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "83f6f3a24bd25f2a2b3726d5920e4c2d30e12d2c"
+            },
+            {
+              "targetMD5": "6f60ad0539dd4dd43c6e17ce07ffe679",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-036",
+              "manifestSHA256": "a1acf5655cb700e0b215291146d8132ebc8a7da9661e172f5f514f2e73e04bcf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "31c85e01382a29d5652e4ddee5a33132fa0decf7916d6cd150598e3d5ca7ebda",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "8e89b9b1e390614c64629ab415f77b18cb6f2a54"
+            },
+            {
+              "targetMD5": "db7c116e68c466bc373bc325a9b731ee",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-015",
+              "manifestSHA256": "61782a3fdc9d43af8118105d7428a118b87109fe44f69a448915f31afe9e7627",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "3852ed60544a03798323eb0e79d0a89a1c84048252bb9193a9e2606d5a06a7cf",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "e2d03acda01a8f71f9b80719fc788f2cf6a42f6a"
+            },
+            {
+              "targetMD5": "6f60ad0539dd4dd43c6e17ce07ffe679",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-034",
+              "manifestSHA256": "99ebcc711246af75e0a6dc2b35f7727b7a8e4d2a9ff6b1b72f306157aa1ff30d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4a72be97601ef7a8748e68a175958bfd0a3417df6d7df2f32d88867e5eeb7ced",
+              "targetReleaseTag": "t-dev-011-003",
+              "targetSourceCommit": "6ce06b32fd834111b0bcdd1d951c40b700923314"
+            },
+            {
+              "targetMD5": "169a3744875fb45beb4e4b5392c3cbcf",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-026",
+              "manifestSHA256": "d98d9f9ec9003e1f945ab4ecb6bc74706fcdf3160cbb28825698287748a0b853",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ab230f03611f857bb1fcbc225e4c6f2e131ff7fe12158385d36109190fed5d4",
+              "targetReleaseTag": "t-dev-009-029",
+              "targetSourceCommit": "fa3b71d8518a182909ea7c5834613752687bbb12"
+            },
+            {
+              "targetMD5": "169a3744875fb45beb4e4b5392c3cbcf",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-028",
+              "manifestSHA256": "f88c28cfd75d2be766f1b1772847644c514583516203e293db9db438d4885aaf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "6f60ad0539dd4dd43c6e17ce07ffe679",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-038",
+              "manifestSHA256": "eaeea6050e1326b993f0aeb7619b2960897c18552df6eca45b667bc2aed33e1b",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4dbb24280267afb55896d8935eab41cb2835ce9cec5a3c8cf9ee192ba2b55031",
+              "targetReleaseTag": "t-dev-011-006",
+              "targetSourceCommit": "950d58388b5574421c27a733562a671e8ec40b3c"
+            },
+            {
+              "targetMD5": "169a3744875fb45beb4e4b5392c3cbcf",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-031",
+              "manifestSHA256": "8ad9754f3576bbf690e7515f6dd5a3a3c71bb455658173dbbf70fb4b36382287",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "546c647a20f07c6277657a5c0a309041f67d59875b7e78ef189005a4ea7662c3",
+              "targetReleaseTag": "t-dev-009-034",
+              "targetSourceCommit": "dba75d725d5cca882758150d9b0dc0041f8e7d0b"
+            },
+            {
+              "targetMD5": "89b0018831ab110dd894fb7f339be0ab",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-040",
+              "manifestSHA256": "17249d919aae297b5d9b5819eed5f3602a2d4593a13a6ce1ede95af36724ce3c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "5f85f92d89a0c70e2b1236aa31e095f9faba7c622c7107098fbf7bfb77955533",
+              "targetReleaseTag": "t-dev-012-003",
+              "targetSourceCommit": "668edf8e81c60ba03dca4d528508c67c7a1be1c6"
+            },
+            {
+              "targetMD5": "db7c116e68c466bc373bc325a9b731ee",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-023",
+              "manifestSHA256": "3a7e1b81c2f8a7e3a83a9967833fd4e4e683b2f3ebb9d8b7679d4b91117787e0",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "60cafe6a6bcd2e900e228aa5d4f17308eada0a01260d823010c3fdcbdb75eefe",
+              "targetReleaseTag": "t-dev-009-016",
+              "targetSourceCommit": "42aad5d7e16cdb430fd7bbed1c37cf5164b3a334"
+            },
+            {
+              "targetMD5": "6f60ad0539dd4dd43c6e17ce07ffe679",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-033",
+              "manifestSHA256": "ecb75b8af3757a4d366d78a50c718421cd53df16211e72a936a880b63ee31f25",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "6a5f3ea0ca082afb49e48941719cfd6577966710d6560301812f29c4c8af8169",
+              "targetReleaseTag": "t-dev-011-002",
+              "targetSourceCommit": "1867a7e6774dcf180e2164ccbb735b4526c5922c"
+            },
+            {
+              "targetMD5": "169a3744875fb45beb4e4b5392c3cbcf",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-025",
+              "manifestSHA256": "cec17d1ace6ffe59509efc637e9d1fa57419706ac0dbb38534fe9f0663ad5594",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7067259ec94778bf5c3286fb3621e7088874eed7fd4931b187b8d1a48077ec2e",
+              "targetReleaseTag": "t-dev-009-025",
+              "targetSourceCommit": "69eb0bd34a69630eec76cabeb638da31c09fa0df"
+            },
+            {
+              "targetMD5": "89b0018831ab110dd894fb7f339be0ab",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-041",
+              "manifestSHA256": "0c1e616b0e30502b1216285c18203935510edc64b5cd96e7ff7720d07c2ee06f",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-004",
+              "targetSourceCommit": "64ec5f3785c787d7af8fafc85609234c9d3c6ff0"
+            },
+            {
+              "targetMD5": "89b0018831ab110dd894fb7f339be0ab",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-042",
+              "manifestSHA256": "712b305ac77a5a82f67ff453f85cccd60560fa6427c9f1be7a8fd863700582a1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-005",
+              "targetSourceCommit": "6b18445fad203dfa108a9d6057b615f1e251860f"
+            },
+            {
+              "targetMD5": "c119ae732e7a1a7bc2f9de4cd981df70",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-039",
+              "manifestSHA256": "0a70ab4f09fc71b97f540cfe008d5b198d0a5b644524d0d47b214253ca822ac5",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7bf8bfb8c8256e04f13f7cfac51ba2d975970cb6e54b69e4ec0e5748e95f92e3",
+              "targetReleaseTag": "t-dev-012-001",
+              "targetSourceCommit": "efa9b179cf28d5b77d98c1e9e98c8452728c09f1"
+            },
+            {
+              "targetMD5": "169a3744875fb45beb4e4b5392c3cbcf",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-030",
+              "manifestSHA256": "a00fa7c82f0422e55f4eb7aa9989acded013301c6501cb2572d2703a1ed57774",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8287a940e0c41966f88df8fbbb1a441bb129b386ff2657a461f84c795b3fa878",
+              "targetReleaseTag": "t-dev-009-033",
+              "targetSourceCommit": "513a55a3615f5d80e2ecb029a92f8e3c08d26e1a"
+            },
+            {
+              "targetMD5": "6ca99a9c007c923fba70edfc99153db2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-037",
+              "manifestSHA256": "9b4d4346cf3800a91bf291f426a2b6ec652ea341d7bfc35c27978963d86b15cc",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "88eec3e4be678fb825846b66a7ecc96a3aa4243e929ada4478cda54d6efa291b",
+              "targetReleaseTag": "t-dev-011-005",
+              "targetSourceCommit": "85f6dbace5cb40e0420e290ff2ef4dd4136da2ea"
+            },
+            {
+              "targetMD5": "169a3744875fb45beb4e4b5392c3cbcf",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-024",
+              "manifestSHA256": "112f51a0e1eacdc37d580a7efe03aa83066c1dd4ba1912c585f399390c9bd8c3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "898e2241edd146f6569e5f9c71f71061999f1b866fa97fc326a1b555a5871360",
+              "targetReleaseTag": "t-dev-009-018",
+              "targetSourceCommit": "1c99acf242fee7d9e30b3b7ee0a61d15599e5790"
+            },
+            {
+              "targetMD5": "6f60ad0539dd4dd43c6e17ce07ffe679",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-032",
+              "manifestSHA256": "7ae29d906915083e6c3254de265b7335a600836a2e482a823f164ab1c15550bd",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "c1ad8bbd9effb9acaf1961df3c44fa9fa2891105b63b8c7c031088927846a386",
+              "targetReleaseTag": "t-dev-011-001",
+              "targetSourceCommit": "76c5a734fb5988109f4258c08face7c77fd2b6b2"
+            },
+            {
+              "targetMD5": "169a3744875fb45beb4e4b5392c3cbcf",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-027",
+              "manifestSHA256": "77a9d43a617a03c839bfa23401c68b91e4217aeabe884e993fa51363e86f9d6d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "eb3c182d138689c053bc0c7584a6d4bc8506cd698d675484ee7e20dd0360478a",
+              "targetReleaseTag": "t-dev-009-030",
+              "targetSourceCommit": "6c07f477ea651541d9fcfa7f06c23d8a8ff43c85"
+            },
+            {
+              "targetMD5": "e45970244d066173838f58e7b5df595c",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-006",
+              "manifestSHA256": "962681d695a8211bfe2e4b5ee403155bbaf2e48f1a4016ada870a3bc5a0c4b66",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "052dfe22f75c1c83180636a49aa9009d499b8e44b51b2b8aed696117a37bbd06",
+              "targetReleaseTag": "v1.0.7",
+              "targetSourceCommit": "e2cf3ba8fa96f36d05b86cee973ea36d0e55403d"
+            },
+            {
+              "targetMD5": "c119ae732e7a1a7bc2f9de4cd981df70",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-009",
+              "manifestSHA256": "88d79ac428f6ee9f45c2cc6d7969265f140f994548aab9bf79dc7e87f0d1dad3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0ec60b7050a7f67cac5c56c6d1c2595d1a71b070d217da33bdeb301c246cbd69",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7"
+            },
+            {
+              "targetMD5": "c119ae732e7a1a7bc2f9de4cd981df70",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-008",
+              "manifestSHA256": "c3b98f47cae9b0d500bcea4e6b4db29c3c6dbc1925d6d33c0e22037ce1c46a18",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8ec10f40179f4e5fb8ecf1088deb1b1911e89ffe6fdf482af3bb5619e110115b",
+              "targetReleaseTag": "v1.0.11",
+              "targetSourceCommit": "c550fb6c7ea0d4a857d9f6adf14a54409ef93ef4"
+            },
+            {
+              "targetMD5": "c119ae732e7a1a7bc2f9de4cd981df70",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-007",
+              "manifestSHA256": "485336699dbf4292ed97ad78a4f34e244063e515c06d4ba3feb82c4e6343c7aa",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "f7cd43b0f4f94dfa31861d6ea24ff2d411ee70a29bcdcd21187b480ba88274cd",
+              "targetReleaseTag": "v1.0.10",
+              "targetSourceCommit": "b3e9aacd75a342d66fd0f9dea0467b1217726a59"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps/NFC/specter.fap",
+          "targetPath": "/ext/apps/NFC/specter.fap",
+          "sourceMD5": "16c017d5408c06dc96ff07cd1ae16b7f",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip owns the FW Packages Specter adaptation with checked log writes, capacity handling and rollback. Preserve the local build instead of replacing it with a Community FAP. Source review is not physical-device acceptance.",
+          "targetMD5s": [
+            "3c977771bde9b0c6713610e6820e82d1",
+            "4b14604c139d239b72601463302caba3",
+            "8285cd6d97fb7a9eb7479d4b3d9f02a5",
+            "82a9d4a2f00ff861e99d626249336238",
+            "c8f55efdaadcaac57c00ecee9e102656",
+            "e86f4cf1d01d3b354ca218ce5957b431"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "e86f4cf1d01d3b354ca218ce5957b431",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-029",
+              "manifestSHA256": "97829eb43f1962db8ef3499bd35c9f0198a62f22fd6831d71e4445e94a2d237d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "02d2cb15aef2887e21980806812c4f6a2a56cb9d33c1cc6141bcd287fa0de1cb",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "d8b4500ccf97014b079d2161f7d98b39d33978aa"
+            },
+            {
+              "targetMD5": "4b14604c139d239b72601463302caba3",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-035",
+              "manifestSHA256": "0e95e47a6f8eeaf0a48df793893335f22bef6ff065e566b137cb35dd7d6b2bf7",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "2073be6f86bab3aaa85b3a417c56fd2dea0ef3cd1af8fb9ea89665805a757127",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "83f6f3a24bd25f2a2b3726d5920e4c2d30e12d2c"
+            },
+            {
+              "targetMD5": "4b14604c139d239b72601463302caba3",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-036",
+              "manifestSHA256": "a1acf5655cb700e0b215291146d8132ebc8a7da9661e172f5f514f2e73e04bcf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "31c85e01382a29d5652e4ddee5a33132fa0decf7916d6cd150598e3d5ca7ebda",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "8e89b9b1e390614c64629ab415f77b18cb6f2a54"
+            },
+            {
+              "targetMD5": "4b14604c139d239b72601463302caba3",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-034",
+              "manifestSHA256": "99ebcc711246af75e0a6dc2b35f7727b7a8e4d2a9ff6b1b72f306157aa1ff30d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4a72be97601ef7a8748e68a175958bfd0a3417df6d7df2f32d88867e5eeb7ced",
+              "targetReleaseTag": "t-dev-011-003",
+              "targetSourceCommit": "6ce06b32fd834111b0bcdd1d951c40b700923314"
+            },
+            {
+              "targetMD5": "e86f4cf1d01d3b354ca218ce5957b431",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-026",
+              "manifestSHA256": "d98d9f9ec9003e1f945ab4ecb6bc74706fcdf3160cbb28825698287748a0b853",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ab230f03611f857bb1fcbc225e4c6f2e131ff7fe12158385d36109190fed5d4",
+              "targetReleaseTag": "t-dev-009-029",
+              "targetSourceCommit": "fa3b71d8518a182909ea7c5834613752687bbb12"
+            },
+            {
+              "targetMD5": "e86f4cf1d01d3b354ca218ce5957b431",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-028",
+              "manifestSHA256": "f88c28cfd75d2be766f1b1772847644c514583516203e293db9db438d4885aaf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "4b14604c139d239b72601463302caba3",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-038",
+              "manifestSHA256": "eaeea6050e1326b993f0aeb7619b2960897c18552df6eca45b667bc2aed33e1b",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4dbb24280267afb55896d8935eab41cb2835ce9cec5a3c8cf9ee192ba2b55031",
+              "targetReleaseTag": "t-dev-011-006",
+              "targetSourceCommit": "950d58388b5574421c27a733562a671e8ec40b3c"
+            },
+            {
+              "targetMD5": "e86f4cf1d01d3b354ca218ce5957b431",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-031",
+              "manifestSHA256": "8ad9754f3576bbf690e7515f6dd5a3a3c71bb455658173dbbf70fb4b36382287",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "546c647a20f07c6277657a5c0a309041f67d59875b7e78ef189005a4ea7662c3",
+              "targetReleaseTag": "t-dev-009-034",
+              "targetSourceCommit": "dba75d725d5cca882758150d9b0dc0041f8e7d0b"
+            },
+            {
+              "targetMD5": "c8f55efdaadcaac57c00ecee9e102656",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-040",
+              "manifestSHA256": "17249d919aae297b5d9b5819eed5f3602a2d4593a13a6ce1ede95af36724ce3c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "5f85f92d89a0c70e2b1236aa31e095f9faba7c622c7107098fbf7bfb77955533",
+              "targetReleaseTag": "t-dev-012-003",
+              "targetSourceCommit": "668edf8e81c60ba03dca4d528508c67c7a1be1c6"
+            },
+            {
+              "targetMD5": "3c977771bde9b0c6713610e6820e82d1",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-023",
+              "manifestSHA256": "3a7e1b81c2f8a7e3a83a9967833fd4e4e683b2f3ebb9d8b7679d4b91117787e0",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "60cafe6a6bcd2e900e228aa5d4f17308eada0a01260d823010c3fdcbdb75eefe",
+              "targetReleaseTag": "t-dev-009-016",
+              "targetSourceCommit": "42aad5d7e16cdb430fd7bbed1c37cf5164b3a334"
+            },
+            {
+              "targetMD5": "4b14604c139d239b72601463302caba3",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-033",
+              "manifestSHA256": "ecb75b8af3757a4d366d78a50c718421cd53df16211e72a936a880b63ee31f25",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "6a5f3ea0ca082afb49e48941719cfd6577966710d6560301812f29c4c8af8169",
+              "targetReleaseTag": "t-dev-011-002",
+              "targetSourceCommit": "1867a7e6774dcf180e2164ccbb735b4526c5922c"
+            },
+            {
+              "targetMD5": "e86f4cf1d01d3b354ca218ce5957b431",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-025",
+              "manifestSHA256": "cec17d1ace6ffe59509efc637e9d1fa57419706ac0dbb38534fe9f0663ad5594",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7067259ec94778bf5c3286fb3621e7088874eed7fd4931b187b8d1a48077ec2e",
+              "targetReleaseTag": "t-dev-009-025",
+              "targetSourceCommit": "69eb0bd34a69630eec76cabeb638da31c09fa0df"
+            },
+            {
+              "targetMD5": "c8f55efdaadcaac57c00ecee9e102656",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-041",
+              "manifestSHA256": "0c1e616b0e30502b1216285c18203935510edc64b5cd96e7ff7720d07c2ee06f",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-004",
+              "targetSourceCommit": "64ec5f3785c787d7af8fafc85609234c9d3c6ff0"
+            },
+            {
+              "targetMD5": "c8f55efdaadcaac57c00ecee9e102656",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-042",
+              "manifestSHA256": "712b305ac77a5a82f67ff453f85cccd60560fa6427c9f1be7a8fd863700582a1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-005",
+              "targetSourceCommit": "6b18445fad203dfa108a9d6057b615f1e251860f"
+            },
+            {
+              "targetMD5": "82a9d4a2f00ff861e99d626249336238",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-039",
+              "manifestSHA256": "0a70ab4f09fc71b97f540cfe008d5b198d0a5b644524d0d47b214253ca822ac5",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7bf8bfb8c8256e04f13f7cfac51ba2d975970cb6e54b69e4ec0e5748e95f92e3",
+              "targetReleaseTag": "t-dev-012-001",
+              "targetSourceCommit": "efa9b179cf28d5b77d98c1e9e98c8452728c09f1"
+            },
+            {
+              "targetMD5": "e86f4cf1d01d3b354ca218ce5957b431",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-030",
+              "manifestSHA256": "a00fa7c82f0422e55f4eb7aa9989acded013301c6501cb2572d2703a1ed57774",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8287a940e0c41966f88df8fbbb1a441bb129b386ff2657a461f84c795b3fa878",
+              "targetReleaseTag": "t-dev-009-033",
+              "targetSourceCommit": "513a55a3615f5d80e2ecb029a92f8e3c08d26e1a"
+            },
+            {
+              "targetMD5": "8285cd6d97fb7a9eb7479d4b3d9f02a5",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-037",
+              "manifestSHA256": "9b4d4346cf3800a91bf291f426a2b6ec652ea341d7bfc35c27978963d86b15cc",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "88eec3e4be678fb825846b66a7ecc96a3aa4243e929ada4478cda54d6efa291b",
+              "targetReleaseTag": "t-dev-011-005",
+              "targetSourceCommit": "85f6dbace5cb40e0420e290ff2ef4dd4136da2ea"
+            },
+            {
+              "targetMD5": "e86f4cf1d01d3b354ca218ce5957b431",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-024",
+              "manifestSHA256": "112f51a0e1eacdc37d580a7efe03aa83066c1dd4ba1912c585f399390c9bd8c3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "898e2241edd146f6569e5f9c71f71061999f1b866fa97fc326a1b555a5871360",
+              "targetReleaseTag": "t-dev-009-018",
+              "targetSourceCommit": "1c99acf242fee7d9e30b3b7ee0a61d15599e5790"
+            },
+            {
+              "targetMD5": "4b14604c139d239b72601463302caba3",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-032",
+              "manifestSHA256": "7ae29d906915083e6c3254de265b7335a600836a2e482a823f164ab1c15550bd",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "c1ad8bbd9effb9acaf1961df3c44fa9fa2891105b63b8c7c031088927846a386",
+              "targetReleaseTag": "t-dev-011-001",
+              "targetSourceCommit": "76c5a734fb5988109f4258c08face7c77fd2b6b2"
+            },
+            {
+              "targetMD5": "e86f4cf1d01d3b354ca218ce5957b431",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-027",
+              "manifestSHA256": "77a9d43a617a03c839bfa23401c68b91e4217aeabe884e993fa51363e86f9d6d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "eb3c182d138689c053bc0c7584a6d4bc8506cd698d675484ee7e20dd0360478a",
+              "targetReleaseTag": "t-dev-009-030",
+              "targetSourceCommit": "6c07f477ea651541d9fcfa7f06c23d8a8ff43c85"
+            },
+            {
+              "targetMD5": "82a9d4a2f00ff861e99d626249336238",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-009",
+              "manifestSHA256": "88d79ac428f6ee9f45c2cc6d7969265f140f994548aab9bf79dc7e87f0d1dad3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0ec60b7050a7f67cac5c56c6d1c2595d1a71b070d217da33bdeb301c246cbd69",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7"
+            },
+            {
+              "targetMD5": "82a9d4a2f00ff861e99d626249336238",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-008",
+              "manifestSHA256": "c3b98f47cae9b0d500bcea4e6b4db29c3c6dbc1925d6d33c0e22037ce1c46a18",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8ec10f40179f4e5fb8ecf1088deb1b1911e89ffe6fdf482af3bb5619e110115b",
+              "targetReleaseTag": "v1.0.11",
+              "targetSourceCommit": "c550fb6c7ea0d4a857d9f6adf14a54409ef93ef4"
+            },
+            {
+              "targetMD5": "82a9d4a2f00ff861e99d626249336238",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-007",
+              "manifestSHA256": "485336699dbf4292ed97ad78a4f34e244063e515c06d4ba3feb82c4e6343c7aa",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "f7cd43b0f4f94dfa31861d6ea24ff2d411ee70a29bcdcd21187b480ba88274cd",
+              "targetReleaseTag": "v1.0.10",
+              "targetSourceCommit": "b3e9aacd75a342d66fd0f9dea0467b1217726a59"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps/Sub-GHz/Analyzers/freq_analyzer_ext.fap",
+          "targetPath": "/ext/apps/Module One/Sub-GHz/freq_analyzer_ext.fap",
+          "sourceMD5": "3df4915979e526d7d2b8b63a5f6b6100",
+          "disposition": "intentionallyReplaced",
+          "note": "ARF Frequency Analyzer replaces the standalone upstream analyzer; the duplicate target remains absent.",
+          "targetMD5s": [],
+          "targetProvenance": []
+        },
+        {
+          "remotePath": "/ext/apps/Sub-GHz/proto_pirate.fap",
+          "targetPath": "/ext/apps_data/arf_subghz_full/modules/proto_pirate.fap",
+          "sourceMD5": "d1eb11b5a3b19aa8635e996336201012",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip splits reviewed ProtoPirate behavior between Standard Sub-GHz RAW Auto Decode and the isolated ARF module; audit both surfaces by capability.",
+          "targetMD5s": [
+            "17bc5df43d3cdac45f15e84dcb18707b",
+            "2fbc9334beed4b893007dfc77900a950",
+            "6cf06ebf6c949ad817aa6978371430fe",
+            "8148bf80285f10a997ebb5767e5771c1",
+            "9bb93589006137da657d1899d3e6d902",
+            "a463806e786af809fb1a815b2c0c9755",
+            "c0450c529684b76e03ba6c8de015f47e",
+            "c2ee0aa6e97b3b24b64d32ebbf85e40f",
+            "c6ebb95fc21497ba5d8220d81bc377d3",
+            "ca0c24d38b24d937f8e5208164bdaf44",
+            "ddb91b733d836b32b39bbf25ed491ba4",
+            "fe920315d36c72a0b92322a2fd43fbd3"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "8148bf80285f10a997ebb5767e5771c1",
+              "channel": "dev",
+              "releaseTag": "t-dev-012-007",
+              "manifestSHA256": "20e437cc340a3ddbec8ff875d3f1acc6f51d1858df1a29d46a5c7f91b9a7c847",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "4f8d7429e9ed7482372946399b57b949d6e93bff6c78039b04afbb9db0cbe4fe",
+              "targetReleaseTag": "t-dev-012-007",
+              "targetSourceCommit": "1d4b21d672a19dc6b65be5250d89c839716a9313",
+              "firmwareVersion": "t-dev-012-007",
+              "resourcesSHA256": "3eca0805e3b2ee047586ac1edd18de2242dcfe452880a25db688ccc3e84df800"
+            },
+            {
+              "targetMD5": "6cf06ebf6c949ad817aa6978371430fe",
+              "channel": "dev",
+              "releaseTag": "t-dev-004-015",
+              "manifestSHA256": "d79e8508d9c2bd1494cda991e0f3d06300844276510b6df28c5c439a80ec0a48",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "55e23f1976e73e7bff27b345695d484fac8b21cddd522b3c4e96c6b0758028ab",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "2906aad680e5468a9b4adb88cf4f356850d61c8d",
+              "firmwareVersion": "t-dev-004-015",
+              "resourcesSHA256": "ed6532ae775a63efa56c4847719821b93b7f01c28100530b304400bb368d3386"
+            },
+            {
+              "targetMD5": "9bb93589006137da657d1899d3e6d902",
+              "channel": "dev",
+              "releaseTag": "t-dev-007-001",
+              "manifestSHA256": "87a5e52b76d0b8e2f3fee704a9f546a80c5c2d1d13c4d3a66c25734901055d0d",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "9253d71a9fe3396bf9afe81c2a174ad6d08898cdcb17c64139077dd4e86257a4",
+              "targetReleaseTag": "t-dev-007-001",
+              "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
+              "firmwareVersion": "t-dev-007-001",
+              "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "a463806e786af809fb1a815b2c0c9755",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-029",
+              "manifestSHA256": "97829eb43f1962db8ef3499bd35c9f0198a62f22fd6831d71e4445e94a2d237d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "02d2cb15aef2887e21980806812c4f6a2a56cb9d33c1cc6141bcd287fa0de1cb",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "d8b4500ccf97014b079d2161f7d98b39d33978aa"
+            },
+            {
+              "targetMD5": "ca0c24d38b24d937f8e5208164bdaf44",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-035",
+              "manifestSHA256": "0e95e47a6f8eeaf0a48df793893335f22bef6ff065e566b137cb35dd7d6b2bf7",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "2073be6f86bab3aaa85b3a417c56fd2dea0ef3cd1af8fb9ea89665805a757127",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "83f6f3a24bd25f2a2b3726d5920e4c2d30e12d2c"
+            },
+            {
+              "targetMD5": "ca0c24d38b24d937f8e5208164bdaf44",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-036",
+              "manifestSHA256": "a1acf5655cb700e0b215291146d8132ebc8a7da9661e172f5f514f2e73e04bcf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "31c85e01382a29d5652e4ddee5a33132fa0decf7916d6cd150598e3d5ca7ebda",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "8e89b9b1e390614c64629ab415f77b18cb6f2a54"
+            },
+            {
+              "targetMD5": "6cf06ebf6c949ad817aa6978371430fe",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-015",
+              "manifestSHA256": "61782a3fdc9d43af8118105d7428a118b87109fe44f69a448915f31afe9e7627",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "3852ed60544a03798323eb0e79d0a89a1c84048252bb9193a9e2606d5a06a7cf",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "e2d03acda01a8f71f9b80719fc788f2cf6a42f6a"
+            },
+            {
+              "targetMD5": "ca0c24d38b24d937f8e5208164bdaf44",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-034",
+              "manifestSHA256": "99ebcc711246af75e0a6dc2b35f7727b7a8e4d2a9ff6b1b72f306157aa1ff30d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4a72be97601ef7a8748e68a175958bfd0a3417df6d7df2f32d88867e5eeb7ced",
+              "targetReleaseTag": "t-dev-011-003",
+              "targetSourceCommit": "6ce06b32fd834111b0bcdd1d951c40b700923314"
+            },
+            {
+              "targetMD5": "a463806e786af809fb1a815b2c0c9755",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-026",
+              "manifestSHA256": "d98d9f9ec9003e1f945ab4ecb6bc74706fcdf3160cbb28825698287748a0b853",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ab230f03611f857bb1fcbc225e4c6f2e131ff7fe12158385d36109190fed5d4",
+              "targetReleaseTag": "t-dev-009-029",
+              "targetSourceCommit": "fa3b71d8518a182909ea7c5834613752687bbb12"
+            },
+            {
+              "targetMD5": "a463806e786af809fb1a815b2c0c9755",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-028",
+              "manifestSHA256": "f88c28cfd75d2be766f1b1772847644c514583516203e293db9db438d4885aaf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "ca0c24d38b24d937f8e5208164bdaf44",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-038",
+              "manifestSHA256": "eaeea6050e1326b993f0aeb7619b2960897c18552df6eca45b667bc2aed33e1b",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4dbb24280267afb55896d8935eab41cb2835ce9cec5a3c8cf9ee192ba2b55031",
+              "targetReleaseTag": "t-dev-011-006",
+              "targetSourceCommit": "950d58388b5574421c27a733562a671e8ec40b3c"
+            },
+            {
+              "targetMD5": "6cf06ebf6c949ad817aa6978371430fe",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-005",
+              "manifestSHA256": "f469e91db78f77449f1d6ff2853a8b70479a6cb635f5f6205818cef421b759be",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ed1b743291a06c5fb45ce95a5843fcadf3de96a75811fb50a9ddad808bfc19c",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "8458827d6f0fd385661ce9da52cd73ce5ec21286"
+            },
+            {
+              "targetMD5": "a463806e786af809fb1a815b2c0c9755",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-031",
+              "manifestSHA256": "8ad9754f3576bbf690e7515f6dd5a3a3c71bb455658173dbbf70fb4b36382287",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "546c647a20f07c6277657a5c0a309041f67d59875b7e78ef189005a4ea7662c3",
+              "targetReleaseTag": "t-dev-009-034",
+              "targetSourceCommit": "dba75d725d5cca882758150d9b0dc0041f8e7d0b"
+            },
+            {
+              "targetMD5": "17bc5df43d3cdac45f15e84dcb18707b",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-040",
+              "manifestSHA256": "17249d919aae297b5d9b5819eed5f3602a2d4593a13a6ce1ede95af36724ce3c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "5f85f92d89a0c70e2b1236aa31e095f9faba7c622c7107098fbf7bfb77955533",
+              "targetReleaseTag": "t-dev-012-003",
+              "targetSourceCommit": "668edf8e81c60ba03dca4d528508c67c7a1be1c6"
+            },
+            {
+              "targetMD5": "6cf06ebf6c949ad817aa6978371430fe",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-023",
+              "manifestSHA256": "3a7e1b81c2f8a7e3a83a9967833fd4e4e683b2f3ebb9d8b7679d4b91117787e0",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "60cafe6a6bcd2e900e228aa5d4f17308eada0a01260d823010c3fdcbdb75eefe",
+              "targetReleaseTag": "t-dev-009-016",
+              "targetSourceCommit": "42aad5d7e16cdb430fd7bbed1c37cf5164b3a334"
+            },
+            {
+              "targetMD5": "ca0c24d38b24d937f8e5208164bdaf44",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-033",
+              "manifestSHA256": "ecb75b8af3757a4d366d78a50c718421cd53df16211e72a936a880b63ee31f25",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "6a5f3ea0ca082afb49e48941719cfd6577966710d6560301812f29c4c8af8169",
+              "targetReleaseTag": "t-dev-011-002",
+              "targetSourceCommit": "1867a7e6774dcf180e2164ccbb735b4526c5922c"
+            },
+            {
+              "targetMD5": "a463806e786af809fb1a815b2c0c9755",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-025",
+              "manifestSHA256": "cec17d1ace6ffe59509efc637e9d1fa57419706ac0dbb38534fe9f0663ad5594",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7067259ec94778bf5c3286fb3621e7088874eed7fd4931b187b8d1a48077ec2e",
+              "targetReleaseTag": "t-dev-009-025",
+              "targetSourceCommit": "69eb0bd34a69630eec76cabeb638da31c09fa0df"
+            },
+            {
+              "targetMD5": "ddb91b733d836b32b39bbf25ed491ba4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-041",
+              "manifestSHA256": "0c1e616b0e30502b1216285c18203935510edc64b5cd96e7ff7720d07c2ee06f",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-004",
+              "targetSourceCommit": "64ec5f3785c787d7af8fafc85609234c9d3c6ff0"
+            },
+            {
+              "targetMD5": "ddb91b733d836b32b39bbf25ed491ba4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-042",
+              "manifestSHA256": "712b305ac77a5a82f67ff453f85cccd60560fa6427c9f1be7a8fd863700582a1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-005",
+              "targetSourceCommit": "6b18445fad203dfa108a9d6057b615f1e251860f"
+            },
+            {
+              "targetMD5": "c6ebb95fc21497ba5d8220d81bc377d3",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-039",
+              "manifestSHA256": "0a70ab4f09fc71b97f540cfe008d5b198d0a5b644524d0d47b214253ca822ac5",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7bf8bfb8c8256e04f13f7cfac51ba2d975970cb6e54b69e4ec0e5748e95f92e3",
+              "targetReleaseTag": "t-dev-012-001",
+              "targetSourceCommit": "efa9b179cf28d5b77d98c1e9e98c8452728c09f1"
+            },
+            {
+              "targetMD5": "6cf06ebf6c949ad817aa6978371430fe",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-008",
+              "manifestSHA256": "1d2d9cf822e08cd9f2c76a75d9a5fc8a468779ce0076f69cf02c15c2cb40090c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7e66feae8a2431172b2e30894905c37a25893a14b2ba073ac72fe3d556a2592f",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "cf5f27221bf42d3dd98a5634c62feaabf305e34b"
+            },
+            {
+              "targetMD5": "a463806e786af809fb1a815b2c0c9755",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-030",
+              "manifestSHA256": "a00fa7c82f0422e55f4eb7aa9989acded013301c6501cb2572d2703a1ed57774",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8287a940e0c41966f88df8fbbb1a441bb129b386ff2657a461f84c795b3fa878",
+              "targetReleaseTag": "t-dev-009-033",
+              "targetSourceCommit": "513a55a3615f5d80e2ecb029a92f8e3c08d26e1a"
+            },
+            {
+              "targetMD5": "fe920315d36c72a0b92322a2fd43fbd3",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-037",
+              "manifestSHA256": "9b4d4346cf3800a91bf291f426a2b6ec652ea341d7bfc35c27978963d86b15cc",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "88eec3e4be678fb825846b66a7ecc96a3aa4243e929ada4478cda54d6efa291b",
+              "targetReleaseTag": "t-dev-011-005",
+              "targetSourceCommit": "85f6dbace5cb40e0420e290ff2ef4dd4136da2ea"
+            },
+            {
+              "targetMD5": "a463806e786af809fb1a815b2c0c9755",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-024",
+              "manifestSHA256": "112f51a0e1eacdc37d580a7efe03aa83066c1dd4ba1912c585f399390c9bd8c3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "898e2241edd146f6569e5f9c71f71061999f1b866fa97fc326a1b555a5871360",
+              "targetReleaseTag": "t-dev-009-018",
+              "targetSourceCommit": "1c99acf242fee7d9e30b3b7ee0a61d15599e5790"
+            },
+            {
+              "targetMD5": "6cf06ebf6c949ad817aa6978371430fe",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-007",
+              "manifestSHA256": "f2ab7b5b164780c313a268043a3115bac6e7b41d9b746fee47def242ad3cd6c1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d0d08d4728d9ace2b3fae62c7e5b903d8e1296cc176fb924025cb0148c0aed0",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "89905fa8da20f1ad165b6b2615578d5b66326e75"
+            },
+            {
+              "targetMD5": "ca0c24d38b24d937f8e5208164bdaf44",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-032",
+              "manifestSHA256": "7ae29d906915083e6c3254de265b7335a600836a2e482a823f164ab1c15550bd",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "c1ad8bbd9effb9acaf1961df3c44fa9fa2891105b63b8c7c031088927846a386",
+              "targetReleaseTag": "t-dev-011-001",
+              "targetSourceCommit": "76c5a734fb5988109f4258c08face7c77fd2b6b2"
+            },
+            {
+              "targetMD5": "a463806e786af809fb1a815b2c0c9755",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-027",
+              "manifestSHA256": "77a9d43a617a03c839bfa23401c68b91e4217aeabe884e993fa51363e86f9d6d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "eb3c182d138689c053bc0c7584a6d4bc8506cd698d675484ee7e20dd0360478a",
+              "targetReleaseTag": "t-dev-009-030",
+              "targetSourceCommit": "6c07f477ea651541d9fcfa7f06c23d8a8ff43c85"
+            },
+            {
+              "targetMD5": "2fbc9334beed4b893007dfc77900a950",
+              "channel": "stable",
+              "releaseTag": "v1.0.6",
+              "manifestSHA256": "d887e3aabfff457dc9b4a3e8b53c2ad51a97d7da251892325dfbac1d0c914258",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "1c4d89691cd373e3b074cd4fce6a1e4967fb70ecb84faf676b6a510ab5346335",
+              "targetReleaseTag": "v1.0.6",
+              "targetSourceCommit": "8ab2ccdf7a34bbf3e07f2d4cbd459de1c6de8758",
+              "firmwareVersion": "t-flppr-fw-006",
+              "resourcesSHA256": "09c42a4719e2d0a30942b8f71ac51da739c5a30d5ed75c2ff1ac2dbe3397dd8c"
+            },
+            {
+              "targetMD5": "c6ebb95fc21497ba5d8220d81bc377d3",
+              "channel": "stable",
+              "releaseTag": "v1.0.12",
+              "manifestSHA256": "25008379c4df0f8277bf1390f03b4f34d05eb27b27867bd93bf9688fd3c0a5b6",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "fb942465a6acbb46f1d4db833018a5e3e3ce4bcac6328cdefc69aed43345d492",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7",
+              "firmwareVersion": "t-flppr-fw-012",
+              "resourcesSHA256": "ffc6b07002fdf4a597c8728cc08ade877ab960607048b31858374814f3151ad8"
+            },
+            {
+              "targetMD5": "c2ee0aa6e97b3b24b64d32ebbf85e40f",
+              "channel": "stable",
+              "releaseTag": "v1.0.4",
+              "manifestSHA256": "dc71dde47d3f68c38ec771ba8b6b3fb1409cab708a95b332df79f5fd1637a7f9",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "fe2580df2aaad3991a225fc5f2637bb5f6d775990880307490158c36729f240a",
+              "targetReleaseTag": "v1.0.4",
+              "targetSourceCommit": "b5f8f76ea564fe0e4d447b1f3d85dbac168bad25",
+              "firmwareVersion": "t-flppr-fw-004",
+              "resourcesSHA256": "267c7a2c86d98f383a3898b25ad38337088e0af581b8be2d0561220affd4996a"
+            },
+            {
+              "targetMD5": "c0450c529684b76e03ba6c8de015f47e",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-006",
+              "manifestSHA256": "962681d695a8211bfe2e4b5ee403155bbaf2e48f1a4016ada870a3bc5a0c4b66",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "052dfe22f75c1c83180636a49aa9009d499b8e44b51b2b8aed696117a37bbd06",
+              "targetReleaseTag": "v1.0.7",
+              "targetSourceCommit": "e2cf3ba8fa96f36d05b86cee973ea36d0e55403d"
+            },
+            {
+              "targetMD5": "c0450c529684b76e03ba6c8de015f47e",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-004",
+              "manifestSHA256": "ecb111e05784eff7b57d1e5e0fef25152d74a6829ad8c11387886eea4e3df8f8",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0b28b0d8d5dc00764a30280bf78545cffbb526f227cb5da42df27801a011206e",
+              "targetReleaseTag": "v1.0.7",
+              "targetSourceCommit": "eba1cfd8cfb022d788433bd540a82cc2e4e25245"
+            },
+            {
+              "targetMD5": "c6ebb95fc21497ba5d8220d81bc377d3",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-009",
+              "manifestSHA256": "88d79ac428f6ee9f45c2cc6d7969265f140f994548aab9bf79dc7e87f0d1dad3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0ec60b7050a7f67cac5c56c6d1c2595d1a71b070d217da33bdeb301c246cbd69",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7"
+            },
+            {
+              "targetMD5": "c6ebb95fc21497ba5d8220d81bc377d3",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-008",
+              "manifestSHA256": "c3b98f47cae9b0d500bcea4e6b4db29c3c6dbc1925d6d33c0e22037ce1c46a18",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8ec10f40179f4e5fb8ecf1088deb1b1911e89ffe6fdf482af3bb5619e110115b",
+              "targetReleaseTag": "v1.0.11",
+              "targetSourceCommit": "c550fb6c7ea0d4a857d9f6adf14a54409ef93ef4"
+            },
+            {
+              "targetMD5": "2fbc9334beed4b893007dfc77900a950",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-003",
+              "manifestSHA256": "28d771c6017aa9e630dbfe6cc2e63423e2ef1018b58c4f57515ee99f8f5dc918",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "d658cb783f8c4a38493e5c6dd5f4ac1ca0dd6a5113394a71eb86e0cc455573c0",
+              "targetReleaseTag": "v1.0.6",
+              "targetSourceCommit": "8ab2ccdf7a34bbf3e07f2d4cbd459de1c6de8758"
+            },
+            {
+              "targetMD5": "c2ee0aa6e97b3b24b64d32ebbf85e40f",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-001",
+              "manifestSHA256": "62fc425cfb89417fbfc3b0c5ecc83bd3daeaf3dc8ed2b80a6a850137edc214a2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "efb1d259115fcd938eb16b7548231052d75a739870a9fb66af075116aca9b552",
+              "targetReleaseTag": "v1.0.4",
+              "targetSourceCommit": "49b47de9044c1b135b31c0612740f4533c8d6eef"
+            },
+            {
+              "targetMD5": "c6ebb95fc21497ba5d8220d81bc377d3",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-007",
+              "manifestSHA256": "485336699dbf4292ed97ad78a4f34e244063e515c06d4ba3feb82c4e6343c7aa",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "f7cd43b0f4f94dfa31861d6ea24ff2d411ee70a29bcdcd21187b480ba88274cd",
+              "targetReleaseTag": "v1.0.10",
+              "targetSourceCommit": "b3e9aacd75a342d66fd0f9dea0467b1217726a59"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps/Sub-GHz/subghz_bruteforcer.fap",
+          "targetPath": "/ext/apps_data/arf_subghz_full/modules/subghz_bruteforcer.fap",
+          "sourceMD5": "742ad2471fd56e6894134725de864cd7",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip keeps the isolated ARF module and radio broker integration.",
+          "targetMD5s": [
+            "065d52efb6e5e01656e7c646d8b603eb",
+            "14ee3d5656c80afa030e387af82859c5",
+            "385ad7748fe2ac26aa3182c7a739138f",
+            "8170a9c2ea8e70e0686b40e33ac338b9",
+            "8f72844faf52f1b80539176257bed519",
+            "905c7d30fab8ade3ce6c9f8b0a31eda3",
+            "996909629616e46a820b59cdca12bee8",
+            "a58472fc35f515c9e9cd6a495ca88cda",
+            "bfd79b8c8ef439032fb92e49a0704ab6",
+            "f6f83fd4b285e7b9dcc1883a8f1a64f2"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "bfd79b8c8ef439032fb92e49a0704ab6",
+              "channel": "dev",
+              "releaseTag": "t-dev-012-007",
+              "manifestSHA256": "20e437cc340a3ddbec8ff875d3f1acc6f51d1858df1a29d46a5c7f91b9a7c847",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "4f8d7429e9ed7482372946399b57b949d6e93bff6c78039b04afbb9db0cbe4fe",
+              "targetReleaseTag": "t-dev-012-007",
+              "targetSourceCommit": "1d4b21d672a19dc6b65be5250d89c839716a9313",
+              "firmwareVersion": "t-dev-012-007",
+              "resourcesSHA256": "3eca0805e3b2ee047586ac1edd18de2242dcfe452880a25db688ccc3e84df800"
+            },
+            {
+              "targetMD5": "8f72844faf52f1b80539176257bed519",
+              "channel": "dev",
+              "releaseTag": "t-dev-004-015",
+              "manifestSHA256": "d79e8508d9c2bd1494cda991e0f3d06300844276510b6df28c5c439a80ec0a48",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "55e23f1976e73e7bff27b345695d484fac8b21cddd522b3c4e96c6b0758028ab",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "2906aad680e5468a9b4adb88cf4f356850d61c8d",
+              "firmwareVersion": "t-dev-004-015",
+              "resourcesSHA256": "ed6532ae775a63efa56c4847719821b93b7f01c28100530b304400bb368d3386"
+            },
+            {
+              "targetMD5": "905c7d30fab8ade3ce6c9f8b0a31eda3",
+              "channel": "dev",
+              "releaseTag": "t-dev-007-001",
+              "manifestSHA256": "87a5e52b76d0b8e2f3fee704a9f546a80c5c2d1d13c4d3a66c25734901055d0d",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "9253d71a9fe3396bf9afe81c2a174ad6d08898cdcb17c64139077dd4e86257a4",
+              "targetReleaseTag": "t-dev-007-001",
+              "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
+              "firmwareVersion": "t-dev-007-001",
+              "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "996909629616e46a820b59cdca12bee8",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-029",
+              "manifestSHA256": "97829eb43f1962db8ef3499bd35c9f0198a62f22fd6831d71e4445e94a2d237d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "02d2cb15aef2887e21980806812c4f6a2a56cb9d33c1cc6141bcd287fa0de1cb",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "d8b4500ccf97014b079d2161f7d98b39d33978aa"
+            },
+            {
+              "targetMD5": "385ad7748fe2ac26aa3182c7a739138f",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-035",
+              "manifestSHA256": "0e95e47a6f8eeaf0a48df793893335f22bef6ff065e566b137cb35dd7d6b2bf7",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "2073be6f86bab3aaa85b3a417c56fd2dea0ef3cd1af8fb9ea89665805a757127",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "83f6f3a24bd25f2a2b3726d5920e4c2d30e12d2c"
+            },
+            {
+              "targetMD5": "385ad7748fe2ac26aa3182c7a739138f",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-036",
+              "manifestSHA256": "a1acf5655cb700e0b215291146d8132ebc8a7da9661e172f5f514f2e73e04bcf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "31c85e01382a29d5652e4ddee5a33132fa0decf7916d6cd150598e3d5ca7ebda",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "8e89b9b1e390614c64629ab415f77b18cb6f2a54"
+            },
+            {
+              "targetMD5": "8f72844faf52f1b80539176257bed519",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-015",
+              "manifestSHA256": "61782a3fdc9d43af8118105d7428a118b87109fe44f69a448915f31afe9e7627",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "3852ed60544a03798323eb0e79d0a89a1c84048252bb9193a9e2606d5a06a7cf",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "e2d03acda01a8f71f9b80719fc788f2cf6a42f6a"
+            },
+            {
+              "targetMD5": "385ad7748fe2ac26aa3182c7a739138f",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-034",
+              "manifestSHA256": "99ebcc711246af75e0a6dc2b35f7727b7a8e4d2a9ff6b1b72f306157aa1ff30d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4a72be97601ef7a8748e68a175958bfd0a3417df6d7df2f32d88867e5eeb7ced",
+              "targetReleaseTag": "t-dev-011-003",
+              "targetSourceCommit": "6ce06b32fd834111b0bcdd1d951c40b700923314"
+            },
+            {
+              "targetMD5": "996909629616e46a820b59cdca12bee8",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-026",
+              "manifestSHA256": "d98d9f9ec9003e1f945ab4ecb6bc74706fcdf3160cbb28825698287748a0b853",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ab230f03611f857bb1fcbc225e4c6f2e131ff7fe12158385d36109190fed5d4",
+              "targetReleaseTag": "t-dev-009-029",
+              "targetSourceCommit": "fa3b71d8518a182909ea7c5834613752687bbb12"
+            },
+            {
+              "targetMD5": "996909629616e46a820b59cdca12bee8",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-028",
+              "manifestSHA256": "f88c28cfd75d2be766f1b1772847644c514583516203e293db9db438d4885aaf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "385ad7748fe2ac26aa3182c7a739138f",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-038",
+              "manifestSHA256": "eaeea6050e1326b993f0aeb7619b2960897c18552df6eca45b667bc2aed33e1b",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4dbb24280267afb55896d8935eab41cb2835ce9cec5a3c8cf9ee192ba2b55031",
+              "targetReleaseTag": "t-dev-011-006",
+              "targetSourceCommit": "950d58388b5574421c27a733562a671e8ec40b3c"
+            },
+            {
+              "targetMD5": "8f72844faf52f1b80539176257bed519",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-005",
+              "manifestSHA256": "f469e91db78f77449f1d6ff2853a8b70479a6cb635f5f6205818cef421b759be",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ed1b743291a06c5fb45ce95a5843fcadf3de96a75811fb50a9ddad808bfc19c",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "8458827d6f0fd385661ce9da52cd73ce5ec21286"
+            },
+            {
+              "targetMD5": "996909629616e46a820b59cdca12bee8",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-031",
+              "manifestSHA256": "8ad9754f3576bbf690e7515f6dd5a3a3c71bb455658173dbbf70fb4b36382287",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "546c647a20f07c6277657a5c0a309041f67d59875b7e78ef189005a4ea7662c3",
+              "targetReleaseTag": "t-dev-009-034",
+              "targetSourceCommit": "dba75d725d5cca882758150d9b0dc0041f8e7d0b"
+            },
+            {
+              "targetMD5": "065d52efb6e5e01656e7c646d8b603eb",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-040",
+              "manifestSHA256": "17249d919aae297b5d9b5819eed5f3602a2d4593a13a6ce1ede95af36724ce3c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "5f85f92d89a0c70e2b1236aa31e095f9faba7c622c7107098fbf7bfb77955533",
+              "targetReleaseTag": "t-dev-012-003",
+              "targetSourceCommit": "668edf8e81c60ba03dca4d528508c67c7a1be1c6"
+            },
+            {
+              "targetMD5": "8f72844faf52f1b80539176257bed519",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-023",
+              "manifestSHA256": "3a7e1b81c2f8a7e3a83a9967833fd4e4e683b2f3ebb9d8b7679d4b91117787e0",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "60cafe6a6bcd2e900e228aa5d4f17308eada0a01260d823010c3fdcbdb75eefe",
+              "targetReleaseTag": "t-dev-009-016",
+              "targetSourceCommit": "42aad5d7e16cdb430fd7bbed1c37cf5164b3a334"
+            },
+            {
+              "targetMD5": "385ad7748fe2ac26aa3182c7a739138f",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-033",
+              "manifestSHA256": "ecb75b8af3757a4d366d78a50c718421cd53df16211e72a936a880b63ee31f25",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "6a5f3ea0ca082afb49e48941719cfd6577966710d6560301812f29c4c8af8169",
+              "targetReleaseTag": "t-dev-011-002",
+              "targetSourceCommit": "1867a7e6774dcf180e2164ccbb735b4526c5922c"
+            },
+            {
+              "targetMD5": "996909629616e46a820b59cdca12bee8",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-025",
+              "manifestSHA256": "cec17d1ace6ffe59509efc637e9d1fa57419706ac0dbb38534fe9f0663ad5594",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7067259ec94778bf5c3286fb3621e7088874eed7fd4931b187b8d1a48077ec2e",
+              "targetReleaseTag": "t-dev-009-025",
+              "targetSourceCommit": "69eb0bd34a69630eec76cabeb638da31c09fa0df"
+            },
+            {
+              "targetMD5": "bfd79b8c8ef439032fb92e49a0704ab6",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-041",
+              "manifestSHA256": "0c1e616b0e30502b1216285c18203935510edc64b5cd96e7ff7720d07c2ee06f",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-004",
+              "targetSourceCommit": "64ec5f3785c787d7af8fafc85609234c9d3c6ff0"
+            },
+            {
+              "targetMD5": "bfd79b8c8ef439032fb92e49a0704ab6",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-042",
+              "manifestSHA256": "712b305ac77a5a82f67ff453f85cccd60560fa6427c9f1be7a8fd863700582a1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-005",
+              "targetSourceCommit": "6b18445fad203dfa108a9d6057b615f1e251860f"
+            },
+            {
+              "targetMD5": "f6f83fd4b285e7b9dcc1883a8f1a64f2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-039",
+              "manifestSHA256": "0a70ab4f09fc71b97f540cfe008d5b198d0a5b644524d0d47b214253ca822ac5",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7bf8bfb8c8256e04f13f7cfac51ba2d975970cb6e54b69e4ec0e5748e95f92e3",
+              "targetReleaseTag": "t-dev-012-001",
+              "targetSourceCommit": "efa9b179cf28d5b77d98c1e9e98c8452728c09f1"
+            },
+            {
+              "targetMD5": "8f72844faf52f1b80539176257bed519",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-008",
+              "manifestSHA256": "1d2d9cf822e08cd9f2c76a75d9a5fc8a468779ce0076f69cf02c15c2cb40090c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7e66feae8a2431172b2e30894905c37a25893a14b2ba073ac72fe3d556a2592f",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "cf5f27221bf42d3dd98a5634c62feaabf305e34b"
+            },
+            {
+              "targetMD5": "996909629616e46a820b59cdca12bee8",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-030",
+              "manifestSHA256": "a00fa7c82f0422e55f4eb7aa9989acded013301c6501cb2572d2703a1ed57774",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8287a940e0c41966f88df8fbbb1a441bb129b386ff2657a461f84c795b3fa878",
+              "targetReleaseTag": "t-dev-009-033",
+              "targetSourceCommit": "513a55a3615f5d80e2ecb029a92f8e3c08d26e1a"
+            },
+            {
+              "targetMD5": "14ee3d5656c80afa030e387af82859c5",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-037",
+              "manifestSHA256": "9b4d4346cf3800a91bf291f426a2b6ec652ea341d7bfc35c27978963d86b15cc",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "88eec3e4be678fb825846b66a7ecc96a3aa4243e929ada4478cda54d6efa291b",
+              "targetReleaseTag": "t-dev-011-005",
+              "targetSourceCommit": "85f6dbace5cb40e0420e290ff2ef4dd4136da2ea"
+            },
+            {
+              "targetMD5": "996909629616e46a820b59cdca12bee8",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-024",
+              "manifestSHA256": "112f51a0e1eacdc37d580a7efe03aa83066c1dd4ba1912c585f399390c9bd8c3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "898e2241edd146f6569e5f9c71f71061999f1b866fa97fc326a1b555a5871360",
+              "targetReleaseTag": "t-dev-009-018",
+              "targetSourceCommit": "1c99acf242fee7d9e30b3b7ee0a61d15599e5790"
+            },
+            {
+              "targetMD5": "8f72844faf52f1b80539176257bed519",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-007",
+              "manifestSHA256": "f2ab7b5b164780c313a268043a3115bac6e7b41d9b746fee47def242ad3cd6c1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d0d08d4728d9ace2b3fae62c7e5b903d8e1296cc176fb924025cb0148c0aed0",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "89905fa8da20f1ad165b6b2615578d5b66326e75"
+            },
+            {
+              "targetMD5": "385ad7748fe2ac26aa3182c7a739138f",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-032",
+              "manifestSHA256": "7ae29d906915083e6c3254de265b7335a600836a2e482a823f164ab1c15550bd",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "c1ad8bbd9effb9acaf1961df3c44fa9fa2891105b63b8c7c031088927846a386",
+              "targetReleaseTag": "t-dev-011-001",
+              "targetSourceCommit": "76c5a734fb5988109f4258c08face7c77fd2b6b2"
+            },
+            {
+              "targetMD5": "996909629616e46a820b59cdca12bee8",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-027",
+              "manifestSHA256": "77a9d43a617a03c839bfa23401c68b91e4217aeabe884e993fa51363e86f9d6d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "eb3c182d138689c053bc0c7584a6d4bc8506cd698d675484ee7e20dd0360478a",
+              "targetReleaseTag": "t-dev-009-030",
+              "targetSourceCommit": "6c07f477ea651541d9fcfa7f06c23d8a8ff43c85"
+            },
+            {
+              "targetMD5": "8170a9c2ea8e70e0686b40e33ac338b9",
+              "channel": "stable",
+              "releaseTag": "v1.0.6",
+              "manifestSHA256": "d887e3aabfff457dc9b4a3e8b53c2ad51a97d7da251892325dfbac1d0c914258",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "1c4d89691cd373e3b074cd4fce6a1e4967fb70ecb84faf676b6a510ab5346335",
+              "targetReleaseTag": "v1.0.6",
+              "targetSourceCommit": "8ab2ccdf7a34bbf3e07f2d4cbd459de1c6de8758",
+              "firmwareVersion": "t-flppr-fw-006",
+              "resourcesSHA256": "09c42a4719e2d0a30942b8f71ac51da739c5a30d5ed75c2ff1ac2dbe3397dd8c"
+            },
+            {
+              "targetMD5": "f6f83fd4b285e7b9dcc1883a8f1a64f2",
+              "channel": "stable",
+              "releaseTag": "v1.0.12",
+              "manifestSHA256": "25008379c4df0f8277bf1390f03b4f34d05eb27b27867bd93bf9688fd3c0a5b6",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "fb942465a6acbb46f1d4db833018a5e3e3ce4bcac6328cdefc69aed43345d492",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7",
+              "firmwareVersion": "t-flppr-fw-012",
+              "resourcesSHA256": "ffc6b07002fdf4a597c8728cc08ade877ab960607048b31858374814f3151ad8"
+            },
+            {
+              "targetMD5": "8170a9c2ea8e70e0686b40e33ac338b9",
+              "channel": "stable",
+              "releaseTag": "v1.0.4",
+              "manifestSHA256": "dc71dde47d3f68c38ec771ba8b6b3fb1409cab708a95b332df79f5fd1637a7f9",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "fe2580df2aaad3991a225fc5f2637bb5f6d775990880307490158c36729f240a",
+              "targetReleaseTag": "v1.0.4",
+              "targetSourceCommit": "b5f8f76ea564fe0e4d447b1f3d85dbac168bad25",
+              "firmwareVersion": "t-flppr-fw-004",
+              "resourcesSHA256": "267c7a2c86d98f383a3898b25ad38337088e0af581b8be2d0561220affd4996a"
+            },
+            {
+              "targetMD5": "a58472fc35f515c9e9cd6a495ca88cda",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-006",
+              "manifestSHA256": "962681d695a8211bfe2e4b5ee403155bbaf2e48f1a4016ada870a3bc5a0c4b66",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "052dfe22f75c1c83180636a49aa9009d499b8e44b51b2b8aed696117a37bbd06",
+              "targetReleaseTag": "v1.0.7",
+              "targetSourceCommit": "e2cf3ba8fa96f36d05b86cee973ea36d0e55403d"
+            },
+            {
+              "targetMD5": "a58472fc35f515c9e9cd6a495ca88cda",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-004",
+              "manifestSHA256": "ecb111e05784eff7b57d1e5e0fef25152d74a6829ad8c11387886eea4e3df8f8",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0b28b0d8d5dc00764a30280bf78545cffbb526f227cb5da42df27801a011206e",
+              "targetReleaseTag": "v1.0.7",
+              "targetSourceCommit": "eba1cfd8cfb022d788433bd540a82cc2e4e25245"
+            },
+            {
+              "targetMD5": "f6f83fd4b285e7b9dcc1883a8f1a64f2",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-009",
+              "manifestSHA256": "88d79ac428f6ee9f45c2cc6d7969265f140f994548aab9bf79dc7e87f0d1dad3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0ec60b7050a7f67cac5c56c6d1c2595d1a71b070d217da33bdeb301c246cbd69",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7"
+            },
+            {
+              "targetMD5": "f6f83fd4b285e7b9dcc1883a8f1a64f2",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-008",
+              "manifestSHA256": "c3b98f47cae9b0d500bcea4e6b4db29c3c6dbc1925d6d33c0e22037ce1c46a18",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8ec10f40179f4e5fb8ecf1088deb1b1911e89ffe6fdf482af3bb5619e110115b",
+              "targetReleaseTag": "v1.0.11",
+              "targetSourceCommit": "c550fb6c7ea0d4a857d9f6adf14a54409ef93ef4"
+            },
+            {
+              "targetMD5": "8170a9c2ea8e70e0686b40e33ac338b9",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-003",
+              "manifestSHA256": "28d771c6017aa9e630dbfe6cc2e63423e2ef1018b58c4f57515ee99f8f5dc918",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "d658cb783f8c4a38493e5c6dd5f4ac1ca0dd6a5113394a71eb86e0cc455573c0",
+              "targetReleaseTag": "v1.0.6",
+              "targetSourceCommit": "8ab2ccdf7a34bbf3e07f2d4cbd459de1c6de8758"
+            },
+            {
+              "targetMD5": "8170a9c2ea8e70e0686b40e33ac338b9",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-001",
+              "manifestSHA256": "62fc425cfb89417fbfc3b0c5ecc83bd3daeaf3dc8ed2b80a6a850137edc214a2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "efb1d259115fcd938eb16b7548231052d75a739870a9fb66af075116aca9b552",
+              "targetReleaseTag": "v1.0.4",
+              "targetSourceCommit": "49b47de9044c1b135b31c0612740f4533c8d6eef"
+            },
+            {
+              "targetMD5": "f6f83fd4b285e7b9dcc1883a8f1a64f2",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-007",
+              "manifestSHA256": "485336699dbf4292ed97ad78a4f34e244063e515c06d4ba3feb82c4e6343c7aa",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "f7cd43b0f4f94dfa31861d6ea24ff2d411ee70a29bcdcd21187b480ba88274cd",
+              "targetReleaseTag": "v1.0.10",
+              "targetSourceCommit": "b3e9aacd75a342d66fd0f9dea0467b1217726a59"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps/Sub-GHz/subghz_wardriving.fap",
+          "targetPath": "/ext/apps/Sub-GHz/subghz_wardriving.fap",
+          "sourceMD5": "d6d1813997ba5fb2d97076314e1df78d",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip keeps its API 88 and iPhone GPS bridge integration.",
+          "targetMD5s": [
+            "07fb327911691a42fd1252f02e5f43b2",
+            "0ee6bd02bffdfd93a081a6bed26b336b",
+            "21ee60ffb23d1cdfd0498f036e6c0d18",
+            "40b56f7de3724b1bb295126166297ef5",
+            "5cd2be0ce8c3ce7a3759dbd051bc1869",
+            "70624cf86fdb167ae35764b30c5aceb9",
+            "7cd4e29d162042e48b57c1fb3139db93",
+            "8bd8e2a3b77faf82277de8e0f2110ba6",
+            "acd09ebb3c186c0531458f0844c310dc",
+            "af8626c22c7f2581cb72194acf6dc9f6",
+            "c799645afc1de026bdae64f452438023",
+            "c9c832b9172b064e249099116cc71a7d",
+            "ed579556249fd69df06b3383db834def"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "5cd2be0ce8c3ce7a3759dbd051bc1869",
+              "channel": "dev",
+              "releaseTag": "t-dev-012-007",
+              "manifestSHA256": "20e437cc340a3ddbec8ff875d3f1acc6f51d1858df1a29d46a5c7f91b9a7c847",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "4f8d7429e9ed7482372946399b57b949d6e93bff6c78039b04afbb9db0cbe4fe",
+              "targetReleaseTag": "t-dev-012-007",
+              "targetSourceCommit": "1d4b21d672a19dc6b65be5250d89c839716a9313",
+              "firmwareVersion": "t-dev-012-007",
+              "resourcesSHA256": "3eca0805e3b2ee047586ac1edd18de2242dcfe452880a25db688ccc3e84df800"
+            },
+            {
+              "targetMD5": "40b56f7de3724b1bb295126166297ef5",
+              "channel": "dev",
+              "releaseTag": "t-dev-004-015",
+              "manifestSHA256": "d79e8508d9c2bd1494cda991e0f3d06300844276510b6df28c5c439a80ec0a48",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "55e23f1976e73e7bff27b345695d484fac8b21cddd522b3c4e96c6b0758028ab",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "2906aad680e5468a9b4adb88cf4f356850d61c8d",
+              "firmwareVersion": "t-dev-004-015",
+              "resourcesSHA256": "ed6532ae775a63efa56c4847719821b93b7f01c28100530b304400bb368d3386"
+            },
+            {
+              "targetMD5": "af8626c22c7f2581cb72194acf6dc9f6",
+              "channel": "dev",
+              "releaseTag": "t-dev-007-001",
+              "manifestSHA256": "87a5e52b76d0b8e2f3fee704a9f546a80c5c2d1d13c4d3a66c25734901055d0d",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "9253d71a9fe3396bf9afe81c2a174ad6d08898cdcb17c64139077dd4e86257a4",
+              "targetReleaseTag": "t-dev-007-001",
+              "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
+              "firmwareVersion": "t-dev-007-001",
+              "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "07fb327911691a42fd1252f02e5f43b2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-029",
+              "manifestSHA256": "97829eb43f1962db8ef3499bd35c9f0198a62f22fd6831d71e4445e94a2d237d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "02d2cb15aef2887e21980806812c4f6a2a56cb9d33c1cc6141bcd287fa0de1cb",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "d8b4500ccf97014b079d2161f7d98b39d33978aa"
+            },
+            {
+              "targetMD5": "21ee60ffb23d1cdfd0498f036e6c0d18",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-035",
+              "manifestSHA256": "0e95e47a6f8eeaf0a48df793893335f22bef6ff065e566b137cb35dd7d6b2bf7",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "2073be6f86bab3aaa85b3a417c56fd2dea0ef3cd1af8fb9ea89665805a757127",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "83f6f3a24bd25f2a2b3726d5920e4c2d30e12d2c"
+            },
+            {
+              "targetMD5": "21ee60ffb23d1cdfd0498f036e6c0d18",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-036",
+              "manifestSHA256": "a1acf5655cb700e0b215291146d8132ebc8a7da9661e172f5f514f2e73e04bcf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "31c85e01382a29d5652e4ddee5a33132fa0decf7916d6cd150598e3d5ca7ebda",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "8e89b9b1e390614c64629ab415f77b18cb6f2a54"
+            },
+            {
+              "targetMD5": "40b56f7de3724b1bb295126166297ef5",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-015",
+              "manifestSHA256": "61782a3fdc9d43af8118105d7428a118b87109fe44f69a448915f31afe9e7627",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "3852ed60544a03798323eb0e79d0a89a1c84048252bb9193a9e2606d5a06a7cf",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "e2d03acda01a8f71f9b80719fc788f2cf6a42f6a"
+            },
+            {
+              "targetMD5": "21ee60ffb23d1cdfd0498f036e6c0d18",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-034",
+              "manifestSHA256": "99ebcc711246af75e0a6dc2b35f7727b7a8e4d2a9ff6b1b72f306157aa1ff30d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4a72be97601ef7a8748e68a175958bfd0a3417df6d7df2f32d88867e5eeb7ced",
+              "targetReleaseTag": "t-dev-011-003",
+              "targetSourceCommit": "6ce06b32fd834111b0bcdd1d951c40b700923314"
+            },
+            {
+              "targetMD5": "07fb327911691a42fd1252f02e5f43b2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-026",
+              "manifestSHA256": "d98d9f9ec9003e1f945ab4ecb6bc74706fcdf3160cbb28825698287748a0b853",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ab230f03611f857bb1fcbc225e4c6f2e131ff7fe12158385d36109190fed5d4",
+              "targetReleaseTag": "t-dev-009-029",
+              "targetSourceCommit": "fa3b71d8518a182909ea7c5834613752687bbb12"
+            },
+            {
+              "targetMD5": "07fb327911691a42fd1252f02e5f43b2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-028",
+              "manifestSHA256": "f88c28cfd75d2be766f1b1772847644c514583516203e293db9db438d4885aaf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
+              "targetReleaseTag": "t-dev-009-032",
+              "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "21ee60ffb23d1cdfd0498f036e6c0d18",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-038",
+              "manifestSHA256": "eaeea6050e1326b993f0aeb7619b2960897c18552df6eca45b667bc2aed33e1b",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4dbb24280267afb55896d8935eab41cb2835ce9cec5a3c8cf9ee192ba2b55031",
+              "targetReleaseTag": "t-dev-011-006",
+              "targetSourceCommit": "950d58388b5574421c27a733562a671e8ec40b3c"
+            },
+            {
+              "targetMD5": "40b56f7de3724b1bb295126166297ef5",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-005",
+              "manifestSHA256": "f469e91db78f77449f1d6ff2853a8b70479a6cb635f5f6205818cef421b759be",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4ed1b743291a06c5fb45ce95a5843fcadf3de96a75811fb50a9ddad808bfc19c",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "8458827d6f0fd385661ce9da52cd73ce5ec21286"
+            },
+            {
+              "targetMD5": "07fb327911691a42fd1252f02e5f43b2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-031",
+              "manifestSHA256": "8ad9754f3576bbf690e7515f6dd5a3a3c71bb455658173dbbf70fb4b36382287",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "546c647a20f07c6277657a5c0a309041f67d59875b7e78ef189005a4ea7662c3",
+              "targetReleaseTag": "t-dev-009-034",
+              "targetSourceCommit": "dba75d725d5cca882758150d9b0dc0041f8e7d0b"
+            },
+            {
+              "targetMD5": "acd09ebb3c186c0531458f0844c310dc",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-040",
+              "manifestSHA256": "17249d919aae297b5d9b5819eed5f3602a2d4593a13a6ce1ede95af36724ce3c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "5f85f92d89a0c70e2b1236aa31e095f9faba7c622c7107098fbf7bfb77955533",
+              "targetReleaseTag": "t-dev-012-003",
+              "targetSourceCommit": "668edf8e81c60ba03dca4d528508c67c7a1be1c6"
+            },
+            {
+              "targetMD5": "40b56f7de3724b1bb295126166297ef5",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-023",
+              "manifestSHA256": "3a7e1b81c2f8a7e3a83a9967833fd4e4e683b2f3ebb9d8b7679d4b91117787e0",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "60cafe6a6bcd2e900e228aa5d4f17308eada0a01260d823010c3fdcbdb75eefe",
+              "targetReleaseTag": "t-dev-009-016",
+              "targetSourceCommit": "42aad5d7e16cdb430fd7bbed1c37cf5164b3a334"
+            },
+            {
+              "targetMD5": "21ee60ffb23d1cdfd0498f036e6c0d18",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-033",
+              "manifestSHA256": "ecb75b8af3757a4d366d78a50c718421cd53df16211e72a936a880b63ee31f25",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "6a5f3ea0ca082afb49e48941719cfd6577966710d6560301812f29c4c8af8169",
+              "targetReleaseTag": "t-dev-011-002",
+              "targetSourceCommit": "1867a7e6774dcf180e2164ccbb735b4526c5922c"
+            },
+            {
+              "targetMD5": "07fb327911691a42fd1252f02e5f43b2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-025",
+              "manifestSHA256": "cec17d1ace6ffe59509efc637e9d1fa57419706ac0dbb38534fe9f0663ad5594",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7067259ec94778bf5c3286fb3621e7088874eed7fd4931b187b8d1a48077ec2e",
+              "targetReleaseTag": "t-dev-009-025",
+              "targetSourceCommit": "69eb0bd34a69630eec76cabeb638da31c09fa0df"
+            },
+            {
+              "targetMD5": "8bd8e2a3b77faf82277de8e0f2110ba6",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-041",
+              "manifestSHA256": "0c1e616b0e30502b1216285c18203935510edc64b5cd96e7ff7720d07c2ee06f",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-004",
+              "targetSourceCommit": "64ec5f3785c787d7af8fafc85609234c9d3c6ff0"
+            },
+            {
+              "targetMD5": "8bd8e2a3b77faf82277de8e0f2110ba6",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-042",
+              "manifestSHA256": "712b305ac77a5a82f67ff453f85cccd60560fa6427c9f1be7a8fd863700582a1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-005",
+              "targetSourceCommit": "6b18445fad203dfa108a9d6057b615f1e251860f"
+            },
+            {
+              "targetMD5": "ed579556249fd69df06b3383db834def",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-039",
+              "manifestSHA256": "0a70ab4f09fc71b97f540cfe008d5b198d0a5b644524d0d47b214253ca822ac5",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7bf8bfb8c8256e04f13f7cfac51ba2d975970cb6e54b69e4ec0e5748e95f92e3",
+              "targetReleaseTag": "t-dev-012-001",
+              "targetSourceCommit": "efa9b179cf28d5b77d98c1e9e98c8452728c09f1"
+            },
+            {
+              "targetMD5": "40b56f7de3724b1bb295126166297ef5",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-008",
+              "manifestSHA256": "1d2d9cf822e08cd9f2c76a75d9a5fc8a468779ce0076f69cf02c15c2cb40090c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7e66feae8a2431172b2e30894905c37a25893a14b2ba073ac72fe3d556a2592f",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "cf5f27221bf42d3dd98a5634c62feaabf305e34b"
+            },
+            {
+              "targetMD5": "07fb327911691a42fd1252f02e5f43b2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-030",
+              "manifestSHA256": "a00fa7c82f0422e55f4eb7aa9989acded013301c6501cb2572d2703a1ed57774",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8287a940e0c41966f88df8fbbb1a441bb129b386ff2657a461f84c795b3fa878",
+              "targetReleaseTag": "t-dev-009-033",
+              "targetSourceCommit": "513a55a3615f5d80e2ecb029a92f8e3c08d26e1a"
+            },
+            {
+              "targetMD5": "70624cf86fdb167ae35764b30c5aceb9",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-037",
+              "manifestSHA256": "9b4d4346cf3800a91bf291f426a2b6ec652ea341d7bfc35c27978963d86b15cc",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "88eec3e4be678fb825846b66a7ecc96a3aa4243e929ada4478cda54d6efa291b",
+              "targetReleaseTag": "t-dev-011-005",
+              "targetSourceCommit": "85f6dbace5cb40e0420e290ff2ef4dd4136da2ea"
+            },
+            {
+              "targetMD5": "07fb327911691a42fd1252f02e5f43b2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-024",
+              "manifestSHA256": "112f51a0e1eacdc37d580a7efe03aa83066c1dd4ba1912c585f399390c9bd8c3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "898e2241edd146f6569e5f9c71f71061999f1b866fa97fc326a1b555a5871360",
+              "targetReleaseTag": "t-dev-009-018",
+              "targetSourceCommit": "1c99acf242fee7d9e30b3b7ee0a61d15599e5790"
+            },
+            {
+              "targetMD5": "40b56f7de3724b1bb295126166297ef5",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-007",
+              "manifestSHA256": "f2ab7b5b164780c313a268043a3115bac6e7b41d9b746fee47def242ad3cd6c1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d0d08d4728d9ace2b3fae62c7e5b903d8e1296cc176fb924025cb0148c0aed0",
+              "targetReleaseTag": "t-dev-004-015",
+              "targetSourceCommit": "89905fa8da20f1ad165b6b2615578d5b66326e75"
+            },
+            {
+              "targetMD5": "21ee60ffb23d1cdfd0498f036e6c0d18",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-032",
+              "manifestSHA256": "7ae29d906915083e6c3254de265b7335a600836a2e482a823f164ab1c15550bd",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "c1ad8bbd9effb9acaf1961df3c44fa9fa2891105b63b8c7c031088927846a386",
+              "targetReleaseTag": "t-dev-011-001",
+              "targetSourceCommit": "76c5a734fb5988109f4258c08face7c77fd2b6b2"
+            },
+            {
+              "targetMD5": "07fb327911691a42fd1252f02e5f43b2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-027",
+              "manifestSHA256": "77a9d43a617a03c839bfa23401c68b91e4217aeabe884e993fa51363e86f9d6d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "eb3c182d138689c053bc0c7584a6d4bc8506cd698d675484ee7e20dd0360478a",
+              "targetReleaseTag": "t-dev-009-030",
+              "targetSourceCommit": "6c07f477ea651541d9fcfa7f06c23d8a8ff43c85"
+            },
+            {
+              "targetMD5": "c799645afc1de026bdae64f452438023",
+              "channel": "stable",
+              "releaseTag": "v1.0.6",
+              "manifestSHA256": "d887e3aabfff457dc9b4a3e8b53c2ad51a97d7da251892325dfbac1d0c914258",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "1c4d89691cd373e3b074cd4fce6a1e4967fb70ecb84faf676b6a510ab5346335",
+              "targetReleaseTag": "v1.0.6",
+              "targetSourceCommit": "8ab2ccdf7a34bbf3e07f2d4cbd459de1c6de8758",
+              "firmwareVersion": "t-flppr-fw-006",
+              "resourcesSHA256": "09c42a4719e2d0a30942b8f71ac51da739c5a30d5ed75c2ff1ac2dbe3397dd8c"
+            },
+            {
+              "targetMD5": "ed579556249fd69df06b3383db834def",
+              "channel": "stable",
+              "releaseTag": "v1.0.12",
+              "manifestSHA256": "25008379c4df0f8277bf1390f03b4f34d05eb27b27867bd93bf9688fd3c0a5b6",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "fb942465a6acbb46f1d4db833018a5e3e3ce4bcac6328cdefc69aed43345d492",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7",
+              "firmwareVersion": "t-flppr-fw-012",
+              "resourcesSHA256": "ffc6b07002fdf4a597c8728cc08ade877ab960607048b31858374814f3151ad8"
+            },
+            {
+              "targetMD5": "c9c832b9172b064e249099116cc71a7d",
+              "channel": "stable",
+              "releaseTag": "v1.0.4",
+              "manifestSHA256": "dc71dde47d3f68c38ec771ba8b6b3fb1409cab708a95b332df79f5fd1637a7f9",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "fe2580df2aaad3991a225fc5f2637bb5f6d775990880307490158c36729f240a",
+              "targetReleaseTag": "v1.0.4",
+              "targetSourceCommit": "b5f8f76ea564fe0e4d447b1f3d85dbac168bad25",
+              "firmwareVersion": "t-flppr-fw-004",
+              "resourcesSHA256": "267c7a2c86d98f383a3898b25ad38337088e0af581b8be2d0561220affd4996a"
+            },
+            {
+              "targetMD5": "7cd4e29d162042e48b57c1fb3139db93",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-006",
+              "manifestSHA256": "962681d695a8211bfe2e4b5ee403155bbaf2e48f1a4016ada870a3bc5a0c4b66",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "052dfe22f75c1c83180636a49aa9009d499b8e44b51b2b8aed696117a37bbd06",
+              "targetReleaseTag": "v1.0.7",
+              "targetSourceCommit": "e2cf3ba8fa96f36d05b86cee973ea36d0e55403d"
+            },
+            {
+              "targetMD5": "7cd4e29d162042e48b57c1fb3139db93",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-004",
+              "manifestSHA256": "ecb111e05784eff7b57d1e5e0fef25152d74a6829ad8c11387886eea4e3df8f8",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0b28b0d8d5dc00764a30280bf78545cffbb526f227cb5da42df27801a011206e",
+              "targetReleaseTag": "v1.0.7",
+              "targetSourceCommit": "eba1cfd8cfb022d788433bd540a82cc2e4e25245"
+            },
+            {
+              "targetMD5": "ed579556249fd69df06b3383db834def",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-009",
+              "manifestSHA256": "88d79ac428f6ee9f45c2cc6d7969265f140f994548aab9bf79dc7e87f0d1dad3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0ec60b7050a7f67cac5c56c6d1c2595d1a71b070d217da33bdeb301c246cbd69",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7"
+            },
+            {
+              "targetMD5": "0ee6bd02bffdfd93a081a6bed26b336b",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-008",
+              "manifestSHA256": "c3b98f47cae9b0d500bcea4e6b4db29c3c6dbc1925d6d33c0e22037ce1c46a18",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8ec10f40179f4e5fb8ecf1088deb1b1911e89ffe6fdf482af3bb5619e110115b",
+              "targetReleaseTag": "v1.0.11",
+              "targetSourceCommit": "c550fb6c7ea0d4a857d9f6adf14a54409ef93ef4"
+            },
+            {
+              "targetMD5": "c799645afc1de026bdae64f452438023",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-003",
+              "manifestSHA256": "28d771c6017aa9e630dbfe6cc2e63423e2ef1018b58c4f57515ee99f8f5dc918",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "d658cb783f8c4a38493e5c6dd5f4ac1ca0dd6a5113394a71eb86e0cc455573c0",
+              "targetReleaseTag": "v1.0.6",
+              "targetSourceCommit": "8ab2ccdf7a34bbf3e07f2d4cbd459de1c6de8758"
+            },
+            {
+              "targetMD5": "c9c832b9172b064e249099116cc71a7d",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-001",
+              "manifestSHA256": "62fc425cfb89417fbfc3b0c5ecc83bd3daeaf3dc8ed2b80a6a850137edc214a2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "efb1d259115fcd938eb16b7548231052d75a739870a9fb66af075116aca9b552",
+              "targetReleaseTag": "v1.0.4",
+              "targetSourceCommit": "49b47de9044c1b135b31c0612740f4533c8d6eef"
+            },
+            {
+              "targetMD5": "0ee6bd02bffdfd93a081a6bed26b336b",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-007",
+              "manifestSHA256": "485336699dbf4292ed97ad78a4f34e244063e515c06d4ba3feb82c4e6343c7aa",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "f7cd43b0f4f94dfa31861d6ea24ff2d411ee70a29bcdcd21187b480ba88274cd",
+              "targetReleaseTag": "v1.0.10",
+              "targetSourceCommit": "b3e9aacd75a342d66fd0f9dea0467b1217726a59"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps/USB/usb_cdrom.fap",
+          "targetPath": "/ext/apps/USB/usb_cdrom.fap",
+          "sourceMD5": "81457745245b918e7b76f3a4158e537d",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip keeps its read-only Base adaptation of piersroberts/flippercd. The source baseline is the exact Community Pack import recorded in applications_user/usb_cdrom/UPSTREAM.md.",
+          "targetMD5s": [
+            "2475794732a744d80daaa1174c0aa764",
+            "59071342cea7729541b0b7d14765bff6",
+            "b0d730abb37542e7a3297b00cb48e20c",
+            "b70d19ef100edcd7daf443371a690928",
+            "d6945bf129597f88f4d49e7c75e239a1"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "b70d19ef100edcd7daf443371a690928",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-035",
+              "manifestSHA256": "0e95e47a6f8eeaf0a48df793893335f22bef6ff065e566b137cb35dd7d6b2bf7",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "2073be6f86bab3aaa85b3a417c56fd2dea0ef3cd1af8fb9ea89665805a757127",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "83f6f3a24bd25f2a2b3726d5920e4c2d30e12d2c"
+            },
+            {
+              "targetMD5": "b70d19ef100edcd7daf443371a690928",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-036",
+              "manifestSHA256": "a1acf5655cb700e0b215291146d8132ebc8a7da9661e172f5f514f2e73e04bcf",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "31c85e01382a29d5652e4ddee5a33132fa0decf7916d6cd150598e3d5ca7ebda",
+              "targetReleaseTag": "t-dev-011-004",
+              "targetSourceCommit": "8e89b9b1e390614c64629ab415f77b18cb6f2a54"
+            },
+            {
+              "targetMD5": "b70d19ef100edcd7daf443371a690928",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-034",
+              "manifestSHA256": "99ebcc711246af75e0a6dc2b35f7727b7a8e4d2a9ff6b1b72f306157aa1ff30d",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4a72be97601ef7a8748e68a175958bfd0a3417df6d7df2f32d88867e5eeb7ced",
+              "targetReleaseTag": "t-dev-011-003",
+              "targetSourceCommit": "6ce06b32fd834111b0bcdd1d951c40b700923314"
+            },
+            {
+              "targetMD5": "b70d19ef100edcd7daf443371a690928",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-038",
+              "manifestSHA256": "eaeea6050e1326b993f0aeb7619b2960897c18552df6eca45b667bc2aed33e1b",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4dbb24280267afb55896d8935eab41cb2835ce9cec5a3c8cf9ee192ba2b55031",
+              "targetReleaseTag": "t-dev-011-006",
+              "targetSourceCommit": "950d58388b5574421c27a733562a671e8ec40b3c"
+            },
+            {
+              "targetMD5": "2475794732a744d80daaa1174c0aa764",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-031",
+              "manifestSHA256": "8ad9754f3576bbf690e7515f6dd5a3a3c71bb455658173dbbf70fb4b36382287",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "546c647a20f07c6277657a5c0a309041f67d59875b7e78ef189005a4ea7662c3",
+              "targetReleaseTag": "t-dev-009-034",
+              "targetSourceCommit": "dba75d725d5cca882758150d9b0dc0041f8e7d0b"
+            },
+            {
+              "targetMD5": "d6945bf129597f88f4d49e7c75e239a1",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-040",
+              "manifestSHA256": "17249d919aae297b5d9b5819eed5f3602a2d4593a13a6ce1ede95af36724ce3c",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "5f85f92d89a0c70e2b1236aa31e095f9faba7c622c7107098fbf7bfb77955533",
+              "targetReleaseTag": "t-dev-012-003",
+              "targetSourceCommit": "668edf8e81c60ba03dca4d528508c67c7a1be1c6"
+            },
+            {
+              "targetMD5": "b70d19ef100edcd7daf443371a690928",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-033",
+              "manifestSHA256": "ecb75b8af3757a4d366d78a50c718421cd53df16211e72a936a880b63ee31f25",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "6a5f3ea0ca082afb49e48941719cfd6577966710d6560301812f29c4c8af8169",
+              "targetReleaseTag": "t-dev-011-002",
+              "targetSourceCommit": "1867a7e6774dcf180e2164ccbb735b4526c5922c"
+            },
+            {
+              "targetMD5": "d6945bf129597f88f4d49e7c75e239a1",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-041",
+              "manifestSHA256": "0c1e616b0e30502b1216285c18203935510edc64b5cd96e7ff7720d07c2ee06f",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-004",
+              "targetSourceCommit": "64ec5f3785c787d7af8fafc85609234c9d3c6ff0"
+            },
+            {
+              "targetMD5": "d6945bf129597f88f4d49e7c75e239a1",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-042",
+              "manifestSHA256": "712b305ac77a5a82f67ff453f85cccd60560fa6427c9f1be7a8fd863700582a1",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c",
+              "targetReleaseTag": "t-dev-012-005",
+              "targetSourceCommit": "6b18445fad203dfa108a9d6057b615f1e251860f"
+            },
+            {
+              "targetMD5": "b0d730abb37542e7a3297b00cb48e20c",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-039",
+              "manifestSHA256": "0a70ab4f09fc71b97f540cfe008d5b198d0a5b644524d0d47b214253ca822ac5",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "7bf8bfb8c8256e04f13f7cfac51ba2d975970cb6e54b69e4ec0e5748e95f92e3",
+              "targetReleaseTag": "t-dev-012-001",
+              "targetSourceCommit": "efa9b179cf28d5b77d98c1e9e98c8452728c09f1"
+            },
+            {
+              "targetMD5": "59071342cea7729541b0b7d14765bff6",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-037",
+              "manifestSHA256": "9b4d4346cf3800a91bf291f426a2b6ec652ea341d7bfc35c27978963d86b15cc",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "88eec3e4be678fb825846b66a7ecc96a3aa4243e929ada4478cda54d6efa291b",
+              "targetReleaseTag": "t-dev-011-005",
+              "targetSourceCommit": "85f6dbace5cb40e0420e290ff2ef4dd4136da2ea"
+            },
+            {
+              "targetMD5": "b70d19ef100edcd7daf443371a690928",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-032",
+              "manifestSHA256": "7ae29d906915083e6c3254de265b7335a600836a2e482a823f164ab1c15550bd",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "c1ad8bbd9effb9acaf1961df3c44fa9fa2891105b63b8c7c031088927846a386",
+              "targetReleaseTag": "t-dev-011-001",
+              "targetSourceCommit": "76c5a734fb5988109f4258c08face7c77fd2b6b2"
+            },
+            {
+              "targetMD5": "b0d730abb37542e7a3297b00cb48e20c",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-009",
+              "manifestSHA256": "88d79ac428f6ee9f45c2cc6d7969265f140f994548aab9bf79dc7e87f0d1dad3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "0ec60b7050a7f67cac5c56c6d1c2595d1a71b070d217da33bdeb301c246cbd69",
+              "targetReleaseTag": "v1.0.12",
+              "targetSourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7"
+            },
+            {
+              "targetMD5": "b0d730abb37542e7a3297b00cb48e20c",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-008",
+              "manifestSHA256": "c3b98f47cae9b0d500bcea4e6b4db29c3c6dbc1925d6d33c0e22037ce1c46a18",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8ec10f40179f4e5fb8ecf1088deb1b1911e89ffe6fdf482af3bb5619e110115b",
+              "targetReleaseTag": "v1.0.11",
+              "targetSourceCommit": "c550fb6c7ea0d4a857d9f6adf14a54409ef93ef4"
+            },
+            {
+              "targetMD5": "b0d730abb37542e7a3297b00cb48e20c",
+              "channel": "stable",
+              "releaseTag": "fw-packages-stable-007",
+              "manifestSHA256": "485336699dbf4292ed97ad78a4f34e244063e515c06d4ba3feb82c4e6343c7aa",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "f7cd43b0f4f94dfa31861d6ea24ff2d411ee70a29bcdcd21187b480ba88274cd",
+              "targetReleaseTag": "v1.0.10",
+              "targetSourceCommit": "b3e9aacd75a342d66fd0f9dea0467b1217726a59"
+            }
+          ]
+        }
+      ],
+      "apps": [
+        {
+          "appId": "specter",
+          "aliases": [],
+          "packSourcePath": "non_catalog_apps/specter",
+          "localSourcePath": "applications_user/specter",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/xMasterX/all-the-plugins.git",
+            "ref": "release-source",
+            "previousCommit": "8970b6ba0e48a9c63b4bfaf07ca121f5b08e5b34",
+            "currentCommit": "b6fe5b9ec7e4aaba06a06749df12723bb968b09c",
+            "changed": false,
+            "license": "MIT"
+          },
+          "status": "verified",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip owns the FW Packages Specter adaptation with checked log writes, capacity handling and rollback. Preserve the local build instead of replacing it with a Community FAP. Source review is not physical-device acceptance.",
+          "artifacts": [
+            {
+              "pack": "extra",
+              "remotePath": "/ext/apps/NFC/specter.fap",
+              "targetPath": "/ext/apps/NFC/specter.fap",
+              "sourceMD5": "16c017d5408c06dc96ff07cd1ae16b7f",
+              "ledgerStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "appId": "esp32_wifi_marauder",
+          "aliases": [
+            "wifi_marauder_companion"
+          ],
+          "packSourcePath": "base_pack/wifi_marauder_companion",
+          "localSourcePath": "applications_user/esp32_wifi_marauder",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/0xchocolate/flipperzero-wifi-marauder.git",
+            "ref": "refs/heads/feature_wifi_marauder_app",
+            "previousCommit": "13e93181f0d515fcb858cdec555cedc5364c45ea",
+            "currentCommit": "13e93181f0d515fcb858cdec555cedc5364c45ea",
+            "changed": false,
+            "license": "GPL-3.0"
+          },
+          "status": "verified",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip keeps its Module One CLI-compatible protected build.",
+          "artifacts": [
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps/GPIO/ESP32/esp32_wifi_marauder.fap",
+              "targetPath": "/ext/apps/Module One/ESP32 Wi-Fi/esp32_wifi_marauder.fap",
+              "sourceMD5": "78537e5fd648587d09886af42e931ad3",
+              "ledgerStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "appId": "esp_flasher",
+          "aliases": [],
+          "packSourcePath": "non_catalog_apps/esp_flasher",
+          "localSourcePath": "applications_user/esp_flasher",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/0xchocolate/flipperzero-esp-flasher.git",
+            "ref": "refs/heads/main",
+            "previousCommit": "1f6f801c3ebecbc4afbf6500564bf99748710e24",
+            "currentCommit": "1f6f801c3ebecbc4afbf6500564bf99748710e24",
+            "changed": false,
+            "license": "GPL-3.0"
+          },
+          "status": "verified",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip ships a package-aware protected ESP Flasher through FW Packages.",
+          "artifacts": [
+            {
+              "pack": "extra",
+              "remotePath": "/ext/apps/GPIO/ESP32/esp_flasher.fap",
+              "targetPath": "/ext/apps/Module One/ESP32 Wi-Fi/esp_flasher.fap",
+              "sourceMD5": "6152bfad037278b172cb7dae4159967e",
+              "ledgerStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "appId": "proto_pirate",
+          "aliases": [
+            "protopirate"
+          ],
+          "packSourcePath": "base_pack/protopirate",
+          "localSourcePath": "applications_user/protopirate",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://protopirate.net/ProtoPirate/ProtoPirate.git",
+            "ref": "refs/heads/main",
+            "previousCommit": "dc3446b99f0174302c3d83c73b2dce0868024d39",
+            "currentCommit": "dc3446b99f0174302c3d83c73b2dce0868024d39",
+            "changed": false,
+            "license": "GPL-3.0"
+          },
+          "status": "verified",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip splits reviewed ProtoPirate behavior between Standard Sub-GHz RAW Auto Decode and the isolated ARF module; audit both surfaces by capability.",
+          "artifacts": [
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps/Sub-GHz/proto_pirate.fap",
+              "targetPath": "/ext/apps_data/arf_subghz_full/modules/proto_pirate.fap",
+              "sourceMD5": "d1eb11b5a3b19aa8635e996336201012",
+              "ledgerStatus": "accepted"
+            }
+          ],
+          "coverageSurfaces": [
+            {
+              "id": "standard-subghz-auto-decode",
+              "sourcePaths": [
+                "applications/main/subghz/scenes/subghz_scene_decode_raw.c",
+                "applications/main/subghz/scenes/subghz_scene_more_raw.c",
+                "applications/main/subghz/views/receiver.c",
+                "lib/subghz/protocols/plugin_registry.c",
+                "lib/subghz/protocols/plugin_registry.h"
+              ],
+              "capabilities": [
+                "radio-free RAW Auto Decode",
+                "Protocol Pack traversal",
+                "active Protocol Pack restoration"
+              ]
+            },
+            {
+              "id": "arf-module",
+              "sourcePaths": [
+                "applications_user/protopirate"
+              ],
+              "capabilities": [
+                "advanced ProtoPirate receiver lifecycle",
+                "ARF radio broker integration",
+                "isolated ARF module routing"
+              ]
+            }
+          ]
+        },
+        {
+          "appId": "subghz_bruteforcer",
+          "aliases": [
+            "subbrute"
+          ],
+          "packSourcePath": "base_pack/subbrute",
+          "localSourcePath": "applications_user/subghz_bruteforcer",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/DarkFlippers/flipperzero-subbrute.git",
+            "ref": "refs/heads/master",
+            "previousCommit": "f05b7d0368d34ba2c154a34d930f99345a9c7e18",
+            "currentCommit": "f05b7d0368d34ba2c154a34d930f99345a9c7e18",
+            "changed": false,
+            "license": "MIT"
+          },
+          "status": "verified",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip keeps the isolated ARF module and radio broker integration.",
+          "artifacts": [
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps/Sub-GHz/subghz_bruteforcer.fap",
+              "targetPath": "/ext/apps_data/arf_subghz_full/modules/subghz_bruteforcer.fap",
+              "sourceMD5": "742ad2471fd56e6894134725de864cd7",
+              "ledgerStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "appId": "subghz_wardriving",
+          "aliases": [],
+          "packSourcePath": "base_pack/subghz_wardriving",
+          "localSourcePath": "applications_user/subghz_wardriving",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/xMasterX/all-the-plugins.git",
+            "ref": "release-source",
+            "previousCommit": "c6bb57f874a2f871209beea0382b765702f44ffe",
+            "currentCommit": "b6fe5b9ec7e4aaba06a06749df12723bb968b09c",
+            "changed": false,
+            "license": "not-declared"
+          },
+          "status": "verified",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip keeps its API 88 and iPhone GPS bridge integration.",
+          "artifacts": [
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps/Sub-GHz/subghz_wardriving.fap",
+              "targetPath": "/ext/apps/Sub-GHz/subghz_wardriving.fap",
+              "sourceMD5": "d6d1813997ba5fb2d97076314e1df78d",
+              "ledgerStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "appId": "quac",
+          "aliases": [],
+          "packSourcePath": "base_pack/quac",
+          "localSourcePath": "applications_user/quac",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/rdefeo/quac.git",
+            "ref": "refs/heads/master",
+            "previousCommit": "54e897fe2d862963e5c19ef5d4feb3d025630610",
+            "currentCommit": "a46cffc15fcd437587e9b013ccc21c9439c7ab5e",
+            "changed": true,
+            "license": "not-declared"
+          },
+          "status": "needsReview",
+          "disposition": "needsReview",
+          "note": "No source was imported by this audit; license must be resolved before a future port.",
+          "artifacts": [
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps/Tools/quac.fap",
+              "targetPath": "/ext/apps/Tools/quac.fap",
+              "sourceMD5": "2348d377d64d58b202a3ee880c2a5a4a",
+              "ledgerStatus": "needsReview"
+            }
+          ]
+        },
+        {
+          "appId": "nearby_files",
+          "aliases": [],
+          "packSourcePath": "base_pack/nearby_files",
+          "localSourcePath": "applications_user/nearby_files",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/Stichoza/flipper-nearby-files.git",
+            "ref": "refs/heads/master",
+            "previousCommit": "669a8c7f919a43a77c8aa47ce8655b3070d9cc6f",
+            "currentCommit": "669a8c7f919a43a77c8aa47ce8655b3070d9cc6f",
+            "changed": false,
+            "license": "MIT"
+          },
+          "status": "verified",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip ships a package-owned Nearby Files build with one-shot TumoCompanion GPS over BLE and a retained Flipper GPS/NMEA fallback; the Community Pack binary is protected from overwriting it.",
+          "artifacts": [
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps/GPIO/GPS/nearby_files.fap",
+              "targetPath": "/ext/apps/GPIO/nearby_files.fap",
+              "sourceMD5": "50fb380a2885d291765a4c255c1cc3b4",
+              "ledgerStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "appId": "totp",
+          "aliases": [
+            "authenticator"
+          ],
+          "packSourcePath": "base_pack/totp",
+          "localSourcePath": "applications_user/totp",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/akopachov/flipper-zero_authenticator.git",
+            "ref": "refs/heads/master",
+            "previousCommit": "753e953baaaacad67e9054ef62177ef36a8f5f7e",
+            "currentCommit": "816fbd796f22492ebdc7505de6b37b26881ca709",
+            "changed": true,
+            "license": "GPL-3.0"
+          },
+          "status": "needsReview",
+          "disposition": "needsReview",
+          "note": "Tumoflip adds system time synchronization and keeps the full CLI plugin family.",
+          "artifacts": [
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps/Tools/Crypto/totp.fap",
+              "targetPath": "/ext/apps/Tools/totp.fap",
+              "sourceMD5": "b8e458d27c05b56809cc8cfa774342bd",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_add_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_add_plugin.fal",
+              "sourceMD5": "953af47e1fc74885c5183df677791df5",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_automation_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_automation_plugin.fal",
+              "sourceMD5": "e81d9be80c948e8ae0a4d625d0539ef0",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_delete_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_delete_plugin.fal",
+              "sourceMD5": "497c323484347a33ccb7b190ce66ff78",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_details_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_details_plugin.fal",
+              "sourceMD5": "c69b255de1b87ee73452fc8b3fb68518",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_export_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_export_plugin.fal",
+              "sourceMD5": "1165c2249ea06adb09757989aebdd0fc",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_help_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_help_plugin.fal",
+              "sourceMD5": "fc50ff2ab2c74b174194a7486e8be566",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_list_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_list_plugin.fal",
+              "sourceMD5": "155bb9582fc181fee335c56ff8b328b1",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_move_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_move_plugin.fal",
+              "sourceMD5": "6de7edd3b3810b30da2d684b061d685c",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_notification_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_notification_plugin.fal",
+              "sourceMD5": "e2511c9bb07b3e5c406f82fca6be9e42",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_pin_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_pin_plugin.fal",
+              "sourceMD5": "84d80fff2c6a4b92734571d750fef6ba",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_reset_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_reset_plugin.fal",
+              "sourceMD5": "baf47299abae97303c2142ba54465682",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_timezone_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_timezone_plugin.fal",
+              "sourceMD5": "c3d0f57dd741b1657e04442b10d6ea0e",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_update_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_update_plugin.fal",
+              "sourceMD5": "33bac9966b5b24efcca1ac0c73696055",
+              "ledgerStatus": "needsReview"
+            },
+            {
+              "pack": "base",
+              "remotePath": "/ext/apps_data/totp/plugins/totp_cli_version_plugin.fal",
+              "targetPath": "/ext/apps_data/totp/plugins/totp_cli_version_plugin.fal",
+              "sourceMD5": "f70cdd7595a6955bed7f9fa8c19099d2",
+              "ledgerStatus": "needsReview"
+            }
+          ]
+        },
+        {
+          "appId": "claude_buddy",
+          "aliases": [
+            "claude_remote_ble"
+          ],
+          "packSourcePath": "non_catalog_apps/claude_remote_ble",
+          "localSourcePath": "applications_user/claude_buddy",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/D4C1-Labs/Flipper-ARF.git",
+            "ref": "refs/heads/main",
+            "previousCommit": "56701a815b54121a4b4d102e361add5468ffa92b",
+            "currentCommit": "7e3d1081d0c1e5227a3b148c472fa43ddedbcdc6",
+            "changed": true,
+            "license": "replacement-by-design"
+          },
+          "status": "needsReview",
+          "disposition": "needsReview",
+          "note": "Claude Buddy replaces Agentic Remote by design; the upstream target remains absent.",
+          "artifacts": [
+            {
+              "pack": "extra",
+              "remotePath": "/ext/apps/Bluetooth/claude_remote_ble.fap",
+              "targetPath": "/ext/apps/Bluetooth/claude_remote_ble.fap",
+              "sourceMD5": "05e2c4eba935cfc79cd9d09302628e3f",
+              "ledgerStatus": "needsReview"
+            }
+          ]
+        },
+        {
+          "appId": "arf_frequency_analyzer",
+          "aliases": [
+            "freq_analyzer_ext"
+          ],
+          "packSourcePath": "non_catalog_apps/freq_analyzer_ext",
+          "localSourcePath": "applications_user/arf_subghz_full",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/xMasterX/all-the-plugins.git",
+            "ref": "release-source",
+            "previousCommit": "ce2650948899b50b8a8ec114784e025a117b0885",
+            "currentCommit": "b6fe5b9ec7e4aaba06a06749df12723bb968b09c",
+            "changed": false,
+            "license": "not-declared"
+          },
+          "status": "verified",
+          "disposition": "intentionallyReplaced",
+          "note": "ARF Frequency Analyzer replaces the standalone upstream analyzer; the duplicate target remains absent.",
+          "artifacts": [
+            {
+              "pack": "extra",
+              "remotePath": "/ext/apps/Sub-GHz/Analyzers/freq_analyzer_ext.fap",
+              "targetPath": "/ext/apps/Module One/Sub-GHz/freq_analyzer_ext.fap",
+              "sourceMD5": "3df4915979e526d7d2b8b63a5f6b6100",
+              "ledgerStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "appId": "wifi_mapper",
+          "aliases": [
+            "wifi_map"
+          ],
+          "packSourcePath": "non_catalog_apps/wifi-map",
+          "localSourcePath": "applications_user/wifi_mapper",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/xMasterX/all-the-plugins.git",
+            "ref": "release-source",
+            "previousCommit": "ce2650948899b50b8a8ec114784e025a117b0885",
+            "currentCommit": "b6fe5b9ec7e4aaba06a06749df12723bb968b09c",
+            "changed": false,
+            "license": "MIT"
+          },
+          "status": "verified",
+          "disposition": "intentionallyReplaced",
+          "note": "TumoSurvey replaces the legacy UART-only WIFI Mapping app; the duplicate target remains absent.",
+          "artifacts": [
+            {
+              "pack": "extra",
+              "remotePath": "/ext/apps/GPIO/ESP32/wifi_map.fap",
+              "targetPath": "/ext/apps/Module One/ESP32 Wi-Fi/wifi_map.fap",
+              "sourceMD5": "91ab90631ba10abdd505ba8670ae793e",
+              "ledgerStatus": "accepted"
+            }
+          ]
+        },
+        {
+          "appId": "flipper_xremote",
+          "aliases": [
+            "xremote",
+            "tumoflip_xremote"
+          ],
+          "packSourcePath": "non_catalog_apps/xremote",
+          "localSourcePath": "applications_user/flipper_xremote",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/kala13x/flipper-xremote.git",
+            "ref": "refs/heads/main",
+            "previousCommit": "95e629eff960c71754d0a2768a54883df066a588",
+            "currentCommit": null,
+            "changed": true,
+            "license": "GPL-3.0",
+            "error": "author source fetch failed for https://github.com/kala13x/flipper-xremote.git refs/heads/main"
+          },
+          "status": "needsReview",
+          "disposition": "needsReview",
+          "note": "Tumoflip keeps its accepted profile editor and Module One route.",
+          "artifacts": [
+            {
+              "pack": "extra",
+              "remotePath": "/ext/apps/Infrared/flipper_xremote.fap",
+              "targetPath": "/ext/apps/Module One/IR Blaster/tumoflip_xremote.fap",
+              "sourceMD5": "f9f7949b89941f3e0f0b70017131f40b",
+              "ledgerStatus": "needsReview"
+            }
+          ]
+        },
+        {
+          "appId": "usb_cdrom",
+          "aliases": [],
+          "packSourcePath": "non_catalog_apps/usb_cdrom",
+          "localSourcePath": "applications_user/usb_cdrom",
+          "packSourceChanged": false,
+          "author": {
+            "repository": "https://github.com/xMasterX/all-the-plugins.git",
+            "ref": "release-source",
+            "previousCommit": "ac2138f0502039cf215b4bdbb7d12e7a9fe9d2b3",
+            "currentCommit": "b6fe5b9ec7e4aaba06a06749df12723bb968b09c",
+            "changed": false,
+            "license": "GPL-3.0"
+          },
+          "status": "verified",
+          "disposition": "auditedDifference",
+          "note": "Tumoflip keeps its read-only Base adaptation of piersroberts/flippercd. The source baseline is the exact Community Pack import recorded in applications_user/usb_cdrom/UPSTREAM.md.",
+          "artifacts": [
+            {
+              "pack": "extra",
+              "remotePath": "/ext/apps/USB/usb_cdrom.fap",
+              "targetPath": "/ext/apps/USB/usb_cdrom.fap",
+              "sourceMD5": "81457745245b918e7b76f3a4158e537d",
+              "ledgerStatus": "accepted"
+            }
+          ]
+        }
+      ],
+      "unresolved": [
+        "quac:/ext/apps/Tools/quac.fap: author source changed or unavailable",
+        "totp:/ext/apps/Tools/Crypto/totp.fap: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_add_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_automation_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_delete_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_details_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_export_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_help_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_list_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_move_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_notification_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_pin_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_reset_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_timezone_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_update_plugin.fal: author source changed or unavailable",
+        "totp:/ext/apps_data/totp/plugins/totp_cli_version_plugin.fal: author source changed or unavailable",
+        "claude_buddy:/ext/apps/Bluetooth/claude_remote_ble.fap: author source changed or unavailable",
+        "flipper_xremote:/ext/apps/Infrared/flipper_xremote.fap: author source changed or unavailable"
+      ],
+      "generatedAt": "2026-12-12T19:01:09+00:00"
     }
   ]
 }
