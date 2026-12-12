@@ -49,8 +49,6 @@
     "subbrute",
     "subghz_bruteforcer",
     "subghz_protocols",
-    "subghz_raw_edit",
-    "subghz_raw_editor",
     "subghz_wardriving",
     "totp",
     "tumo_acceptance_suite",
@@ -410,25 +408,25 @@
       "note": "Tumoflip keeps its accepted profile editor and Module One route."
     },
     {
-      "id": "subghz_raw_edit",
-      "aliases": ["subghz_raw_editor"],
-      "packSourcePath": "non_catalog_apps/subghz_raw_editor",
-      "localSourcePath": "applications_user/subghz_raw_edit",
+      "id": "usb_cdrom",
+      "aliases": [],
+      "packSourcePath": "non_catalog_apps/usb_cdrom",
+      "localSourcePath": "applications_user/usb_cdrom",
       "author": {
-        "repository": "https://github.com/Lechnio/SubGHz-RAW-Edit.git",
-        "ref": "refs/heads/main",
-        "lastReviewedCommit": "d60ee2a34fa87b89c99f1ba9056737765f9f921f",
+        "repository": "https://github.com/xMasterX/all-the-plugins.git",
+        "ref": "release-source",
+        "lastReviewedCommit": "ac2138f0502039cf215b4bdbb7d12e7a9fe9d2b3",
         "license": "GPL-3.0"
       },
       "artifacts": [
         {
           "pack": "extra",
-          "archiveFileName": "subghz_raw_edit.fap",
-          "targetPath": "/ext/apps/ARF Tools/subghz_raw_edit.fap"
+          "archiveFileName": "usb_cdrom.fap",
+          "targetPath": "/ext/apps/USB/usb_cdrom.fap"
         }
       ],
       "defaultDisposition": "auditedDifference",
-      "note": "Author changes through d60ee2a34fa87b89c99f1ba9056737765f9f921f were ported by issue #281 at implementation commit 485dad9c28ee59595c06023101efd14af8b42f21 and hardware-accepted from fw-packages-dev-004; later author changes require a new exact audit."
+      "note": "Tumoflip keeps its read-only Base adaptation of piersroberts/flippercd. The source baseline is the exact Community Pack import recorded in applications_user/usb_cdrom/UPSTREAM.md."
     }
   ]
 }

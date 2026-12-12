@@ -81,13 +81,23 @@ class ProtectedSurfaceTests(unittest.TestCase):
         self.assertEqual(report["status"], "verified")
         self.assertEqual(report["branches"][0]["status"], "verified")
 
-    def test_checked_in_surface_classifies_morse_player_as_owned(self) -> None:
+    def test_checked_in_surface_classifies_local_apps_as_owned(self) -> None:
         root = Path(__file__).resolve().parents[1]
         surface = json.loads((root / "contracts/protected-surface.json").read_text())
         targets = json.loads((root / "contracts/protected-audit-targets.json").read_text())
         parity = json.loads((root / "contracts/protected-source-parity.json").read_text())
+        registry = json.loads((root / "tools/tumoflip/protected_apps_registry.json").read_text())
+        native = json.loads((root / "contracts/native-build-policy.json").read_text())
         expected_dev = "e43ebd461c37e91b06d8fdacfe28bac186d6819d"
         self.assertEqual(surface["schema"], 2)
+        self.assertIn("applications_user/subghz_raw_edit", surface["ownedSourcePaths"])
+        self.assertTrue(
+            {"subghz_raw_edit", "subghz_raw_editor"}.isdisjoint(registry["protectedKeys"])
+        )
+        self.assertEqual(
+            native["allowedOverlays"]["subghz_raw_edit"],
+            "apps/ARF Tools/subghz_raw_edit.fap",
+        )
         self.assertIn(
             "applications_user/morse_player",
             surface["ownedSourcePathsByImplementation"]["dev"],

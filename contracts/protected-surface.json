@@ -32,6 +32,7 @@
     "applications_user/runtime_trace_viewer",
     "applications_user/signal_workbench",
     "applications_user/subghz_protocols",
+    "applications_user/subghz_raw_edit",
     "applications_user/tumo_acceptance_suite",
     "applications_user/tumo_ir_lab",
     "applications_user/tumo_macro_deck",
@@ -56,8 +57,7 @@
   "ownedSourcePathsByImplementation": {
     "dev": [
       "applications_user/morse_player",
-      "applications_user/servo_tester_plus",
-      "applications_user/usb_cdrom"
+      "applications_user/servo_tester_plus"
     ],
     "main": []
   },
