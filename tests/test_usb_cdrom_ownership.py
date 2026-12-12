@@ -28,7 +28,17 @@ class UsbCdromOwnershipTests(unittest.TestCase):
         self.assertEqual(policy['allowedOverlays'].get('usb_cdrom'), 'apps/USB/usb_cdrom.fap')
         self.assertEqual(policy['overlayGroups'].get('usb_cdrom'), 'base')
         self.assertIn('usb_cdrom', registry['protectedKeys'])
-        self.assertIn('applications_user/usb_cdrom', surface['ownedSourcePathsByImplementation']['dev'])
+        usb = next(app for app in registry['apps'] if app['id'] == 'usb_cdrom')
+        self.assertEqual(usb['localSourcePath'], 'applications_user/usb_cdrom')
+        self.assertEqual(usb['packSourcePath'], 'non_catalog_apps/usb_cdrom')
+        self.assertEqual(usb['author']['ref'], 'release-source')
+        self.assertEqual(
+            usb['author']['lastReviewedCommit'],
+            'ac2138f0502039cf215b4bdbb7d12e7a9fe9d2b3',
+        )
+        self.assertNotIn(usb['localSourcePath'], surface['ownedSourcePaths'])
+        for roots in surface['ownedSourcePathsByImplementation'].values():
+            self.assertNotIn(usb['localSourcePath'], roots)
         self.assertNotIn('usb_floppy', registry['protectedKeys'])
         self.assertFalse(any(path.endswith('.iso') for path in policy['allowedDataOverlays'].values()))
 

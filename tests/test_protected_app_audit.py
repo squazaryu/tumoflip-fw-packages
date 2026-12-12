@@ -127,6 +127,34 @@ class ProtectedAppAuditTests(unittest.TestCase):
             check=True,
         )
         self.registry = audit.read_json(REGISTRY_PATH)
+        # Historical RAW Edit decisions still exercise the scanner against the
+        # route that existed in those Community Packs.
+        self.registry["protectedKeys"].extend(["subghz_raw_edit", "subghz_raw_editor"])
+        self.registry["protectedKeys"].sort()
+        self.registry["apps"].append(
+            {
+                "id": "subghz_raw_edit",
+                "aliases": ["subghz_raw_editor"],
+                "packSourcePath": "non_catalog_apps/subghz_raw_editor",
+                "localSourcePath": "applications_user/subghz_raw_edit",
+                "author": {
+                    "repository": "https://github.com/Lechnio/SubGHz-RAW-Edit.git",
+                    "ref": "refs/heads/main",
+                    "lastReviewedCommit": RAW_EDIT_HEAD,
+                    "license": "GPL-3.0",
+                },
+                "artifacts": [
+                    {
+                        "pack": "extra",
+                        "archiveFileName": "subghz_raw_edit.fap",
+                        "targetPath": "/ext/apps/ARF Tools/subghz_raw_edit.fap",
+                    }
+                ],
+                "defaultDisposition": "auditedDifference",
+            }
+        )
+        self.registry_path = self.root / "registry.json"
+        self.registry_path.write_text(json.dumps(self.registry), encoding="utf-8")
         self.apps = audit.validate_registry(self.registry)
         for app in self.apps:
             source = self.repo / app["packSourcePath"]
@@ -149,7 +177,6 @@ class ProtectedAppAuditTests(unittest.TestCase):
             for app in self.apps
             if app["author"]["ref"] != "release-source"
         }
-        heads["subghz_raw_edit"] = RAW_EDIT_HEAD
         self.author_heads.write_text(json.dumps({"heads": heads}), encoding="utf-8")
         self.stable_manifest = self._write_target_manifest(
             "stable", "fw-packages-stable-001", "a"
@@ -226,7 +253,7 @@ class ProtectedAppAuditTests(unittest.TestCase):
         return SimpleNamespace(
             repo=self.repo,
             implementation_repo=self.repo,
-            registry=REGISTRY_PATH,
+            registry=self.registry_path,
             base_archive=self.base,
             extra_archive=self.extra,
             base_sha256=audit.file_hash(self.base, "sha256"),
@@ -460,12 +487,53 @@ class ProtectedAppAuditTests(unittest.TestCase):
         document["heads"]["subghz_raw_edit"] = commit
         self.author_heads.write_text(json.dumps(document), encoding="utf-8")
 
+    def test_current_registry_audits_usb_cdrom_when_community_has_no_raw_edit(self) -> None:
+        self._write_archives(
+            omit_artifact=("extra", "subghz_raw_edit.fap"),
+            route_directories={("extra", "usb_cdrom.fap"): "USB"},
+        )
+        self._add_totp_target_family()
+        args = self._args()
+        args.registry = REGISTRY_PATH
+
+        result, _ = audit.audit_release(args)
+
+        self.assertEqual(result["overallStatus"], "verified")
+        self.assertNotIn("subghz_raw_edit", {app["appId"] for app in result["apps"]})
+        usb = next(
+            entry for entry in result["entries"]
+            if entry["remotePath"] == "/ext/apps/USB/usb_cdrom.fap"
+        )
+        self.assertEqual(usb["targetPath"], "/ext/apps/USB/usb_cdrom.fap")
+        self.assertEqual(usb["disposition"], "auditedDifference")
+        self.assertEqual(
+            {proof["containerKind"] for proof in usb["targetProvenance"]},
+            {"fwPackagesZip"},
+        )
+
+        (self.repo / "non_catalog_apps/usb_cdrom/source.txt").write_text(
+            "unreviewed change", encoding="utf-8"
+        )
+        self.git("add", ".")
+        self.git("commit", "-qm", "change protected Community USB source")
+        args.source_commit = self.git("rev-parse", "HEAD")
+
+        changed_result, _ = audit.audit_release(args)
+
+        self.assertEqual(changed_result["overallStatus"], "pending")
+        self.assertTrue(
+            any(reason.startswith("usb_cdrom:") for reason in changed_result["unresolved"])
+        )
+        self.assertNotIn(
+            usb["remotePath"], {entry["remotePath"] for entry in changed_result["entries"]}
+        )
+
     def test_changed_raw_edit_is_explicitly_unresolved_and_omitted(self) -> None:
         self._set_raw_author_head("e" * 40)
         result, _ = audit.audit_release(self._args())
 
         self.assertEqual(result["overallStatus"], "pending")
-        self.assertEqual(len(result["entries"]), 13)
+        self.assertEqual(len(result["entries"]), 14)
         self.assertEqual(len(result["unresolved"]), 15)
         self.assertTrue(
             any(
@@ -479,7 +547,7 @@ class ProtectedAppAuditTests(unittest.TestCase):
         )
         raw = next(app for app in result["apps"] if app["appId"] == "subghz_raw_edit")
         self.assertEqual(raw["status"], "needsReview")
-        self.assertEqual(sum(len(app["artifacts"]) for app in result["apps"]), 28)
+        self.assertEqual(sum(len(app["artifacts"]) for app in result["apps"]), 29)
         accepted = next(
             entry for entry in result["entries"]
             if entry["remotePath"].endswith("esp32_wifi_marauder.fap")
@@ -531,7 +599,7 @@ class ProtectedAppAuditTests(unittest.TestCase):
         result, _ = audit.audit_release(self._args(decisions=decisions))
 
         self.assertEqual(result["overallStatus"], "pending")
-        self.assertEqual(len(result["entries"]), 14)
+        self.assertEqual(len(result["entries"]), 15)
         self.assertEqual(len(result["unresolved"]), 14)
 
     def test_checked_in_raw_edit_decisions_accept_the_exact_live_sources(self) -> None:
@@ -787,7 +855,7 @@ class ProtectedAppAuditTests(unittest.TestCase):
         result, _ = audit.audit_release(self._args(decisions=decisions))
 
         self.assertEqual(result["overallStatus"], "verified")
-        self.assertEqual(len(result["entries"]), 28)
+        self.assertEqual(len(result["entries"]), 29)
         self.assertEqual(result["unresolved"], [])
 
     def test_category_move_derives_current_archive_and_remote_paths(self) -> None:
@@ -1287,18 +1355,18 @@ class ProtectedAppAuditTests(unittest.TestCase):
     def test_same_pack_is_reaudited_when_target_release_changes(self) -> None:
         self._set_raw_author_head("e" * 40)
         first, _ = audit.audit_release(self._args())
-        self.assertEqual(len(first["entries"]), 13)
+        self.assertEqual(len(first["entries"]), 14)
         self.assertEqual(len(first["unresolved"]), 15)
         ledger = audit.merge_ledger(None, first)
 
         self._add_totp_target_family()
         second, _ = audit.audit_release(self._args())
-        self.assertEqual(len(second["entries"]), 27)
+        self.assertEqual(len(second["entries"]), 28)
         self.assertEqual(len(second["unresolved"]), 1)
         ledger = audit.merge_ledger(ledger, second)
 
         self.assertEqual(len(ledger["audits"]), 1)
-        self.assertEqual(len(ledger["audits"][0]["entries"]), 27)
+        self.assertEqual(len(ledger["audits"][0]["entries"]), 28)
         self.assertEqual(len(ledger["audits"][0]["unresolved"]), 1)
 
     def test_semantic_identity_ignores_time_but_changes_with_target_evidence(self) -> None:

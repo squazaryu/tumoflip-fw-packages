@@ -46,6 +46,12 @@ not an identity: the audit key is the tag plus the named SHA-256 of both ZIPs.
    closes it automatically. Status and issue identity are read from the verified,
    release-bound audit rather than from an untrusted inter-job summary.
 
+The Community registry includes USB CD-ROM from the Extra ZIP and uses the
+source import recorded in the firmware's `applications_user/usb_cdrom/UPSTREAM.md`.
+The local RAW Edit FAP is tracked by the implementation surface contract and
+verified through the FW Packages manifest and ZIP. Historical Community audit
+records preserve the RAW Edit mapping from the packs that shipped it.
+
 ## Source parity watcher
 
 The Community Pack ledger is intentionally not the source-import ledger. A
@@ -116,7 +122,7 @@ specific surface that owns the affected capability.
   "schema": 2,
   "decisions": [
     {
-      "appId": "subghz_raw_edit",
+      "appId": "specter",
       "throughAuthorCommit": "<40 lowercase hex>",
       "sourceCommit": "<40 lowercase hex>",
       "disposition": "auditedDifference",
