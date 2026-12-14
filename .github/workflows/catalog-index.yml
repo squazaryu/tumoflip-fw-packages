@@ -2,7 +2,7 @@ name: Maintain independent FW Packages catalog index
 
 on:
   schedule:
-    - cron: "41 */6 * * *"
+    - cron: "41 7 * * 5"
   workflow_dispatch:
   push:
     branches: [main]

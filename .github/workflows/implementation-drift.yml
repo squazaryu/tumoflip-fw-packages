@@ -2,7 +2,7 @@ name: Watch Tumoflip implementation drift
 
 on:
   schedule:
-    - cron: "11 7 * * *"
+    - cron: "11 7 * * 5"
   workflow_dispatch:
 
 permissions:
