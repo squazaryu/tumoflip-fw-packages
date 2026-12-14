@@ -2,7 +2,7 @@ name: Watch Unleashed upstream (read-only)
 
 on:
   schedule:
-    - cron: "41 6 * * *"
+    - cron: "41 7 * * 5"
   workflow_dispatch:
 
 permissions:

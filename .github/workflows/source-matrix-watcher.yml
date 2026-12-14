@@ -2,7 +2,7 @@ name: Watch ARF and ProtoPirate sources
 
 on:
   schedule:
-    - cron: "47 6 * * *"
+    - cron: "57 7 * * 5"
   workflow_dispatch:
 
 permissions:

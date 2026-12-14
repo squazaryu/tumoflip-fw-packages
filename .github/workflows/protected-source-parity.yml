@@ -2,7 +2,7 @@ name: Watch protected source parity
 
 on:
   schedule:
-    - cron: "29 6 * * *"
+    - cron: "29 7 * * 5"
   workflow_dispatch:
 
 permissions:

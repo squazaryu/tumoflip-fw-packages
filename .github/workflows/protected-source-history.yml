@@ -2,7 +2,7 @@ name: Audit protected Community Pack source history
 
 on:
   schedule:
-    - cron: "47 6 * * 0"
+    - cron: "47 7 * * 5"
   workflow_dispatch:
 
 permissions:

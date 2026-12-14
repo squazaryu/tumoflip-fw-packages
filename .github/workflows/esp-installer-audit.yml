@@ -2,7 +2,7 @@ name: Audit ESP installer manifests
 
 on:
   schedule:
-    - cron: "23 6 * * *"
+    - cron: "23 7 * * 5"
   workflow_dispatch:
     inputs:
       release_tag:

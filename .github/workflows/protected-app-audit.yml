@@ -2,10 +2,9 @@ name: Protected App Audit
 
 on:
   schedule:
-    # GitHub may delay an individual scheduled run for hours. Two off-peak checks
-    # per hour keep rolling firmware evidence current without creating ledger churn:
-    # semantic no-ops reuse the existing immutable audit head.
-    - cron: "17,47 * * * *"
+    # Weekly Friday review (11:17 MSK). GitHub may delay an individual scheduled
+    # run; semantic no-ops reuse the existing immutable audit head.
+    - cron: "17 8 * * 5"
   repository_dispatch:
     types:
       - tumoflip_release_published
