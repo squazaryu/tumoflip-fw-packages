@@ -767,6 +767,17 @@ class UnleashedWatcherTests(unittest.TestCase):
         with self.assertRaisesRegex(watcher.WatchError, "release identity changed"):
             self._watch(responses)
 
+    def test_report_body_is_bounded_for_github_issue_limit(self) -> None:
+        report = self._watch(self._responses())
+        report["current"]["comparison"]["commitSample"] = [
+            {"sha": f"{index:040x}", "subject": "x" * 500}
+            for index in range(1, 150)
+        ]
+        text = watcher.render_report(report)
+        self.assertLessEqual(len(text), 60_000)
+        self.assertTrue(text.startswith(watcher.ISSUE_MARKER))
+        self.assertIn("Report truncated to fit the GitHub issue body limit.", text)
+
     def test_report_verification_rejects_tampered_markdown(self) -> None:
         report = self._watch(self._responses())
         markdown = watcher.render_report(report)
