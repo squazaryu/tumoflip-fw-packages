@@ -20,20 +20,20 @@
       }
     },
     "dev": {
-      "tag": "fw-packages-dev-042",
-      "revision": 42,
+      "tag": "fw-packages-dev-047",
+      "revision": 47,
       "prerelease": true,
-      "releaseId": "d2fa70672a2d5dcee5424a0625c92f486f244c212defedb830b8698264181006",
-      "tagCommit": "c38a800345b493fb9d5f0744d72a2ef3a8852d82",
-      "sourceCommit": "6b18445fad203dfa108a9d6057b615f1e251860f",
-      "targetFirmwareTag": "t-dev-012-005",
-      "targetFirmwareCommit": "6b18445fad203dfa108a9d6057b615f1e251860f",
-      "api": "88.24",
+      "releaseId": "18e1d37120ba2e166f50ac399574de88963b0a74e19f123b7d9711787e5ecb05",
+      "tagCommit": "dce6201f584981fb4a74755afb41ef6da4165b90",
+      "sourceCommit": "2bc8669abf868acf3726a64bcd29694a47e0e74c",
+      "targetFirmwareTag": "t-dev-012-010",
+      "targetFirmwareCommit": "c9515d50e121aad62fbba523a98b244e0363be90",
+      "api": "88.25",
       "target": 7,
       "assets": {
-        "fw-packages-dev-042-SHA256SUMS": "e3cb17f5acd26ef74f1d34acb7eab5c8627db712ebb3382d31fa0267d8595dc2",
-        "tumoflip-packages.json": "712b305ac77a5a82f67ff453f85cccd60560fa6427c9f1be7a8fd863700582a1",
-        "tumoflip-packages.zip": "76c210525d995cd067f3c458e0528818922a28152d86431e4f0c09fcecc4594c"
+        "fw-packages-dev-047-SHA256SUMS": "e2b086efddba1bc6b4ef26b1498742bca393b22d278fc1579462d4e99365f9b0",
+        "tumoflip-packages.json": "b8f1e11b71e28e6a2d110c2e309c3a401711594b35da060f2ea1c8180f212948",
+        "tumoflip-packages.zip": "559e992214270719ebaa153cf7610a1a19820b3f7e0589e19cfb208552ac86b6"
       }
     }
   }
