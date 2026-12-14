@@ -948,7 +948,20 @@ def render_report(report: dict[str, Any]) -> str:
             lines.append(
                 "- No upstream lifecycle record currently authorizes a new Tumoflip implementation task."
             )
-    return "\n".join(lines) + "\n"
+    text = "\n".join(lines) + "\n"
+    # GitHub rejects issue edit bodies above 65,536 characters. Keep the
+    # canonical report within a safe margin while preserving the marker and
+    # the human-review instructions at the top; the immutable artifact still
+    # carries the complete evidence.
+    limit = 60_000
+    if len(text) > limit:
+        suffix = (
+            "\n\n---\n"
+            "Report truncated to fit the GitHub issue body limit. "
+            "The complete watch report is retained in the workflow artifact for this run.\n"
+        )
+        text = text[: limit - len(suffix)].rstrip() + suffix
+    return text
 
 
 def verify_report(
