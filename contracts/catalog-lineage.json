@@ -11,10 +11,10 @@
       "seededFromLegacy": false
     },
     "dev": {
-      "currentTag": "fw-packages-dev-048",
-      "currentRevision": 48,
-      "nextNativeRevision": 49,
-      "nextNativeTag": "fw-packages-dev-049",
+      "currentTag": "fw-packages-dev-049",
+      "currentRevision": 49,
+      "nextNativeRevision": 50,
+      "nextNativeTag": "fw-packages-dev-050",
       "seededFromLegacy": false
     }
   }
