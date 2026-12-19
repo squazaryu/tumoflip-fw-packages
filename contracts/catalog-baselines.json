@@ -13,13 +13,13 @@
       "target": 7
     },
     "dev": {
-      "firmwareTag": "t-dev-012-013",
-      "firmwareVersion": "t-dev-012-013",
-      "firmwareCommit": "09638773b5ec96b64f66ebb167bb2024bfb23086",
-      "firmwareReleaseId": "b50972d2e34a4b6f4358d089e4ae044076ae5968b9ce7988c26ba75126a17e6a",
-      "packageManifestSHA256": "d460b52fb3235bf63550a69cc2b699aa9882bb82f03715e2d18cfba7bdd2f563",
-      "packageZipSHA256": "afdada2769368eb3eaed6880119ace1b686004236ba0d2cb031a99db295deb16",
-      "api": "88.25",
+      "firmwareTag": "t-dev-012-014",
+      "firmwareVersion": "t-dev-012-014",
+      "firmwareCommit": "0d569799ab1f544d9a4bdb30f4e0a4f458d58ca3",
+      "firmwareReleaseId": "660f3a8095168566dae0320b0688ecfbbc8c0478677aace87d4c2d4f7a256281",
+      "packageManifestSHA256": "9780c5252570bbcaf77bc487684fe6932aad2e879acee7c65ef03cd496841833",
+      "packageZipSHA256": "ceab6342fb1cfc07f5fa1f7cfbcc2375064a42c966b3bd7d5eed24971a450d28",
+      "api": "88.26",
       "target": 7
     }
   }
