@@ -2,7 +2,7 @@ name: Reconcile Community Pack with FW Packages
 
 on:
   schedule:
-    - cron: "53 7 * * 5"
+    - cron: "53 7 * * 3,5,0"
   workflow_dispatch:
 
 permissions:

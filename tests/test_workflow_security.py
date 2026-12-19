@@ -71,7 +71,7 @@ class WorkflowSecurityTests(unittest.TestCase):
         text = (self.root / ".github/workflows/protected-app-audit.yml").read_text(
             encoding="utf-8"
         )
-        self.assertIn('- cron: "17 8 * * 5"', text)
+        self.assertIn('- cron: "17 8 * * 3,5,0"', text)
         self.assertNotIn('- cron: "17,47 * * * *"', text)
         self.assertIn("repository_dispatch:", text)
         self.assertIn("- tumoflip_release_published", text)

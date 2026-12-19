@@ -2,9 +2,9 @@ name: Protected App Audit
 
 on:
   schedule:
-    # Weekly Friday review (11:17 MSK). GitHub may delay an individual scheduled
+    # Wednesday/Friday/Sunday review (11:17 MSK). GitHub may delay an individual scheduled
     # run; semantic no-ops reuse the existing immutable audit head.
-    - cron: "17 8 * * 5"
+    - cron: "17 8 * * 3,5,0"
   repository_dispatch:
     types:
       - tumoflip_release_published

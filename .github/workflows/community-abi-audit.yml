@@ -2,7 +2,7 @@ name: Audit Community Pack ABI compatibility
 
 on:
   schedule:
-    - cron: "11 7 * * 5"
+    - cron: "11 7 * * 3,5,0"
   workflow_dispatch:
 
 permissions:
