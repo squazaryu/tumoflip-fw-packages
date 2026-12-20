@@ -114,6 +114,7 @@ class AuditControlPlaneTests(unittest.TestCase):
                 487869884,
                 489464121,
                 489819217,
+                489864025,
                 487712240,
             },
         )
@@ -133,7 +134,7 @@ class AuditControlPlaneTests(unittest.TestCase):
                 "fw-packages-dev-031", "fw-packages-stable-007",
                 "fw-packages-dev-032", "fw-packages-dev-033", "fw-packages-dev-034",
                 "fw-packages-dev-035", "fw-packages-dev-036", "fw-packages-dev-037",
-                "fw-packages-dev-038", "fw-packages-dev-039", "fw-packages-dev-040", "fw-packages-dev-041", "fw-packages-dev-042", "fw-packages-dev-047", "fw-packages-dev-048", "fw-packages-dev-049", "fw-packages-dev-050", "fw-packages-dev-051", "fw-packages-dev-052", "fw-packages-stable-008", "fw-packages-stable-009",
+                "fw-packages-dev-038", "fw-packages-dev-039", "fw-packages-dev-040", "fw-packages-dev-041", "fw-packages-dev-042", "fw-packages-dev-047", "fw-packages-dev-048", "fw-packages-dev-049", "fw-packages-dev-050", "fw-packages-dev-051", "fw-packages-dev-052", "fw-packages-dev-053", "fw-packages-stable-008", "fw-packages-stable-009",
             }:
                 self.assertIn("catalogProvenance", item["assets"])
                 self.assertNotIn("migrationProvenance", item["assets"])
