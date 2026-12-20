@@ -3,20 +3,20 @@
   "repository": "squazaryu/tumoflip-fw-packages",
   "channels": {
     "stable": {
-      "tag": "fw-packages-stable-009",
-      "revision": 9,
+      "tag": "fw-packages-stable-010",
+      "revision": 10,
       "prerelease": false,
-      "releaseId": "fb2892944fffd5fd2c140603d220dd69cb2b212d94ee630e057fa3124a1e9d46",
-      "tagCommit": "32a2da1131fd728edb96b14e58fe12d79fa6904a",
-      "sourceCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7",
-      "targetFirmwareTag": "v1.0.12",
-      "targetFirmwareCommit": "f955dcd563bfcc757a435f1e9fd2b496c6e76dd7",
-      "api": "88.23",
+      "releaseId": "af6f6fd42c3910841ec6821f610c04b7cbd64ca907737957b131215cadeae63d",
+      "tagCommit": "1d96b5da083c6f98477307eef62cc20d3fe9bec6",
+      "sourceCommit": "09934c5828071263dbeb7da540e8dde5c4df4d61",
+      "targetFirmwareTag": "v1.0.13",
+      "targetFirmwareCommit": "09934c5828071263dbeb7da540e8dde5c4df4d61",
+      "api": "88.26",
       "target": 7,
       "assets": {
-        "fw-packages-stable-009-SHA256SUMS": "7a34562510053c202fddce8c21910c06756b58d22e32000a0f1a2b1fd210d405",
-        "tumoflip-packages.json": "88d79ac428f6ee9f45c2cc6d7969265f140f994548aab9bf79dc7e87f0d1dad3",
-        "tumoflip-packages.zip": "0ec60b7050a7f67cac5c56c6d1c2595d1a71b070d217da33bdeb301c246cbd69"
+        "fw-packages-stable-010-SHA256SUMS": "edd6bda683bdf92a4760bb77cab1f296566bfbfec454b623a371dd99b406e398",
+        "tumoflip-packages.json": "d4ef00d7da3518c1edc4075bc979fd0fa9c6ba360babbd6df5cdef8cdada4c1b",
+        "tumoflip-packages.zip": "e8be1c793e39df5461ea2bb3d45e2b1384c3cb62367c3529afd07cbf4b591e13"
       }
     },
     "dev": {

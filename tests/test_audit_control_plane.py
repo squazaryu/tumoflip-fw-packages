@@ -105,6 +105,7 @@ class AuditControlPlaneTests(unittest.TestCase):
                 460364260,
                 461094404,
                 465142662,
+                489940478,
                 467520531,
                 478427911,
                 478849061,
@@ -134,7 +135,7 @@ class AuditControlPlaneTests(unittest.TestCase):
                 "fw-packages-dev-031", "fw-packages-stable-007",
                 "fw-packages-dev-032", "fw-packages-dev-033", "fw-packages-dev-034",
                 "fw-packages-dev-035", "fw-packages-dev-036", "fw-packages-dev-037",
-                "fw-packages-dev-038", "fw-packages-dev-039", "fw-packages-dev-040", "fw-packages-dev-041", "fw-packages-dev-042", "fw-packages-dev-047", "fw-packages-dev-048", "fw-packages-dev-049", "fw-packages-dev-050", "fw-packages-dev-051", "fw-packages-dev-052", "fw-packages-dev-053", "fw-packages-stable-008", "fw-packages-stable-009",
+                "fw-packages-dev-038", "fw-packages-dev-039", "fw-packages-dev-040", "fw-packages-dev-041", "fw-packages-dev-042", "fw-packages-dev-047", "fw-packages-dev-048", "fw-packages-dev-049", "fw-packages-dev-050", "fw-packages-dev-051", "fw-packages-dev-052", "fw-packages-dev-053", "fw-packages-stable-008", "fw-packages-stable-009", "fw-packages-stable-010",
             }:
                 self.assertIn("catalogProvenance", item["assets"])
                 self.assertNotIn("migrationProvenance", item["assets"])
@@ -227,6 +228,21 @@ class AuditControlPlaneTests(unittest.TestCase):
         self.assertEqual({key: asset["id"] for key, asset in target["assets"].items()}, {
             "manifest": 818503704, "archive": 818503776,
             "checksums": 818503614, "catalogProvenance": 818503552,
+        })
+
+    def test_stable010_binds_verified_catalog_to_exact_stable013(self) -> None:
+        contract = validate_targets(
+            json.loads((self.root / "contracts/protected-audit-targets.json").read_text())
+        )
+        target = next(item for item in contract["packages"] if item["releaseTag"] == "fw-packages-stable-010")
+        self.assertEqual(target["githubReleaseId"], 489940478)
+        self.assertEqual(target["tagCommit"], "1d96b5da083c6f98477307eef62cc20d3fe9bec6")
+        self.assertEqual(target["manifestSourceCommit"], "09934c5828071263dbeb7da540e8dde5c4df4d61")
+        self.assertEqual(target["manifestReleaseId"], "af6f6fd42c3910841ec6821f610c04b7cbd64ca907737957b131215cadeae63d")
+        self.assertFalse(target["prerelease"])
+        self.assertEqual({key: asset["id"] for key, asset in target["assets"].items()}, {
+            "manifest": 910262273, "archive": 910262279,
+            "checksums": 910262282, "catalogProvenance": 910262275,
         })
 
     def test_target_contract_rejects_duplicate_release_identity(self) -> None:
