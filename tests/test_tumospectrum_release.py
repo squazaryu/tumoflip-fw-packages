@@ -69,11 +69,11 @@ class TumoSpectrumReleaseTests(unittest.TestCase):
     def test_current_dev_baseline_pins_exact_firmware_snapshot(self):
         baselines = json.loads((ROOT / "contracts/catalog-baselines.json").read_text())
         self.assertEqual(baselines["channels"]["dev"], {
-            "firmwareTag": "t-dev-012-015",
-            "firmwareVersion": "t-dev-012-015",
-            "firmwareCommit": "01ff7e404ae242d6ae7bb9d9e672fb43df5108a0",
-            "firmwareReleaseId": "faf0f6b0c34c34cec1fd6273f8acfabae518cad3a2806cda7a649524125ea592",
-            "packageManifestSHA256": "ac136693efd41e3d89a231418b28885e71869fec4b9df194cce88ef9f8d17d7b",
+            "firmwareTag": "t-dev-012-016",
+            "firmwareVersion": "t-dev-012-016",
+            "firmwareCommit": "24cdb5f09bff093f635b57235ca8f0573dd03176",
+            "firmwareReleaseId": "aee87b027aef6e716b71923a69ccbed088d2280de477b47f42aa0db991d74bd7",
+            "packageManifestSHA256": "0bee27e0cb593cfdf8bd38c1569761deb9184613543d136a1b0a69b784000dc7",
             "packageZipSHA256": "0b7516e551556e900f8088994cb7f2651035853d7d73d269d96fc7b7d613c0b1",
             "api": "88.26",
             "target": 7,
