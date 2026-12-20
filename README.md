@@ -4,25 +4,21 @@ This repository is the distribution and audit control plane for Tumoflip FAP
 packages. Firmware source and firmware images remain in
 [`squazaryu/tumoflip`](https://github.com/squazaryu/tumoflip).
 
-Current Stable pair: **Stable012 / FW Packages Stable009**, an exact clean
-API88.23/F7 snapshot with143 native payloads plus two preserved publisher data
-files (145 total). The firmware adds configurable Status/Energy/SD/optional Time
-panels and auto-switching; this catalog keeps private feature ABI1005. Install
-Stable012 firmware/resources first, then Stable009. TumoCompanion1.12.0 supports
-installation without a new IPA; the optional phone panel editor needs1.13.0 from
-the existing Feather source. Native Settings → Desktop remains available. Physical
-and long-idle acceptance are separate from automated release checks. Current Dev packages:
-**Dev039**, a complete143-file snapshot for exact clean **Dev012-001** /
-commit `efa9b179` / API88.23 / F7. It reuses the verified native Stable012 payload
-without rebuilding other apps. Install firmware012-001 first, then Dev039 with
-**TumoCompanion 1.12.0 or later** through the existing Feather source; no new
-iOS release is required for this pair;1.13.1 separately fixes fresh catalog checks.
-Dev012-001 preserves the working Stable012 panels/settings, not rejected005's
-runtime. Dev038/Dev011-006 remain an immutable rollback pair. Dev036 remains an
-independent RAW Edit 1.10 delta; the historical Dev035 full snapshot remains
-available for exact clean firmware83f6f3a2/API88.23/F7;
-old private feature FALs must not be mixed across ABI1004→1005. No app-data or
-capture migration, reset, SD cleanup or ESP32 reflash is required.
+Current Stable pair: **Stable013 / FW Packages Stable010**, an exact clean
+API88.26/F7 snapshot with144 native payloads plus two preserved publisher data
+files (146 total). The firmware promotes the Dev 012-016 line, including Main Menu
+settings with the local Tumoflip layout, Filter Scout 1.7, iButton RW1990
+low-power write, Read preset restore, NFC/Sub-GHz fixes and flash reductions.
+Install Stable013 firmware/resources first, then Stable010. Compatible existing
+TumoCompanion builds can install the pair; the optional phone panel editor uses
+the existing Feather source. Physical and long-idle acceptance are separate from
+automated release checks. Current Dev packages:
+**Dev053**, a complete144-file snapshot for exact clean **Dev012-016** /
+commit `24cdb5f09bff093f635b57235ca8f0573dd03176` / API88.26 / F7. Install
+firmware012-016 first, then Dev053 with **TumoCompanion 1.12.0 or later** through
+the existing Feather source. Dev052/Dev012-015 and earlier snapshots remain
+immutable rollback pairs. No app-data or capture migration, reset, SD cleanup or
+ESP32 reflash is required.
 
 ## Trust model
 
@@ -48,7 +44,7 @@ FW Packages is an overlay catalog, not a firmware release. A firmware version
 can advance without creating a package revision, and a package revision can be
 used by every compatible firmware build. Compatibility depends on the explicit
 install scope: independent `delta`/`baseline` catalogs use channel, target and
-API-major rules; `firmwareSnapshot` catalogs (including Stable009, Stable008, Stable007 and Dev038) require the
+API-major rules; `firmwareSnapshot` catalogs (including Stable010, Stable009, Stable008 and Dev053) require the
 exact clean firmware version, commit, API and target. For those snapshots the
 firmware identity is an installation constraint, not merely provenance.
 
@@ -86,9 +82,10 @@ application source, `fbt`, firmware builds, API checks, and firmware releases.
 Package workflows check out that repository by exact commit and never copy its
 source here.
 
-Stable004 was the first independent stable baseline; current Stable009 is an
-exact Stable012 snapshot. Stable008 remains the Stable011 rollback snapshot,
-and Stable007 remains the Stable010 snapshot.
+Stable004 was the first independent stable baseline; current Stable010 is an
+exact Stable013 snapshot. Stable009 remains the Stable012 rollback snapshot,
+Stable008 remains the Stable011 snapshot, and Stable007 remains the Stable010
+snapshot.
 The index retains the
 historical legacy stable001 and dev revisions, so a compatible older package
 can be selected without restoring an old firmware image. Overlay builds start

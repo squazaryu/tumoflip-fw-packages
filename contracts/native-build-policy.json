@@ -104,27 +104,7 @@
     "totp_cli_update_plugin": "base",
     "totp_cli_version_plugin": "base"
   },
-  "releasePlans": {
-    "fw-packages-stable-010": {
-      "mode": "firmwareSnapshot",
-      "sourceCommit": "09934c5828071263dbeb7da540e8dde5c4df4d61",
-      "selectedOverlays": [],
-      "preserveDataOverlays": [
-        "utergrooll_em4100",
-        "utergrooll_ds1990"
-      ],
-      "targetFirmware": {
-        "firmwareTag": "v1.0.13",
-        "firmwareVersion": "t-flppr-fw-013",
-        "firmwareCommit": "09934c5828071263dbeb7da540e8dde5c4df4d61",
-        "firmwareReleaseId": "c118f3665eb28c03ebd636ce76d64f04e85fec3c186c09b49e4b4ed2deec8c24",
-        "packageManifestSHA256": "67dae723fcff870d6c6f1d1e4e602fe6d5c93165b7f8ec02633eb035e8d1b732",
-        "packageZipSHA256": "1f5feb6b76df5bfdab0369cc0c372e3ed341480e44650efd122624bb664264f8",
-        "api": "88.26",
-        "target": 7
-      }
-    }
-  },
+  "releasePlans": {},
   "reviewedDevSourceAncestry": {
     "fw-packages-dev-023": {
       "sourceCommit": "42aad5d7e16cdb430fd7bbed1c37cf5164b3a334",

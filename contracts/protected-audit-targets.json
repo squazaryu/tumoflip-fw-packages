@@ -1333,6 +1333,41 @@
           "sha256": "6e0f2c10a782acbc58e604b1d9b8d3972cf2cf5cac220450204a4d9bbc5a7c88"
         }
       }
+    },
+    {
+      "repository": "squazaryu/tumoflip-fw-packages",
+      "releaseTag": "fw-packages-stable-010",
+      "githubReleaseId": 489940478,
+      "tagCommit": "1d96b5da083c6f98477307eef62cc20d3fe9bec6",
+      "prerelease": false,
+      "manifestSourceCommit": "09934c5828071263dbeb7da540e8dde5c4df4d61",
+      "manifestReleaseId": "af6f6fd42c3910841ec6821f610c04b7cbd64ca907737957b131215cadeae63d",
+      "assets": {
+        "manifest": {
+          "id": 910262273,
+          "name": "tumoflip-packages.json",
+          "bytes": 54049,
+          "sha256": "d4ef00d7da3518c1edc4075bc979fd0fa9c6ba360babbd6df5cdef8cdada4c1b"
+        },
+        "archive": {
+          "id": 910262279,
+          "name": "tumoflip-packages.zip",
+          "bytes": 6033109,
+          "sha256": "e8be1c793e39df5461ea2bb3d45e2b1384c3cb62367c3529afd07cbf4b591e13"
+        },
+        "checksums": {
+          "id": 910262282,
+          "name": "fw-packages-stable-010-SHA256SUMS",
+          "bytes": 177,
+          "sha256": "edd6bda683bdf92a4760bb77cab1f296566bfbfec454b623a371dd99b406e398"
+        },
+        "catalogProvenance": {
+          "id": 910262275,
+          "name": "catalog-provenance.json",
+          "bytes": 8922,
+          "sha256": "49d928068edcf98d9f3cb6877a047a636c50ccb98f413c2aad0abcac43215a76"
+        }
+      }
     }
   ],
   "firmware": [

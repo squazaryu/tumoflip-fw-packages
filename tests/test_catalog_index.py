@@ -18,10 +18,10 @@ class CatalogIndexTests(unittest.TestCase):
 
     def test_index_is_derived_from_current_contract(self) -> None:
         index = build_from_current(self.root / "contracts/current-releases.json", generated_at="test")
-        self.assertEqual(index["channels"]["stable"]["current_revision"], 9)
+        self.assertEqual(index["channels"]["stable"]["current_revision"], 10)
         current = json.loads((self.root / "contracts/current-releases.json").read_text())
         self.assertEqual(index["channels"]["dev"]["current_revision"], current["channels"]["dev"]["revision"])
-        self.assertEqual(index["channels"]["stable"]["releases"][0]["tag"], "fw-packages-stable-009")
+        self.assertEqual(index["channels"]["stable"]["releases"][0]["tag"], "fw-packages-stable-010")
 
     def test_build_preserves_historical_revisions(self) -> None:
         index = build_from_current(
@@ -31,7 +31,7 @@ class CatalogIndexTests(unittest.TestCase):
         )
         self.assertEqual(
             [item["revision"] for item in index["channels"]["stable"]["releases"]],
-            [1, 4, 5, 6, 7, 8, 9],
+            [1, 4, 5, 6, 7, 8, 9, 10],
         )
         self.assertEqual(
             [item["revision"] for item in index["channels"]["dev"]["releases"]],
