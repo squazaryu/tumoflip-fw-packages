@@ -662,9 +662,47 @@ def git_commit_is_ancestor(repo: Path, commit: str, descendant: str) -> bool:
     ).returncode == 0
 
 
-def load_target_manifests(paths: list[Path]) -> list[dict[str, Any]]:
+def load_legacy_target_release_ids(path: Path | None) -> dict[str, dict[str, str]]:
+    if path is None:
+        return {}
+    document = read_json(path)
+    targets = document.get("targets")
+    if (
+        document.get("schema") != 1
+        or document.get("kind") != "protectedAuditLegacyTargetReleaseIds"
+        or not isinstance(targets, dict)
+    ):
+        raise AuditError("legacy target release IDs file is invalid")
+    result: dict[str, dict[str, str]] = {}
+    for key, value in targets.items():
+        if not isinstance(key, str) or ":" not in key:
+            raise AuditError("legacy target release ID key is invalid")
+        if not isinstance(value, dict):
+            raise AuditError("legacy target release ID entry is invalid")
+        target_tag = value.get("targetReleaseTag")
+        target_release_id = value.get("targetReleaseId")
+        if (
+            not isinstance(target_tag, str)
+            or not target_tag
+            or not isinstance(target_release_id, str)
+            or not HEX_64.fullmatch(target_release_id)
+        ):
+            raise AuditError("legacy target release ID entry is invalid")
+        result[key] = {
+            "targetReleaseTag": target_tag,
+            "targetReleaseId": target_release_id,
+        }
+    return result
+
+
+def load_target_manifests(
+    paths: list[Path],
+    legacy_target_release_ids: dict[str, dict[str, str]] | None = None,
+) -> list[dict[str, Any]]:
     if not paths:
         raise AuditError("at least one exact target manifest is required")
+    overrides = legacy_target_release_ids or {}
+    used_overrides: set[str] = set()
     result: list[dict[str, Any]] = []
     identities: set[tuple[str, str, str]] = set()
     for path in paths:
@@ -697,11 +735,28 @@ def load_target_manifests(paths: list[Path]) -> list[dict[str, Any]]:
         target_release_tag = require_string(
             release.get("target_release_tag"), f"{path}.target_release_tag"
         )
-        target_release_id = require_string(
-            release.get("target_release_id"), f"{path}.target_release_id"
-        )
+        raw_target_release_id = release.get("target_release_id")
+        override_key = f"{channel}:{release_tag}"
+        if raw_target_release_id is None or raw_target_release_id == "":
+            legacy = overrides.get(override_key)
+            if not isinstance(legacy, dict):
+                raise AuditError(f"{path}.target_release_id must be a non-empty string")
+            if legacy.get("targetReleaseTag") != target_release_tag:
+                raise AuditError(f"{path}.target_release_id legacy override differs")
+            target_release_id = legacy.get("targetReleaseId")
+            if not isinstance(target_release_id, str) or not HEX_64.fullmatch(target_release_id):
+                raise AuditError(f"{path}.target_release_id legacy override is invalid")
+            used_overrides.add(override_key)
+        else:
+            if override_key in overrides:
+                raise AuditError(
+                    f"{path}.target_release_id legacy override is not allowed for a complete manifest"
+                )
+            target_release_id = require_string(
+                raw_target_release_id, f"{path}.target_release_id"
+            )
         if not HEX_64.fullmatch(target_release_id):
-            raise AuditError(f"target manifest release id is invalid: {path}")
+            raise AuditError(f"{path}.target_release_id must be a non-empty string")
         manifest_sha256 = file_hash(path, "sha256")
         compatible_releases_raw = release.get("compatible_releases", [])
         if not isinstance(compatible_releases_raw, list) or len(compatible_releases_raw) > 8:
@@ -866,6 +921,11 @@ def load_target_manifests(paths: list[Path]) -> list[dict[str, Any]]:
                 "compatibleReleases": compatible_releases,
                 "targets": targets,
             }
+        )
+    unused_overrides = sorted(set(overrides) - used_overrides)
+    if unused_overrides:
+        raise AuditError(
+            f"unused legacy target release override: {unused_overrides[0]}"
         )
     return result
 
@@ -1455,7 +1515,12 @@ def audit_release(args: argparse.Namespace) -> tuple[dict[str, Any], str]:
 
     decisions = load_decisions(args.decisions)
     fixture_heads = load_author_heads(args.author_heads)
-    target_manifests = load_target_manifests(args.target_manifest)
+    legacy_target_release_ids = load_legacy_target_release_ids(
+        getattr(args, "legacy_target_release_ids", None)
+    )
+    target_manifests = load_target_manifests(
+        args.target_manifest, legacy_target_release_ids
+    )
     target_archives = load_target_archives(args.target_archive, target_manifests)
     verify_target_archives(target_manifests, target_archives)
     firmware_updaters = load_firmware_updaters(args.firmware_updater_descriptor)
@@ -2105,6 +2170,7 @@ def parse_args(argv: Iterable[str]) -> argparse.Namespace:
     scan.add_argument("--issue-url")
     scan.add_argument("--decisions", type=Path)
     scan.add_argument("--author-heads", type=Path)
+    scan.add_argument("--legacy-target-release-ids", type=Path)
     scan.add_argument("--target-manifest", type=Path, action="append", required=True)
     scan.add_argument("--target-archive", type=Path, action="append", default=[])
     scan.add_argument(

@@ -49,6 +49,20 @@
           "bytes": 1891,
           "sha256": "2f49bdad82c0492e285d4f557a753417fda8f098daac687f0c6f981d2dade6e4"
         }
+      },
+      "legacyTargetManifest": {
+        "repository": "squazaryu/tumoflip",
+        "releaseTag": "t-dev-012-016",
+        "githubReleaseId": 489863545,
+        "tagCommit": "24cdb5f09bff093f635b57235ca8f0573dd03176",
+        "prerelease": true,
+        "releaseId": "aee87b027aef6e716b71923a69ccbed088d2280de477b47f42aa0db991d74bd7",
+        "asset": {
+          "id": 909868035,
+          "name": "tumoflip-packages.json",
+          "bytes": 51888,
+          "sha256": "0bee27e0cb593cfdf8bd38c1569761deb9184613543d136a1b0a69b784000dc7"
+        }
       }
     },
     {
@@ -119,6 +133,20 @@
           "bytes": 1891,
           "sha256": "f1441bee80b2b64efa332487a7c5310a650a4e2f81afe88d871d5575ca19283e"
         }
+      },
+      "legacyTargetManifest": {
+        "repository": "squazaryu/tumoflip",
+        "releaseTag": "t-dev-012-015",
+        "githubReleaseId": 489818923,
+        "tagCommit": "01ff7e404ae242d6ae7bb9d9e672fb43df5108a0",
+        "prerelease": true,
+        "releaseId": "faf0f6b0c34c34cec1fd6273f8acfabae518cad3a2806cda7a649524125ea592",
+        "asset": {
+          "id": 909641788,
+          "name": "tumoflip-packages.json",
+          "bytes": 51888,
+          "sha256": "ac136693efd41e3d89a231418b28885e71869fec4b9df194cce88ef9f8d17d7b"
+        }
       }
     },
     {
@@ -154,6 +182,20 @@
           "bytes": 1891,
           "sha256": "3644e3ec2b6b7588f08a9eae0f2215ae07e7f9c0ba3be8a56fe32a330a59d7c5"
         }
+      },
+      "legacyTargetManifest": {
+        "repository": "squazaryu/tumoflip",
+        "releaseTag": "t-dev-012-014",
+        "githubReleaseId": 489463414,
+        "tagCommit": "0d569799ab1f544d9a4bdb30f4e0a4f458d58ca3",
+        "prerelease": true,
+        "releaseId": "660f3a8095168566dae0320b0688ecfbbc8c0478677aace87d4c2d4f7a256281",
+        "asset": {
+          "id": 907779701,
+          "name": "tumoflip-packages.json",
+          "bytes": 51887,
+          "sha256": "9780c5252570bbcaf77bc487684fe6932aad2e879acee7c65ef03cd496841833"
+        }
       }
     },
     {
@@ -188,6 +230,20 @@
           "name": "catalog-provenance.json",
           "bytes": 1891,
           "sha256": "a915d9e66b4ac74b56760af48756d60b3ca4b10049f8f813998bc74c35ce158d"
+        }
+      },
+      "legacyTargetManifest": {
+        "repository": "squazaryu/tumoflip",
+        "releaseTag": "t-dev-012-013",
+        "githubReleaseId": 487866989,
+        "tagCommit": "09638773b5ec96b64f66ebb167bb2024bfb23086",
+        "prerelease": true,
+        "releaseId": "b50972d2e34a4b6f4358d089e4ae044076ae5968b9ce7988c26ba75126a17e6a",
+        "asset": {
+          "id": 901025690,
+          "name": "tumoflip-packages.json",
+          "bytes": 51884,
+          "sha256": "d460b52fb3235bf63550a69cc2b699aa9882bb82f03715e2d18cfba7bdd2f563"
         }
       }
     },

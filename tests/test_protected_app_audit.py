@@ -764,6 +764,82 @@ class ProtectedAppAuditTests(unittest.TestCase):
         with self.assertRaisesRegex(audit.AuditError, "release id differs"):
             audit.load_target_manifests([manifest])
 
+    def test_legacy_target_manifest_pin_allows_only_missing_target_release_id(self) -> None:
+        manifest = self._write_target_manifest("dev", "fw-packages-dev-050", "d")
+        document = json.loads(manifest.read_text(encoding="utf-8"))
+        document["package_release"]["target_release_id"] = None
+        manifest.write_text(json.dumps(document), encoding="utf-8")
+
+        with self.assertRaisesRegex(audit.AuditError, "target_release_id must be a non-empty string"):
+            audit.load_target_manifests([manifest])
+
+        override = {
+            "dev:fw-packages-dev-050": {
+                "targetReleaseTag": "target-dev",
+                "targetReleaseId": "a" * 64,
+            }
+        }
+        manifests = audit.load_target_manifests([manifest], override)
+        self.assertEqual(manifests[0]["targetReleaseID"], "a" * 64)
+
+        mismatched = {
+            "dev:fw-packages-dev-050": {
+                "targetReleaseTag": "target-other",
+                "targetReleaseId": "a" * 64,
+            }
+        }
+        with self.assertRaisesRegex(audit.AuditError, "legacy override differs"):
+            audit.load_target_manifests([manifest], mismatched)
+        with self.assertRaisesRegex(audit.AuditError, "unused legacy target release override"):
+            audit.load_target_manifests(
+                [manifest],
+                {
+                    "dev:fw-packages-dev-050": {
+                        "targetReleaseTag": "target-dev",
+                        "targetReleaseId": "a" * 64,
+                    },
+                    "dev:fw-packages-dev-051": {
+                        "targetReleaseTag": "target-dev",
+                        "targetReleaseId": "a" * 64,
+                    },
+                },
+            )
+
+        complete = self._write_target_manifest("dev", "fw-packages-dev-054", "e")
+        with self.assertRaisesRegex(audit.AuditError, "not allowed for a complete manifest"):
+            audit.load_target_manifests(
+                [complete],
+                {
+                    "dev:fw-packages-dev-054": {
+                        "targetReleaseTag": "target-dev",
+                        "targetReleaseId": "a" * 64,
+                    }
+                },
+            )
+
+    def test_legacy_target_release_ids_file_validation(self) -> None:
+        path = self.root / "legacy.json"
+        path.write_text(
+            json.dumps(
+                {
+                    "schema": 1,
+                    "kind": "protectedAuditLegacyTargetReleaseIds",
+                    "targets": {
+                        "dev:fw-packages-dev-050": {
+                            "targetReleaseTag": "t-dev-012-013",
+                            "targetReleaseId": "b" * 64,
+                        }
+                    },
+                }
+            ),
+            encoding="utf-8",
+        )
+        loaded = audit.load_legacy_target_release_ids(path)
+        self.assertEqual(loaded["dev:fw-packages-dev-050"]["targetReleaseId"], "b" * 64)
+        path.write_text(json.dumps({"schema": 1, "kind": "wrong", "targets": {}}), encoding="utf-8")
+        with self.assertRaisesRegex(audit.AuditError, "legacy target release IDs file is invalid"):
+            audit.load_legacy_target_release_ids(path)
+
     def test_live_like_catalog_chain_keeps_one_latest_client_provenance(self) -> None:
         target = next(
             app["artifacts"][0]["targetPath"]

@@ -306,6 +306,8 @@ jobs:
             --output-summary "$RUNNER_TEMP/summary.md")
           DECISIONS="tools/tumoflip/protected_audit_decisions/$SOURCE_TAG.json"
           if [[ -f "$DECISIONS" ]]; then ARGS+=(--decisions "$DECISIONS"); fi
+          LEGACY_TARGETS="$RUNNER_TEMP/audit-inputs/legacy-target-release-ids.json"
+          if [[ -f "$LEGACY_TARGETS" ]]; then ARGS+=(--legacy-target-release-ids "$LEGACY_TARGETS"); fi
           while IFS= read -r ITEM; do ARGS+=(--target-manifest "$ITEM"); done \
             < <(find "$RUNNER_TEMP/audit-inputs/targets" -name '*=manifest.json' -type f | sort)
           while IFS= read -r ITEM; do ARGS+=(--target-archive "$ITEM"); done \
