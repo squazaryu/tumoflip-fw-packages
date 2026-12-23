@@ -36,7 +36,18 @@ not an identity: the audit key is the tag plus the named SHA-256 of both ZIPs.
    `compatible_builds`; the scanner recomputes the current manifest `release_id`
    and admits only aliases tied to one exact older catalog identity. Undeclared
    files from that older catalog remain untrusted.
-5. Changed source needs an exact decision. A port records author and pack source
+5. Legacy package-only revisions `fw-packages-dev-050` through `-053` were
+   published before `package_release.target_release_id` was required, and their
+   immutable assets cannot be edited. `contracts/protected-audit-targets.json`
+   pins each one to the exact target firmware release manifest asset (numeric
+   release/asset ID, tag commit, release ID and SHA-256). `audit_inputs.py`
+   re-downloads and verifies that pinned manifest and writes
+   `legacy-target-release-ids.json`; the scanner accepts a missing
+   `target_release_id` only when this exact mapping matches the manifest's
+   `target_release_tag`. Complete manifests reject legacy overrides, and every
+   new package release must carry a 64-hex `target_release_id`.
+
+6. Changed source needs an exact decision. A port records author and pack source
    commits, changelog, implementation commit, FW Packages channel/revision/tag,
    and hardware acceptance. Rejected changes still pin the exact retained target
    bytes. An intentional replacement is the only accepted missing-target case.

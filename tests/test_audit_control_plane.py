@@ -246,6 +246,32 @@ class AuditControlPlaneTests(unittest.TestCase):
             "checksums": 910262282, "catalogProvenance": 910262275,
         })
 
+    def test_legacy_target_manifest_pins_resolve_dev050_to_dev053(self) -> None:
+        contract = validate_targets(
+            json.loads((self.root / "contracts/protected-audit-targets.json").read_text())
+        )
+        packages = {item["releaseTag"]: item for item in contract["packages"]}
+        expected = {
+            "fw-packages-dev-050": ("t-dev-012-013", "b50972d2e34a4b6f4358d089e4ae044076ae5968b9ce7988c26ba75126a17e6a"),
+            "fw-packages-dev-051": ("t-dev-012-014", "660f3a8095168566dae0320b0688ecfbbc8c0478677aace87d4c2d4f7a256281"),
+            "fw-packages-dev-052": ("t-dev-012-015", "faf0f6b0c34c34cec1fd6273f8acfabae518cad3a2806cda7a649524125ea592"),
+            "fw-packages-dev-053": ("t-dev-012-016", "aee87b027aef6e716b71923a69ccbed088d2280de477b47f42aa0db991d74bd7"),
+        }
+        for tag, (firmware_tag, release_id) in expected.items():
+            pin = packages[tag]["legacyTargetManifest"]
+            self.assertEqual(pin["releaseTag"], firmware_tag)
+            self.assertEqual(pin["releaseId"], release_id)
+            self.assertEqual(pin["asset"]["name"], "tumoflip-packages.json")
+        self.assertNotIn("legacyTargetManifest", packages["fw-packages-dev-054"])
+
+        broken = json.loads(
+            (self.root / "contracts/protected-audit-targets.json").read_text()
+        )
+        target = next(item for item in broken["packages"] if item["releaseTag"] == "fw-packages-dev-050")
+        target["legacyTargetManifest"]["asset"]["name"] = "other.json"
+        with self.assertRaisesRegex(InputError, "legacy target manifest asset is invalid"):
+            validate_targets(broken)
+
     def test_target_contract_rejects_duplicate_release_identity(self) -> None:
         contract = json.loads((self.root / "contracts/protected-audit-targets.json").read_text())
         contract["packages"].append(copy.deepcopy(contract["packages"][0]))

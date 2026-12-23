@@ -373,6 +373,8 @@ def validate_targets(contract: dict[str, Any]) -> dict[str, Any]:
         identities.add(identity)
         if not isinstance(item.get("tagCommit"), str) or HEX_40.fullmatch(item["tagCommit"]) is None:
             raise InputError("target tag commit is invalid")
+    for target in packages:
+        _validate_legacy_target_manifest(target, implementations)
     channels: set[str] = set()
     for selector in rolling_firmware:
         if (
@@ -407,6 +409,66 @@ def validate_source_fixture(fixture: dict[str, Any]) -> dict[str, Any]:
     if not isinstance(fixture.get("sequence"), int) or fixture["sequence"] < 1:
         raise InputError("source fixture sequence is invalid")
     return fixture
+
+
+def _validate_legacy_target_manifest(
+    target: dict[str, Any], implementations: dict[str, Any]
+) -> dict[str, Any] | None:
+    legacy = target.get("legacyTargetManifest")
+    if legacy is None:
+        return None
+    release_tag = target.get("releaseTag")
+    if not isinstance(release_tag, str):
+        raise InputError("legacy target package release tag is invalid")
+    if release_tag.startswith("fw-packages-stable-"):
+        channel = "stable"
+        target_tag_pattern = STABLE_FIRMWARE_TAG
+    elif release_tag.startswith("fw-packages-dev-"):
+        channel = "dev"
+        target_tag_pattern = DEV_FIRMWARE_TAG
+    else:
+        raise InputError("legacy target package release tag is invalid")
+    expected_keys = {
+        "repository",
+        "releaseTag",
+        "githubReleaseId",
+        "tagCommit",
+        "prerelease",
+        "releaseId",
+        "asset",
+    }
+    if not isinstance(legacy, dict) or set(legacy) != expected_keys:
+        raise InputError("legacy target manifest pin is invalid")
+    if legacy.get("repository") != implementations[channel]["repository"]:
+        raise InputError("legacy target manifest repository differs")
+    firmware_tag = legacy.get("releaseTag")
+    if not isinstance(firmware_tag, str) or target_tag_pattern.fullmatch(firmware_tag) is None:
+        raise InputError("legacy target manifest firmware tag is invalid")
+    release_id = legacy.get("githubReleaseId")
+    if not isinstance(release_id, int) or isinstance(release_id, bool) or release_id < 1:
+        raise InputError("legacy target manifest release identity is invalid")
+    if not isinstance(legacy.get("tagCommit"), str) or HEX_40.fullmatch(legacy["tagCommit"]) is None:
+        raise InputError("legacy target manifest tag commit is invalid")
+    if legacy.get("prerelease") is not (channel == "dev"):
+        raise InputError("legacy target manifest prerelease flag differs")
+    if not isinstance(legacy.get("releaseId"), str) or HEX_64.fullmatch(legacy["releaseId"]) is None:
+        raise InputError("legacy target manifest release ID is invalid")
+    asset = legacy.get("asset")
+    if not isinstance(asset, dict) or set(asset) != {"id", "name", "bytes", "sha256"}:
+        raise InputError("legacy target manifest asset is invalid")
+    if (
+        not isinstance(asset.get("id"), int)
+        or isinstance(asset.get("id"), bool)
+        or asset["id"] < 1
+        or asset.get("name") != "tumoflip-packages.json"
+        or not isinstance(asset.get("bytes"), int)
+        or isinstance(asset.get("bytes"), bool)
+        or asset["bytes"] < 1
+        or not isinstance(asset.get("sha256"), str)
+        or HEX_64.fullmatch(asset["sha256"]) is None
+    ):
+        raise InputError("legacy target manifest asset is invalid")
+    return legacy
 
 
 def _verify_package_manifest(path: Path, target: dict[str, Any]) -> dict[str, Any]:
@@ -472,6 +534,7 @@ def materialize(
     output.mkdir(parents=True, exist_ok=True)
 
     packages_evidence: list[dict[str, Any]] = []
+    legacy_target_release_ids: dict[str, dict[str, str]] = {}
     for target in targets["packages"]:
         _verify_release(target)
         directory = output / "packages" / target["releaseTag"]
@@ -484,6 +547,64 @@ def materialize(
         if "migrationProvenance" in downloaded:
             _verify_migration(downloaded["migrationProvenance"], target)
         channel = "stable" if "-stable-" in target["releaseTag"] else "dev"
+        legacy_pin = _validate_legacy_target_manifest(target, targets["implementations"])
+        raw_target_release_id = package_release.get("target_release_id")
+        if raw_target_release_id is None or raw_target_release_id == "":
+            if legacy_pin is None:
+                raise InputError(
+                    f"target manifest target_release_id is missing: {target['releaseTag']}"
+                )
+            _verify_release(
+                {
+                    "repository": legacy_pin["repository"],
+                    "githubReleaseId": legacy_pin["githubReleaseId"],
+                    "releaseTag": legacy_pin["releaseTag"],
+                    "prerelease": legacy_pin["prerelease"],
+                    "tagCommit": legacy_pin["tagCommit"],
+                    "assets": {"manifest": legacy_pin["asset"]},
+                }
+            )
+            legacy_manifest_path = (
+                output
+                / "legacy-targets"
+                / legacy_pin["releaseTag"]
+                / "tumoflip-packages.json"
+            )
+            _download_asset(
+                legacy_pin["repository"], legacy_pin["asset"], legacy_manifest_path
+            )
+            legacy_manifest = load_object(legacy_manifest_path)
+            if legacy_manifest.get("release_id") != legacy_pin["releaseId"]:
+                raise InputError(
+                    f"legacy target manifest release ID differs: {target['releaseTag']}"
+                )
+            legacy_firmware = legacy_manifest.get("firmware")
+            if (
+                not isinstance(legacy_firmware, dict)
+                or legacy_firmware.get("version") != legacy_pin["releaseTag"]
+            ):
+                raise InputError(
+                    f"legacy target manifest firmware differs: {target['releaseTag']}"
+                )
+            if package_release.get("target_release_tag") != legacy_pin["releaseTag"]:
+                raise InputError(
+                    f"legacy target release tag differs: {target['releaseTag']}"
+                )
+            legacy_target_release_ids[f"{channel}:{target['releaseTag']}"] = {
+                "targetReleaseTag": legacy_pin["releaseTag"],
+                "targetReleaseId": legacy_pin["releaseId"],
+            }
+        elif legacy_pin is not None:
+            raise InputError(
+                f"legacy target manifest pin is set on a complete package target: {target['releaseTag']}"
+            )
+        elif (
+            not isinstance(raw_target_release_id, str)
+            or HEX_64.fullmatch(raw_target_release_id) is None
+        ):
+            raise InputError(
+                f"target manifest target_release_id is invalid: {target['releaseTag']}"
+            )
         scanner_manifest = output / "targets" / f"{channel}:{target['releaseTag']}=manifest.json"
         scanner_archive = output / "targets" / f"{channel}:{target['releaseTag']}=targets.zip"
         scanner_manifest.parent.mkdir(parents=True, exist_ok=True)
@@ -503,6 +624,15 @@ def materialize(
                 "packageRelease": package_release,
             }
         )
+
+    write_json(
+        output / "legacy-target-release-ids.json",
+        {
+            "schema": 1,
+            "kind": "protectedAuditLegacyTargetReleaseIds",
+            "targets": legacy_target_release_ids,
+        },
+    )
 
     firmware_targets = list(targets["firmware"])
     fixed_identities = {
