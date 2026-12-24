@@ -1,0 +1,36 @@
+{
+  "schema": 2,
+  "decisions": [
+    {
+      "appId": "quac",
+      "throughAuthorCommit": "a46cffc15fcd437587e9b013ccc21c9439c7ab5e",
+      "sourceCommit": "bb681448da96ae892391e45bc685976ae8613ec4",
+      "disposition": "rejected",
+      "changelog": "Reviewed upstream rdefeo/quac head a46cffc1 (iClass support #24 and memory-leak/Sub-GHz/type fixes #27). The 20dec2026 Community Pack source path base_pack/quac is unchanged from the previous pack (the release delta touches only base_pack/uni_temp), and the shipped quac.fap was not rebuilt from the new upstream commits. Retain the exact quac target from FW Packages Dev054; no upstream code was ported and no new hardware acceptance is claimed.",
+      "fwPackages": {
+        "channel": "dev",
+        "revision": 54,
+        "releaseTag": "fw-packages-dev-054"
+      }
+    },
+    {
+      "appId": "totp",
+      "throughAuthorCommit": "816fbd796f22492ebdc7505de6b37b26881ca709",
+      "sourceCommit": "bb681448da96ae892391e45bc685976ae8613ec4",
+      "disposition": "rejected",
+      "changelog": "Reviewed upstream akopachov/flipper-zero_authenticator head 816fbd79; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml, with no application or plugin code changes. The 20dec2026 pack source path base_pack/totp is unchanged. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+      "fwPackages": {
+        "channel": "dev",
+        "revision": 54,
+        "releaseTag": "fw-packages-dev-054"
+      }
+    },
+    {
+      "appId": "claude_buddy",
+      "throughAuthorCommit": "7e3d1081d0c1e5227a3b148c472fa43ddedbcdc6",
+      "sourceCommit": "bb681448da96ae892391e45bc685976ae8613ec4",
+      "disposition": "intentionallyReplaced",
+      "changelog": "Reviewed D4C1-Labs/Flipper-ARF head 7e3d1081; the 20dec2026 Community Pack still ships the upstream claude_remote_ble.fap under /ext/apps/Bluetooth/claude_remote_ble.fap. Tumoflip intentionally replaces Agentic Remote with its separately maintained Claude Buddy implementation and does not ship claude_remote_ble.fap in exact FW Packages or firmware updaters."
+    }
+  ]
+}
