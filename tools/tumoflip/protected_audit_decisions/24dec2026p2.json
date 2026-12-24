@@ -1,0 +1,36 @@
+{
+  "schema": 2,
+  "decisions": [
+    {
+      "appId": "quac",
+      "throughAuthorCommit": "a46cffc15fcd437587e9b013ccc21c9439c7ab5e",
+      "sourceCommit": "b76a55772b734c4c5ef6fd6a890d9b97b4e48474",
+      "disposition": "rejected",
+      "changelog": "Reviewed upstream rdefeo/quac head a46cffc1 (iClass support #24 and memory-leak/Sub-GHz/type fixes #27). The 24dec2026p2 Community Pack changes only non-protected apps (filter-scout, game_2048, gps_nmea_uart, playlist, radio_scanner, flipper-dallas-tester, super-sniffer-card, flipper_task_tracker, ulc_brute, varta); base_pack/quac is unchanged and its quac.fap was not rebuilt from the new upstream commits. Retain the exact quac target from FW Packages Dev054; no upstream code was ported and no new hardware acceptance is claimed.",
+      "fwPackages": {
+        "channel": "dev",
+        "revision": 54,
+        "releaseTag": "fw-packages-dev-054"
+      }
+    },
+    {
+      "appId": "totp",
+      "throughAuthorCommit": "816fbd796f22492ebdc7505de6b37b26881ca709",
+      "sourceCommit": "b76a55772b734c4c5ef6fd6a890d9b97b4e48474",
+      "disposition": "rejected",
+      "changelog": "Reviewed upstream akopachov/flipper-zero_authenticator head 816fbd79; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml, with no application or plugin code changes. The 24dec2026p2 pack source path base_pack/totp is unchanged. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+      "fwPackages": {
+        "channel": "dev",
+        "revision": 54,
+        "releaseTag": "fw-packages-dev-054"
+      }
+    },
+    {
+      "appId": "claude_buddy",
+      "throughAuthorCommit": "7e3d1081d0c1e5227a3b148c472fa43ddedbcdc6",
+      "sourceCommit": "b76a55772b734c4c5ef6fd6a890d9b97b4e48474",
+      "disposition": "intentionallyReplaced",
+      "changelog": "Reviewed D4C1-Labs/Flipper-ARF head 7e3d1081; the 24dec2026p2 Community Pack still ships the upstream claude_remote_ble.fap under /ext/apps/Bluetooth/claude_remote_ble.fap. Tumoflip intentionally replaces Agentic Remote with its separately maintained Claude Buddy implementation and does not ship claude_remote_ble.fap in exact FW Packages or firmware updaters."
+    }
+  ]
+}
