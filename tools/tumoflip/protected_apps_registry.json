@@ -130,7 +130,7 @@
       "author": {
         "repository": "https://github.com/xMasterX/all-the-plugins.git",
         "ref": "release-source",
-        "lastReviewedCommit": "8970b6ba0e48a9c63b4bfaf07ca121f5b08e5b34",
+        "lastReviewedCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
         "license": "MIT"
       },
       "artifacts": [
@@ -290,7 +290,7 @@
       "author": {
         "repository": "https://github.com/rdefeo/quac.git",
         "ref": "refs/heads/master",
-        "lastReviewedCommit": "54e897fe2d862963e5c19ef5d4feb3d025630610",
+        "lastReviewedCommit": "a46cffc15fcd437587e9b013ccc21c9439c7ab5e",
         "license": "not-declared"
       },
       "artifacts": [
@@ -334,7 +334,7 @@
       "author": {
         "repository": "https://github.com/akopachov/flipper-zero_authenticator.git",
         "ref": "refs/heads/master",
-        "lastReviewedCommit": "753e953baaaacad67e9054ef62177ef36a8f5f7e",
+        "lastReviewedCommit": "816fbd796f22492ebdc7505de6b37b26881ca709",
         "license": "GPL-3.0"
       },
       "artifactFamily": {
@@ -365,7 +365,7 @@
       "author": {
         "repository": "https://github.com/D4C1-Labs/Flipper-ARF.git",
         "ref": "refs/heads/main",
-        "lastReviewedCommit": "56701a815b54121a4b4d102e361add5468ffa92b",
+        "lastReviewedCommit": "7e3d1081d0c1e5227a3b148c472fa43ddedbcdc6",
         "license": "replacement-by-design"
       },
       "artifacts": [
@@ -388,7 +388,7 @@
       "author": {
         "repository": "https://github.com/xMasterX/all-the-plugins.git",
         "ref": "release-source",
-        "lastReviewedCommit": "ce2650948899b50b8a8ec114784e025a117b0885",
+        "lastReviewedCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
         "license": "not-declared"
       },
       "artifacts": [
@@ -411,7 +411,7 @@
       "author": {
         "repository": "https://github.com/xMasterX/all-the-plugins.git",
         "ref": "release-source",
-        "lastReviewedCommit": "ce2650948899b50b8a8ec114784e025a117b0885",
+        "lastReviewedCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
         "license": "MIT"
       },
       "artifacts": [
@@ -435,7 +435,7 @@
       "author": {
         "repository": "https://github.com/xMasterX/all-the-plugins.git",
         "ref": "release-source",
-        "lastReviewedCommit": "bb681448da96ae892391e45bc685976ae8613ec4",
+        "lastReviewedCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
         "license": "GPL-3.0"
       },
       "artifacts": [

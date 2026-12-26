@@ -88,7 +88,7 @@ class ProtectedSurfaceTests(unittest.TestCase):
         parity = json.loads((root / "contracts/protected-source-parity.json").read_text())
         registry = json.loads((root / "tools/tumoflip/protected_apps_registry.json").read_text())
         native = json.loads((root / "contracts/native-build-policy.json").read_text())
-        expected_dev = "e43ebd461c37e91b06d8fdacfe28bac186d6819d"
+        expected_dev = "bb86996160ff11d3b2ec8651e01d7ad9599de41c"
         self.assertEqual(surface["schema"], 2)
         self.assertIn("applications_user/subghz_raw_edit", surface["ownedSourcePaths"])
         self.assertTrue(
@@ -98,14 +98,9 @@ class ProtectedSurfaceTests(unittest.TestCase):
             native["allowedOverlays"]["subghz_raw_edit"],
             "apps/ARF Tools/subghz_raw_edit.fap",
         )
-        self.assertIn(
-            "applications_user/morse_player",
-            surface["ownedSourcePathsByImplementation"]["dev"],
-        )
-        self.assertNotIn(
-            "applications_user/morse_player",
-            surface["ownedSourcePathsByImplementation"]["main"],
-        )
+        self.assertIn("applications_user/morse_player", surface["ownedSourcePaths"])
+        self.assertIn("applications_user/tpms", surface["ownedSourcePaths"])
+        self.assertIn("applications_user/nrf24_mouse_jacker_ms", surface["ownedSourcePaths"])
         self.assertEqual(surface["reviewedImplementations"]["dev"]["commit"], expected_dev)
         self.assertEqual(targets["implementation"]["commit"], expected_dev)
         self.assertEqual(targets["implementations"]["dev"]["commit"], expected_dev)
@@ -113,7 +108,7 @@ class ProtectedSurfaceTests(unittest.TestCase):
         # Specter ownership must not mark unrelated protected audits reviewed.
         self.assertEqual(
             parity["implementation"]["commit"],
-            "2d635594c883cbbc3e9c28ad76ca2d5ec4015da5",
+            "bb86996160ff11d3b2ec8651e01d7ad9599de41c",
         )
 
     def test_branch_specific_owned_app_is_not_required_on_other_branch(self) -> None:

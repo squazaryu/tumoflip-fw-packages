@@ -5,13 +5,13 @@
   "reviewedImplementations": {
     "dev": {
       "ref": "refs/heads/dev",
-      "commit": "e43ebd461c37e91b06d8fdacfe28bac186d6819d",
-      "label": "dev-008-023-2026-09-09"
+      "commit": "bb86996160ff11d3b2ec8651e01d7ad9599de41c",
+      "label": "dev-013-002-2026-12-26"
     },
     "main": {
       "ref": "refs/heads/main",
-      "commit": "d34ecaf1714ec5b5516eb6619d00d9e0d5462e15",
-      "label": "main-audit-sync-2026-08-25"
+      "commit": "b0ed77e058734012e1e161dc8da6ea4fcc45c73a",
+      "label": "main-2026-12-26"
     }
   },
   "ownedSourcePaths": [
@@ -20,22 +20,31 @@
     "applications_user/arf_tools",
     "applications_user/ble_gatt_lab",
     "applications_user/field_logger",
+    "applications_user/field_rx_protocols",
+    "applications_user/filter_scout",
     "applications_user/flipper_companion",
     "applications_user/flipper_relay",
     "applications_user/garage_door_remote",
     "applications_user/keeloq_keystore_decryptor",
+    "applications_user/lfrfid_hitags",
     "applications_user/module_one_cockpit",
     "applications_user/module_one_sensor_logger",
+    "applications_user/morse_player",
     "applications_user/nfc_ccid_bridge",
+    "applications_user/nfc_field_sniffer",
+    "applications_user/nrf24_mouse_jacker_ms",
     "applications_user/rolljam",
     "applications_user/rolljam_standalone",
     "applications_user/runtime_trace_viewer",
+    "applications_user/servo_tester_plus",
     "applications_user/signal_workbench",
     "applications_user/subghz_protocols",
     "applications_user/subghz_raw_edit",
+    "applications_user/tpms",
     "applications_user/tumo_acceptance_suite",
     "applications_user/tumo_ir_lab",
     "applications_user/tumo_macro_deck",
+    "applications_user/tumo_rx_link",
     "applications_user/tumo_uart_console",
     "applications_user/tumocard_os",
     "applications_user/tumofabric_node",
@@ -52,13 +61,11 @@
     "applications_user/tumovgm_bridge",
     "applications_user/tumovm_peripherals",
     "applications_user/tumovm_poc",
-    "applications_user/usb_sd_mode"
+    "applications_user/usb_sd_mode",
+    "applications_user/weather_editor"
   ],
   "ownedSourcePathsByImplementation": {
-    "dev": [
-      "applications_user/morse_player",
-      "applications_user/servo_tester_plus"
-    ],
+    "dev": [],
     "main": []
   },
   "reviewPrefixes": [
