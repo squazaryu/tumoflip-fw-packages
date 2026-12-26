@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "sourceRepository": "xMasterX/all-the-plugins",
-  "generatedAt": "2026-12-25T15:50:08+00:00",
+  "generatedAt": "2026-12-26T08:51:07+00:00",
   "audits": [
     {
       "sequence": 20260809193105,
@@ -186955,9 +186955,9 @@
       "issue": {
         "number": 277,
         "url": "https://github.com/squazaryu/tumoflip-fw-packages/issues/277",
-        "state": "open"
+        "state": "closed"
       },
-      "overallStatus": "pending",
+      "overallStatus": "verified",
       "archives": [
         {
           "pack": "base",
@@ -186971,6 +186971,15 @@
         }
       ],
       "entries": [
+        {
+          "remotePath": "/ext/apps/Bluetooth/claude_remote_ble.fap",
+          "targetPath": "/ext/apps/Bluetooth/claude_remote_ble.fap",
+          "sourceMD5": "9489f2c2c7e31b020fa4fd7c671a0511",
+          "disposition": "intentionallyReplaced",
+          "note": "Reviewed D4C1-Labs/Flipper-ARF head 7e3d1081 (unchanged); the 25dec2026 Community Pack still ships the upstream claude_remote_ble.fap under /ext/apps/Bluetooth/claude_remote_ble.fap. Tumoflip intentionally replaces Agentic Remote with its separately maintained Claude Buddy implementation and does not ship claude_remote_ble.fap in exact FW Packages or firmware updaters.",
+          "targetMD5s": [],
+          "targetProvenance": []
+        },
         {
           "remotePath": "/ext/apps/GPIO/ESP32/esp32_wifi_marauder.fap",
           "targetPath": "/ext/apps/Module One/ESP32 Wi-Fi/esp32_wifi_marauder.fap",
@@ -186986,6 +186995,7 @@
             "79c91ceb33a6b99dbce73845a6d7f529",
             "7c74b359ad7ff146b15c42f54da8ed8e",
             "8b8b44a8009597a927c6a1fd0fb1d5ce",
+            "8c7f5de4bced41f44b5acd3e4512d676",
             "a8f8ea0864112dee977eba5df471e10c",
             "b5b1ea08c50959c4e709729872706f0e",
             "bc174704da0824e0de4fd3c2403a1fbb",
@@ -187007,18 +187017,6 @@
               "resourcesSHA256": "ed6532ae775a63efa56c4847719821b93b7f01c28100530b304400bb368d3386"
             },
             {
-              "targetMD5": "18fa70182123fee1f361f781a456fcaf",
-              "channel": "dev",
-              "releaseTag": "t-dev-013-001",
-              "manifestSHA256": "268caf955960068bae194d7f074a0ab48dcdbd7792d9ea164f70dd728b26dee9",
-              "containerKind": "firmwareUpdaterBundle",
-              "containerSHA256": "74ea40109bd81b0482724a4339b2d1a75b7d0bef2aa297ddf002fd4bcf99f981",
-              "targetReleaseTag": "t-dev-013-001",
-              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a",
-              "firmwareVersion": "t-dev-013-001",
-              "resourcesSHA256": "2bd31cc3b8e7709227f44e02cbc600aadf8a31e6dca65f6602d201eeaa9fba7f"
-            },
-            {
               "targetMD5": "e165b0f4b79f950b0d3e871a92a818f5",
               "channel": "dev",
               "releaseTag": "t-dev-007-001",
@@ -187029,6 +187027,18 @@
               "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
               "firmwareVersion": "t-dev-007-001",
               "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "8c7f5de4bced41f44b5acd3e4512d676",
+              "channel": "dev",
+              "releaseTag": "t-dev-013-002",
+              "manifestSHA256": "edcad3f2376e0ab946724cdf0343cf3c52a2de44288cef6130098577227e4fb5",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "d9468c78877516d16062aa927d4220d3fe3f535bfcee7827f5c06a1b8a1a23a6",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f",
+              "firmwareVersion": "t-dev-013-002",
+              "resourcesSHA256": "a691bc149ecf92653e100a03188a051925e56cfad0ded1d7440ce53e68261a99"
             },
             {
               "targetMD5": "44ba1e60eec4830ad400357c8bfb8d36",
@@ -187129,6 +187139,16 @@
               "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
               "targetReleaseTag": "t-dev-009-032",
               "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "8c7f5de4bced41f44b5acd3e4512d676",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-055",
+              "manifestSHA256": "e266c51f85e41f4f3e7de878414030d4dc0f00e1be660220b34742d0533ba8d3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4cfa1bcebcdf8c492539b170118fb496b49f48a0ae199c97fff838b9857232de",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f"
             },
             {
               "targetMD5": "49c303998f03527d865121b8550592c9",
@@ -187602,6 +187622,16 @@
               "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
             },
             {
+              "targetMD5": "d147ec629ed4416ec659bc2c408c07e4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-055",
+              "manifestSHA256": "e266c51f85e41f4f3e7de878414030d4dc0f00e1be660220b34742d0533ba8d3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4cfa1bcebcdf8c492539b170118fb496b49f48a0ae199c97fff838b9857232de",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f"
+            },
+            {
               "targetMD5": "eb52b150a58600cad3a630f9bd2e992e",
               "channel": "dev",
               "releaseTag": "fw-packages-dev-038",
@@ -188031,6 +188061,16 @@
               "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
             },
             {
+              "targetMD5": "4cb0b11512c61627e6c505a168a6284a",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-055",
+              "manifestSHA256": "e266c51f85e41f4f3e7de878414030d4dc0f00e1be660220b34742d0533ba8d3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4cfa1bcebcdf8c492539b170118fb496b49f48a0ae199c97fff838b9857232de",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f"
+            },
+            {
               "targetMD5": "6f60ad0539dd4dd43c6e17ce07ffe679",
               "channel": "dev",
               "releaseTag": "fw-packages-dev-038",
@@ -188288,6 +188328,7 @@
             "9a32467f9d160626259674898ee5b407",
             "9aefd5095cca03303526173105b31484",
             "abfac53834c324398b2f59253e2aedbf",
+            "af628516d3e09d5b0d6c6c96941bd6c2",
             "ba46bb8231e969e8c48b076e9288aff5",
             "d268dad4a92be3e6ad566eb609436938",
             "dcb550e8400f08092590ddb4801ca26e",
@@ -188308,18 +188349,6 @@
               "resourcesSHA256": "ed6532ae775a63efa56c4847719821b93b7f01c28100530b304400bb368d3386"
             },
             {
-              "targetMD5": "ba46bb8231e969e8c48b076e9288aff5",
-              "channel": "dev",
-              "releaseTag": "t-dev-013-001",
-              "manifestSHA256": "268caf955960068bae194d7f074a0ab48dcdbd7792d9ea164f70dd728b26dee9",
-              "containerKind": "firmwareUpdaterBundle",
-              "containerSHA256": "74ea40109bd81b0482724a4339b2d1a75b7d0bef2aa297ddf002fd4bcf99f981",
-              "targetReleaseTag": "t-dev-013-001",
-              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a",
-              "firmwareVersion": "t-dev-013-001",
-              "resourcesSHA256": "2bd31cc3b8e7709227f44e02cbc600aadf8a31e6dca65f6602d201eeaa9fba7f"
-            },
-            {
               "targetMD5": "d268dad4a92be3e6ad566eb609436938",
               "channel": "dev",
               "releaseTag": "t-dev-007-001",
@@ -188330,6 +188359,18 @@
               "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
               "firmwareVersion": "t-dev-007-001",
               "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "af628516d3e09d5b0d6c6c96941bd6c2",
+              "channel": "dev",
+              "releaseTag": "t-dev-013-002",
+              "manifestSHA256": "edcad3f2376e0ab946724cdf0343cf3c52a2de44288cef6130098577227e4fb5",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "d9468c78877516d16062aa927d4220d3fe3f535bfcee7827f5c06a1b8a1a23a6",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f",
+              "firmwareVersion": "t-dev-013-002",
+              "resourcesSHA256": "a691bc149ecf92653e100a03188a051925e56cfad0ded1d7440ce53e68261a99"
             },
             {
               "targetMD5": "dcb550e8400f08092590ddb4801ca26e",
@@ -188430,6 +188471,16 @@
               "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
               "targetReleaseTag": "t-dev-009-032",
               "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "af628516d3e09d5b0d6c6c96941bd6c2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-055",
+              "manifestSHA256": "e266c51f85e41f4f3e7de878414030d4dc0f00e1be660220b34742d0533ba8d3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4cfa1bcebcdf8c492539b170118fb496b49f48a0ae199c97fff838b9857232de",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f"
             },
             {
               "targetMD5": "9aefd5095cca03303526173105b31484",
@@ -188876,6 +188927,16 @@
               "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
             },
             {
+              "targetMD5": "c8f55efdaadcaac57c00ecee9e102656",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-055",
+              "manifestSHA256": "e266c51f85e41f4f3e7de878414030d4dc0f00e1be660220b34742d0533ba8d3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4cfa1bcebcdf8c492539b170118fb496b49f48a0ae199c97fff838b9857232de",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f"
+            },
+            {
               "targetMD5": "4b14604c139d239b72601463302caba3",
               "channel": "dev",
               "releaseTag": "fw-packages-dev-038",
@@ -189130,6 +189191,7 @@
             "a463806e786af809fb1a815b2c0c9755",
             "a8a3fb44640ad2f866e1874befde9423",
             "c0450c529684b76e03ba6c8de015f47e",
+            "c2580f1dd0e50801e44d84788a3df541",
             "c2ee0aa6e97b3b24b64d32ebbf85e40f",
             "c59e00a86462acbe63dfeaa462568805",
             "c6ebb95fc21497ba5d8220d81bc377d3",
@@ -189153,18 +189215,6 @@
               "resourcesSHA256": "ed6532ae775a63efa56c4847719821b93b7f01c28100530b304400bb368d3386"
             },
             {
-              "targetMD5": "a8a3fb44640ad2f866e1874befde9423",
-              "channel": "dev",
-              "releaseTag": "t-dev-013-001",
-              "manifestSHA256": "268caf955960068bae194d7f074a0ab48dcdbd7792d9ea164f70dd728b26dee9",
-              "containerKind": "firmwareUpdaterBundle",
-              "containerSHA256": "74ea40109bd81b0482724a4339b2d1a75b7d0bef2aa297ddf002fd4bcf99f981",
-              "targetReleaseTag": "t-dev-013-001",
-              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a",
-              "firmwareVersion": "t-dev-013-001",
-              "resourcesSHA256": "2bd31cc3b8e7709227f44e02cbc600aadf8a31e6dca65f6602d201eeaa9fba7f"
-            },
-            {
               "targetMD5": "9bb93589006137da657d1899d3e6d902",
               "channel": "dev",
               "releaseTag": "t-dev-007-001",
@@ -189175,6 +189225,18 @@
               "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
               "firmwareVersion": "t-dev-007-001",
               "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "c2580f1dd0e50801e44d84788a3df541",
+              "channel": "dev",
+              "releaseTag": "t-dev-013-002",
+              "manifestSHA256": "edcad3f2376e0ab946724cdf0343cf3c52a2de44288cef6130098577227e4fb5",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "d9468c78877516d16062aa927d4220d3fe3f535bfcee7827f5c06a1b8a1a23a6",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f",
+              "firmwareVersion": "t-dev-013-002",
+              "resourcesSHA256": "a691bc149ecf92653e100a03188a051925e56cfad0ded1d7440ce53e68261a99"
             },
             {
               "targetMD5": "a463806e786af809fb1a815b2c0c9755",
@@ -189275,6 +189337,16 @@
               "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
               "targetReleaseTag": "t-dev-009-032",
               "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "c2580f1dd0e50801e44d84788a3df541",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-055",
+              "manifestSHA256": "e266c51f85e41f4f3e7de878414030d4dc0f00e1be660220b34742d0533ba8d3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4cfa1bcebcdf8c492539b170118fb496b49f48a0ae199c97fff838b9857232de",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f"
             },
             {
               "targetMD5": "ca0c24d38b24d937f8e5208164bdaf44",
@@ -189623,6 +189695,7 @@
           "targetMD5s": [
             "065d52efb6e5e01656e7c646d8b603eb",
             "14ee3d5656c80afa030e387af82859c5",
+            "1fbab2f3788f8630a46a49b8b0c62228",
             "385ad7748fe2ac26aa3182c7a739138f",
             "649962f56ffd236446c06b37cd0e4b22",
             "6ac6ffc60319353d0913140e720351d9",
@@ -189650,18 +189723,6 @@
               "resourcesSHA256": "ed6532ae775a63efa56c4847719821b93b7f01c28100530b304400bb368d3386"
             },
             {
-              "targetMD5": "80fd4d9defc8d391970827126742a2ca",
-              "channel": "dev",
-              "releaseTag": "t-dev-013-001",
-              "manifestSHA256": "268caf955960068bae194d7f074a0ab48dcdbd7792d9ea164f70dd728b26dee9",
-              "containerKind": "firmwareUpdaterBundle",
-              "containerSHA256": "74ea40109bd81b0482724a4339b2d1a75b7d0bef2aa297ddf002fd4bcf99f981",
-              "targetReleaseTag": "t-dev-013-001",
-              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a",
-              "firmwareVersion": "t-dev-013-001",
-              "resourcesSHA256": "2bd31cc3b8e7709227f44e02cbc600aadf8a31e6dca65f6602d201eeaa9fba7f"
-            },
-            {
               "targetMD5": "905c7d30fab8ade3ce6c9f8b0a31eda3",
               "channel": "dev",
               "releaseTag": "t-dev-007-001",
@@ -189672,6 +189733,18 @@
               "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
               "firmwareVersion": "t-dev-007-001",
               "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "1fbab2f3788f8630a46a49b8b0c62228",
+              "channel": "dev",
+              "releaseTag": "t-dev-013-002",
+              "manifestSHA256": "edcad3f2376e0ab946724cdf0343cf3c52a2de44288cef6130098577227e4fb5",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "d9468c78877516d16062aa927d4220d3fe3f535bfcee7827f5c06a1b8a1a23a6",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f",
+              "firmwareVersion": "t-dev-013-002",
+              "resourcesSHA256": "a691bc149ecf92653e100a03188a051925e56cfad0ded1d7440ce53e68261a99"
             },
             {
               "targetMD5": "996909629616e46a820b59cdca12bee8",
@@ -189772,6 +189845,16 @@
               "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
               "targetReleaseTag": "t-dev-009-032",
               "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "1fbab2f3788f8630a46a49b8b0c62228",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-055",
+              "manifestSHA256": "e266c51f85e41f4f3e7de878414030d4dc0f00e1be660220b34742d0533ba8d3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4cfa1bcebcdf8c492539b170118fb496b49f48a0ae199c97fff838b9857232de",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f"
             },
             {
               "targetMD5": "385ad7748fe2ac26aa3182c7a739138f",
@@ -190132,6 +190215,7 @@
             "c39fc99097184cfc7ea2ccd60acea2a6",
             "c799645afc1de026bdae64f452438023",
             "c9c832b9172b064e249099116cc71a7d",
+            "d3071e011e648fdeb07a3db8b0d0afb0",
             "dd628d1e850991942745aed18d81c0cf",
             "ed579556249fd69df06b3383db834def"
           ],
@@ -190149,18 +190233,6 @@
               "resourcesSHA256": "ed6532ae775a63efa56c4847719821b93b7f01c28100530b304400bb368d3386"
             },
             {
-              "targetMD5": "dd628d1e850991942745aed18d81c0cf",
-              "channel": "dev",
-              "releaseTag": "t-dev-013-001",
-              "manifestSHA256": "268caf955960068bae194d7f074a0ab48dcdbd7792d9ea164f70dd728b26dee9",
-              "containerKind": "firmwareUpdaterBundle",
-              "containerSHA256": "74ea40109bd81b0482724a4339b2d1a75b7d0bef2aa297ddf002fd4bcf99f981",
-              "targetReleaseTag": "t-dev-013-001",
-              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a",
-              "firmwareVersion": "t-dev-013-001",
-              "resourcesSHA256": "2bd31cc3b8e7709227f44e02cbc600aadf8a31e6dca65f6602d201eeaa9fba7f"
-            },
-            {
               "targetMD5": "af8626c22c7f2581cb72194acf6dc9f6",
               "channel": "dev",
               "releaseTag": "t-dev-007-001",
@@ -190171,6 +190243,18 @@
               "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
               "firmwareVersion": "t-dev-007-001",
               "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "d3071e011e648fdeb07a3db8b0d0afb0",
+              "channel": "dev",
+              "releaseTag": "t-dev-013-002",
+              "manifestSHA256": "edcad3f2376e0ab946724cdf0343cf3c52a2de44288cef6130098577227e4fb5",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "d9468c78877516d16062aa927d4220d3fe3f535bfcee7827f5c06a1b8a1a23a6",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f",
+              "firmwareVersion": "t-dev-013-002",
+              "resourcesSHA256": "a691bc149ecf92653e100a03188a051925e56cfad0ded1d7440ce53e68261a99"
             },
             {
               "targetMD5": "07fb327911691a42fd1252f02e5f43b2",
@@ -190271,6 +190355,16 @@
               "containerSHA256": "4b61892c4545b5d5c4a0c2e2191738f60caaf22a8ee9b0af13e0d09a491799db",
               "targetReleaseTag": "t-dev-009-032",
               "targetSourceCommit": "2b50979c50a896dce367d17de72e6364818b940f"
+            },
+            {
+              "targetMD5": "d3071e011e648fdeb07a3db8b0d0afb0",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-055",
+              "manifestSHA256": "e266c51f85e41f4f3e7de878414030d4dc0f00e1be660220b34742d0533ba8d3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4cfa1bcebcdf8c492539b170118fb496b49f48a0ae199c97fff838b9857232de",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f"
             },
             {
               "targetMD5": "21ee60ffb23d1cdfd0498f036e6c0d18",
@@ -190611,6 +190705,50 @@
           ]
         },
         {
+          "remotePath": "/ext/apps/Tools/Crypto/totp.fap",
+          "targetPath": "/ext/apps/Tools/totp.fap",
+          "sourceMD5": "90f0fa50f07a3153c0c28bcac205dc71",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "b6a64a34a5b4e033dff440860b101df2"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "b6a64a34a5b4e033dff440860b101df2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps/Tools/quac.fap",
+          "targetPath": "/ext/apps/Tools/quac.fap",
+          "sourceMD5": "94eece60c1f407c2977cd98f45945c32",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/quac is unchanged and quac.fap was only rebuilt for the pack API 88.42. Upstream rdefeo/quac head a46cffc1 is unchanged since the previous review (iClass support #24 and memory-leak/Sub-GHz/type fixes #27). Retain the exact quac target from FW Packages Dev054; no upstream code was ported and no new hardware acceptance is claimed.",
+          "targetMD5s": [
+            "e5fbb1cd642114fdad77fcbd66c4efc2"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "e5fbb1cd642114fdad77fcbd66c4efc2",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
           "remotePath": "/ext/apps/USB/usb_cdrom.fap",
           "targetPath": "/ext/apps/USB/usb_cdrom.fap",
           "sourceMD5": "ea60534e887bffbf5639d5aac2d44f89",
@@ -190684,6 +190822,16 @@
               "containerSHA256": "4a72be97601ef7a8748e68a175958bfd0a3417df6d7df2f32d88867e5eeb7ced",
               "targetReleaseTag": "t-dev-011-003",
               "targetSourceCommit": "6ce06b32fd834111b0bcdd1d951c40b700923314"
+            },
+            {
+              "targetMD5": "d6945bf129597f88f4d49e7c75e239a1",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-055",
+              "manifestSHA256": "e266c51f85e41f4f3e7de878414030d4dc0f00e1be660220b34742d0533ba8d3",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "4cfa1bcebcdf8c492539b170118fb496b49f48a0ae199c97fff838b9857232de",
+              "targetReleaseTag": "t-dev-013-002",
+              "targetSourceCommit": "78feda54aee82c52c1b57bde094892c801718b1f"
             },
             {
               "targetMD5": "b70d19ef100edcd7daf443371a690928",
@@ -190864,6 +191012,314 @@
               "containerSHA256": "f7cd43b0f4f94dfa31861d6ea24ff2d411ee70a29bcdcd21187b480ba88274cd",
               "targetReleaseTag": "v1.0.10",
               "targetSourceCommit": "b3e9aacd75a342d66fd0f9dea0467b1217726a59"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_add_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_add_plugin.fal",
+          "sourceMD5": "ff9db2f60b9ae1dcb34abc511b8ae6af",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "ace7badaafb8aec5ad0b73306edbd01f"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "ace7badaafb8aec5ad0b73306edbd01f",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_automation_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_automation_plugin.fal",
+          "sourceMD5": "bfb2323f40e60159273ff931d2f71fa1",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "ecc5d4a7633e78b6325c131f054776cc"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "ecc5d4a7633e78b6325c131f054776cc",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_delete_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_delete_plugin.fal",
+          "sourceMD5": "27344bcc1c9f42cee8e6e2dbe95a0591",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "db29dd31de4c4fccf98df0b4b9911b54"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "db29dd31de4c4fccf98df0b4b9911b54",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_details_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_details_plugin.fal",
+          "sourceMD5": "4a4a804feeb20edcf30526156a9062c0",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "c72227624d0bd6ba378bfcc48c6c451b"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "c72227624d0bd6ba378bfcc48c6c451b",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_export_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_export_plugin.fal",
+          "sourceMD5": "5bfc2ca6776178520857f86529554bf9",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "0ad63a0517f997b0ae7be950d3991c9c"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "0ad63a0517f997b0ae7be950d3991c9c",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_help_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_help_plugin.fal",
+          "sourceMD5": "8a898f0b35a936dc6b9eb667ee35b800",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "77fa2aa4fb6664e979c9ff772a653fd7"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "77fa2aa4fb6664e979c9ff772a653fd7",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_list_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_list_plugin.fal",
+          "sourceMD5": "5c2ac44d5e21853be4ea75ea2337178d",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "b863c0eae4a9830fe87bb8c94df1889c"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "b863c0eae4a9830fe87bb8c94df1889c",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_move_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_move_plugin.fal",
+          "sourceMD5": "a1a4e8b6c04385174c928fe8333938ce",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "9aec78dcd318aa1760d40063fbba83f9"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "9aec78dcd318aa1760d40063fbba83f9",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_notification_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_notification_plugin.fal",
+          "sourceMD5": "98d9c0c494da01f31805071c5ab3db3f",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "6d9d8602dfda2479a8149f6e06a6ed5b"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "6d9d8602dfda2479a8149f6e06a6ed5b",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_pin_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_pin_plugin.fal",
+          "sourceMD5": "4d8ebf139013819f2d8b5e5238a16ccd",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "7238eb84a350b87829ddec769e974894"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "7238eb84a350b87829ddec769e974894",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_reset_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_reset_plugin.fal",
+          "sourceMD5": "93d216717b1d404fbf63a904d15a360b",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "c147bec568b58091bf3b0643163bd3e7"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "c147bec568b58091bf3b0643163bd3e7",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_timezone_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_timezone_plugin.fal",
+          "sourceMD5": "b192a6f3b57df46a2b8ac4a1cbbe0d7c",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "096132c628d6e6861a71c6c18731003f"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "096132c628d6e6861a71c6c18731003f",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_update_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_update_plugin.fal",
+          "sourceMD5": "12a9548813e9789e046c5819ecb6ea37",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "481fd144f6368c0283f27132d431067f"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "481fd144f6368c0283f27132d431067f",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
+            }
+          ]
+        },
+        {
+          "remotePath": "/ext/apps_data/totp/plugins/totp_cli_version_plugin.fal",
+          "targetPath": "/ext/apps_data/totp/plugins/totp_cli_version_plugin.fal",
+          "sourceMD5": "1ec4c5aa938492219c87614bd3414dc1",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+          "targetMD5s": [
+            "28b68a450df3f7b8790da2793d6c1039"
+          ],
+          "targetProvenance": [
+            {
+              "targetMD5": "28b68a450df3f7b8790da2793d6c1039",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-054",
+              "manifestSHA256": "8cf7963468702cb70b502fc4a28710a16b68066fbc1b3f7b81385d8a4efc15f2",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "549983d4165a01642774a5f7f09c11edfd799721b3947bb550a6dd42922d0579",
+              "targetReleaseTag": "t-dev-013-001",
+              "targetSourceCommit": "0452de2bafd16887466bab17cb872c8db037777a"
             }
           ]
         }
@@ -191079,18 +191535,31 @@
             "changed": true,
             "license": "not-declared"
           },
-          "status": "needsReview",
-          "disposition": "needsReview",
-          "note": "No source was imported by this audit; license must be resolved before a future port.",
+          "status": "verified",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/quac is unchanged and quac.fap was only rebuilt for the pack API 88.42. Upstream rdefeo/quac head a46cffc1 is unchanged since the previous review (iClass support #24 and memory-leak/Sub-GHz/type fixes #27). Retain the exact quac target from FW Packages Dev054; no upstream code was ported and no new hardware acceptance is claimed.",
           "artifacts": [
             {
               "pack": "base",
               "remotePath": "/ext/apps/Tools/quac.fap",
               "targetPath": "/ext/apps/Tools/quac.fap",
               "sourceMD5": "94eece60c1f407c2977cd98f45945c32",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             }
-          ]
+          ],
+          "decisionDisposition": "rejected",
+          "decision": {
+            "appId": "quac",
+            "throughAuthorCommit": "a46cffc15fcd437587e9b013ccc21c9439c7ab5e",
+            "sourceCommit": "963aab27903bded68caf06be6cc94082235d8d90",
+            "disposition": "rejected",
+            "changelog": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/quac is unchanged and quac.fap was only rebuilt for the pack API 88.42. Upstream rdefeo/quac head a46cffc1 is unchanged since the previous review (iClass support #24 and memory-leak/Sub-GHz/type fixes #27). Retain the exact quac target from FW Packages Dev054; no upstream code was ported and no new hardware acceptance is claimed.",
+            "fwPackages": {
+              "channel": "dev",
+              "revision": 54,
+              "releaseTag": "fw-packages-dev-054"
+            }
+          }
         },
         {
           "appId": "nearby_files",
@@ -191135,116 +191604,129 @@
             "changed": true,
             "license": "GPL-3.0"
           },
-          "status": "needsReview",
-          "disposition": "needsReview",
-          "note": "Tumoflip adds system time synchronization and keeps the full CLI plugin family.",
+          "status": "verified",
+          "disposition": "auditedDifference",
+          "note": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
           "artifacts": [
             {
               "pack": "base",
               "remotePath": "/ext/apps/Tools/Crypto/totp.fap",
               "targetPath": "/ext/apps/Tools/totp.fap",
               "sourceMD5": "90f0fa50f07a3153c0c28bcac205dc71",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_add_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_add_plugin.fal",
               "sourceMD5": "ff9db2f60b9ae1dcb34abc511b8ae6af",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_automation_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_automation_plugin.fal",
               "sourceMD5": "bfb2323f40e60159273ff931d2f71fa1",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_delete_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_delete_plugin.fal",
               "sourceMD5": "27344bcc1c9f42cee8e6e2dbe95a0591",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_details_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_details_plugin.fal",
               "sourceMD5": "4a4a804feeb20edcf30526156a9062c0",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_export_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_export_plugin.fal",
               "sourceMD5": "5bfc2ca6776178520857f86529554bf9",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_help_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_help_plugin.fal",
               "sourceMD5": "8a898f0b35a936dc6b9eb667ee35b800",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_list_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_list_plugin.fal",
               "sourceMD5": "5c2ac44d5e21853be4ea75ea2337178d",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_move_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_move_plugin.fal",
               "sourceMD5": "a1a4e8b6c04385174c928fe8333938ce",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_notification_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_notification_plugin.fal",
               "sourceMD5": "98d9c0c494da01f31805071c5ab3db3f",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_pin_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_pin_plugin.fal",
               "sourceMD5": "4d8ebf139013819f2d8b5e5238a16ccd",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_reset_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_reset_plugin.fal",
               "sourceMD5": "93d216717b1d404fbf63a904d15a360b",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_timezone_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_timezone_plugin.fal",
               "sourceMD5": "b192a6f3b57df46a2b8ac4a1cbbe0d7c",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_update_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_update_plugin.fal",
               "sourceMD5": "12a9548813e9789e046c5819ecb6ea37",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             },
             {
               "pack": "base",
               "remotePath": "/ext/apps_data/totp/plugins/totp_cli_version_plugin.fal",
               "targetPath": "/ext/apps_data/totp/plugins/totp_cli_version_plugin.fal",
               "sourceMD5": "1ec4c5aa938492219c87614bd3414dc1",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             }
-          ]
+          ],
+          "decisionDisposition": "rejected",
+          "decision": {
+            "appId": "totp",
+            "throughAuthorCommit": "816fbd796f22492ebdc7505de6b37b26881ca709",
+            "sourceCommit": "963aab27903bded68caf06be6cc94082235d8d90",
+            "disposition": "rejected",
+            "changelog": "Reviewed 25dec2026 pack source 963aab27: delta from 24dec2026p2 adds base_pack/text_processor, non_catalog_apps/fred_fm and a seader update; base_pack/totp is unchanged. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+            "fwPackages": {
+              "channel": "dev",
+              "revision": 54,
+              "releaseTag": "fw-packages-dev-054"
+            }
+          }
         },
         {
           "appId": "claude_buddy",
@@ -191262,18 +191744,25 @@
             "changed": true,
             "license": "replacement-by-design"
           },
-          "status": "needsReview",
-          "disposition": "needsReview",
-          "note": "Claude Buddy replaces Agentic Remote by design; the upstream target remains absent.",
+          "status": "verified",
+          "disposition": "intentionallyReplaced",
+          "note": "Reviewed D4C1-Labs/Flipper-ARF head 7e3d1081 (unchanged); the 25dec2026 Community Pack still ships the upstream claude_remote_ble.fap under /ext/apps/Bluetooth/claude_remote_ble.fap. Tumoflip intentionally replaces Agentic Remote with its separately maintained Claude Buddy implementation and does not ship claude_remote_ble.fap in exact FW Packages or firmware updaters.",
           "artifacts": [
             {
               "pack": "extra",
               "remotePath": "/ext/apps/Bluetooth/claude_remote_ble.fap",
               "targetPath": "/ext/apps/Bluetooth/claude_remote_ble.fap",
               "sourceMD5": "9489f2c2c7e31b020fa4fd7c671a0511",
-              "ledgerStatus": "needsReview"
+              "ledgerStatus": "accepted"
             }
-          ]
+          ],
+          "decision": {
+            "appId": "claude_buddy",
+            "throughAuthorCommit": "7e3d1081d0c1e5227a3b148c472fa43ddedbcdc6",
+            "sourceCommit": "963aab27903bded68caf06be6cc94082235d8d90",
+            "disposition": "intentionallyReplaced",
+            "changelog": "Reviewed D4C1-Labs/Flipper-ARF head 7e3d1081 (unchanged); the 25dec2026 Community Pack still ships the upstream claude_remote_ble.fap under /ext/apps/Bluetooth/claude_remote_ble.fap. Tumoflip intentionally replaces Agentic Remote with its separately maintained Claude Buddy implementation and does not ship claude_remote_ble.fap in exact FW Packages or firmware updaters."
+          }
         },
         {
           "appId": "arf_frequency_analyzer",
@@ -191391,26 +191880,8 @@
           ]
         }
       ],
-      "unresolved": [
-        "quac:/ext/apps/Tools/quac.fap: author source changed or unavailable",
-        "totp:/ext/apps/Tools/Crypto/totp.fap: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_add_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_automation_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_delete_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_details_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_export_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_help_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_list_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_move_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_notification_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_pin_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_reset_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_timezone_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_update_plugin.fal: author source changed or unavailable",
-        "totp:/ext/apps_data/totp/plugins/totp_cli_version_plugin.fal: author source changed or unavailable",
-        "claude_buddy:/ext/apps/Bluetooth/claude_remote_ble.fap: author source changed or unavailable"
-      ],
-      "generatedAt": "2026-12-25T15:50:08+00:00"
+      "unresolved": [],
+      "generatedAt": "2026-12-26T08:51:07+00:00"
     }
   ]
 }
