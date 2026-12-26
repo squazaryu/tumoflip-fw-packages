@@ -13,12 +13,13 @@ Install Stable013 firmware/resources first, then Stable010. Compatible existing
 TumoCompanion builds can install the pair; the optional phone panel editor uses
 the existing Feather source. Physical and long-idle acceptance are separate from
 automated release checks. Current Dev packages:
-**Dev054**, a complete144-file snapshot for exact clean **Dev013-001** /
-commit `0452de2bafd16887466bab17cb872c8db037777a` / API88.27 / F7. Install
-firmware013-001 first, then Dev054 with **TumoCompanion 1.12.0 or later** through
-the existing Feather source. The firmware adds the iButton 1316-1333 port
-(Arctic Bear, RW057CM, TM01x erase, descriptor refactor) and Filter Scout 1.10.
-Dev053/Dev012-016 and earlier snapshots remain immutable rollback pairs. No
+**Dev055**, a complete144-file snapshot for exact clean **Dev013-002** /
+commit `78feda54aee82c52c1b57bde094892c801718b1f` / API88.28 / F7. Install
+firmware013-002 first, then Dev055 with **TumoCompanion 1.12.0 or later** through
+the existing Feather source. The firmware brings the Unleashed NFC/EMV and
+DESFire fixes, HID jiggler link state, the AERF HCS362 protocol, LFRFID AVID and
+HID Corporate 1000 formats, storage modification times and input header copies.
+Dev054/Dev013-001 and earlier snapshots remain immutable rollback pairs. No
 app-data or capture migration, reset, SD cleanup or ESP32 reflash is required.
 
 ## Trust model
