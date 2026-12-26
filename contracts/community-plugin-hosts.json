@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "description": "Exact artifact-bound host APIs only; not a protected-app acceptance decision. Unknown or changed private host ABI requires review.",
-  "sourceCommit": "b76a55772b734c4c5ef6fd6a890d9b97b4e48474",
+  "sourceCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
   "hosts": {
     "base/Tools/Crypto/totp.fap": {
-      "sha256": "5ea8d1c1409d65aa91618213737da904af182da1553729bfca1920a4a0f6daf2",
+      "sha256": "2d6c83c30b3e344ff949f9176e0c9f2a15dc11b1c6bedef20025e2e6c05a5f80",
       "verifiedArtifacts": [
         {
           "communityTag": "9oct2026",
@@ -15,6 +15,11 @@
           "communityTag": "24dec2026p2",
           "communityCommit": "b76a55772b734c4c5ef6fd6a890d9b97b4e48474",
           "sha256": "5ea8d1c1409d65aa91618213737da904af182da1553729bfca1920a4a0f6daf2"
+        },
+        {
+          "communityTag": "25dec2026p2",
+          "communityCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
+          "sha256": "2d6c83c30b3e344ff949f9176e0c9f2a15dc11b1c6bedef20025e2e6c05a5f80"
         }
       ],
       "sourcePath": "base_pack/totp/app_api_table_i.h",
@@ -55,7 +60,7 @@
       ]
     },
     "extra/NFC/metroflip.fap": {
-      "sha256": "2aa1bac2244e02d9fdce947abfcb048fb95623af520e0dbbbda31d63f3801877",
+      "sha256": "6e46f885f4043006b7bb5929c0dd9004f35e1b487f6e92637358c73f9972ea06",
       "verifiedArtifacts": [
         {
           "communityTag": "9oct2026",
@@ -66,6 +71,11 @@
           "communityTag": "24dec2026p2",
           "communityCommit": "b76a55772b734c4c5ef6fd6a890d9b97b4e48474",
           "sha256": "2aa1bac2244e02d9fdce947abfcb048fb95623af520e0dbbbda31d63f3801877"
+        },
+        {
+          "communityTag": "25dec2026p2",
+          "communityCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
+          "sha256": "6e46f885f4043006b7bb5929c0dd9004f35e1b487f6e92637358c73f9972ea06"
         }
       ],
       "sourcePath": "non_catalog_apps/metroflip/api/metroflip/metroflip_api_table_i.h",
@@ -130,7 +140,7 @@
       ]
     },
     "extra/GPIO/Testers/lan_tester.fap": {
-      "sha256": "014e51ff10dd6f98f2190a87c9d2f476a02593fcdd7c188024d2f0c0ed1cf40f",
+      "sha256": "a10c2f5251adcda2516572b15e0300ba12d7248cf1cdd1fbecebbd28aa4e227d",
       "verifiedArtifacts": [
         {
           "communityTag": "9oct2026",
@@ -141,6 +151,11 @@
           "communityTag": "24dec2026p2",
           "communityCommit": "b76a55772b734c4c5ef6fd6a890d9b97b4e48474",
           "sha256": "014e51ff10dd6f98f2190a87c9d2f476a02593fcdd7c188024d2f0c0ed1cf40f"
+        },
+        {
+          "communityTag": "25dec2026p2",
+          "communityCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
+          "sha256": "a10c2f5251adcda2516572b15e0300ba12d7248cf1cdd1fbecebbd28aa4e227d"
         }
       ],
       "sourcePath": "non_catalog_apps/w5500_lan_analyse/api/lan_tester_api_table_i.h",
@@ -214,12 +229,17 @@
       ]
     },
     "extra/NFC/Access/seos.fap": {
-      "sha256": "bb2f095290290688314eb2778fd3a2fe7c9af6775be67c2955819468ba1bdf3e",
+      "sha256": "cd85fec1386a37008e82dc1b22d754bd44c7ec4b9ba6efd0f058a0753c8bf629",
       "verifiedArtifacts": [
         {
           "communityTag": "24dec2026p2",
           "communityCommit": "b76a55772b734c4c5ef6fd6a890d9b97b4e48474",
           "sha256": "bb2f095290290688314eb2778fd3a2fe7c9af6775be67c2955819468ba1bdf3e"
+        },
+        {
+          "communityTag": "25dec2026p2",
+          "communityCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
+          "sha256": "cd85fec1386a37008e82dc1b22d754bd44c7ec4b9ba6efd0f058a0753c8bf629"
         }
       ],
       "sourcePath": "non_catalog_apps/seos/seos_app_api_table_i.h",
@@ -265,12 +285,17 @@
       ]
     },
     "extra/Games/gta_vi_companion.fap": {
-      "sha256": "6e4ede4e48593b2c8d4b015a23a3c0af77adfa52ee2ff71ab2e89dcbec6a612a",
+      "sha256": "0868c6d547563bdb879d0afaabd408503e4fe10be7989f58aa693e03ccd08fe1",
       "verifiedArtifacts": [
         {
           "communityTag": "24dec2026p2",
           "communityCommit": "b76a55772b734c4c5ef6fd6a890d9b97b4e48474",
           "sha256": "6e4ede4e48593b2c8d4b015a23a3c0af77adfa52ee2ff71ab2e89dcbec6a612a"
+        },
+        {
+          "communityTag": "25dec2026p2",
+          "communityCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
+          "sha256": "0868c6d547563bdb879d0afaabd408503e4fe10be7989f58aa693e03ccd08fe1"
         }
       ],
       "sourcePath": "non_catalog_apps/gta_vi_companion/gta_loading_fal.c",

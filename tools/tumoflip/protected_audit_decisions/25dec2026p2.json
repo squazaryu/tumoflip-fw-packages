@@ -1,0 +1,36 @@
+{
+  "schema": 2,
+  "decisions": [
+    {
+      "appId": "quac",
+      "throughAuthorCommit": "a46cffc15fcd437587e9b013ccc21c9439c7ab5e",
+      "sourceCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
+      "disposition": "rejected",
+      "changelog": "Reviewed 25dec2026p2 pack source bd8ac0d3: delta from 25dec2026 adds non_catalog_apps/fred_fm and a ReadMe update; base_pack/quac is unchanged and quac.fap was only rebuilt for the pack API 88.42. Upstream rdefeo/quac head a46cffc1 is unchanged since the previous review (iClass support #24 and memory-leak/Sub-GHz/type fixes #27). Retain the exact quac target from FW Packages Dev054; no upstream code was ported and no new hardware acceptance is claimed.",
+      "fwPackages": {
+        "channel": "dev",
+        "revision": 54,
+        "releaseTag": "fw-packages-dev-054"
+      }
+    },
+    {
+      "appId": "totp",
+      "throughAuthorCommit": "816fbd796f22492ebdc7505de6b37b26881ca709",
+      "sourceCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
+      "disposition": "rejected",
+      "changelog": "Reviewed 25dec2026p2 pack source bd8ac0d3: delta from 25dec2026 adds non_catalog_apps/fred_fm and a ReadMe update; base_pack/totp is unchanged and totp.fap plus its 14 CLI plugins were only rebuilt for the pack API 88.42. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review; its delta since 753e953b changes only repository policy files AGENTS.md, CLAUDE.md and REUSE.toml with no application or plugin code. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+      "fwPackages": {
+        "channel": "dev",
+        "revision": 54,
+        "releaseTag": "fw-packages-dev-054"
+      }
+    },
+    {
+      "appId": "claude_buddy",
+      "throughAuthorCommit": "7e3d1081d0c1e5227a3b148c472fa43ddedbcdc6",
+      "sourceCommit": "bd8ac0d371bf54d3174bc928adb0039571c5231e",
+      "disposition": "intentionallyReplaced",
+      "changelog": "Reviewed D4C1-Labs/Flipper-ARF head 7e3d1081 (unchanged); the 25dec2026p2 Community Pack still ships the upstream claude_remote_ble.fap under /ext/apps/Bluetooth/claude_remote_ble.fap. Tumoflip intentionally replaces Agentic Remote with its separately maintained Claude Buddy implementation and does not ship claude_remote_ble.fap in exact FW Packages or firmware updaters."
+    }
+  ]
+}
