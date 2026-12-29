@@ -13,15 +13,13 @@ Install Stable013 firmware/resources first, then Stable010. Compatible existing
 TumoCompanion builds can install the pair; the optional phone panel editor uses
 the existing Feather source. Physical and long-idle acceptance are separate from
 automated release checks. Current Dev packages:
-**Dev057**, a complete 144-file snapshot for exact clean **Dev013-004** /
-commit `586cee8d0aca4a1649c2379610474fe0f57f44a7` / API 88.30 / F7. Install
-firmware 013-004 first, then Dev057 with **TumoCompanion 1.12.0 or later**
-through the existing Feather source. The firmware brings the Sub-GHz Ignore List
-shared API and built-in scene, the BinRAW ignore guard and the WarDriving 0.2
-port. Dev056/Dev013-003 and earlier snapshots remain immutable rollback pairs;
-note Dev056's package manifest records a dirty packaging worktree and is excluded
-from the protected audit target list. No app-data or capture migration, reset,
-SD cleanup or ESP32 reflash is required.
+**Dev058**, a complete 144-file snapshot for exact clean **Dev013-005** /
+commit `28b1fbc814dbd0c6c9ac8fa7bd34e6e85138e4e1` / API 88.30 / F7. Install
+firmware 013-005 first, then Dev058 with **TumoCompanion 1.12.0 or later**
+through the existing Feather source. The firmware brings the Tumoflip-branded
+update progress screen; the package payload is identical to Dev057. Dev057 and
+earlier snapshots remain immutable rollback pairs. No app-data or capture
+migration, reset, SD cleanup or ESP32 reflash is required.
 
 ## Trust model
 
