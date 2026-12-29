@@ -37,11 +37,11 @@
       "throughAuthorCommit": "21005ff17cbac80ab7f63689512c700587cc9c3d",
       "sourceCommit": "21005ff17cbac80ab7f63689512c700587cc9c3d",
       "disposition": "rejected",
-      "changelog": "Reviewed 29dec2026 pack source 21005ff1: base_pack/subghz_wardriving advances to WarDriving 0.2 (Ignore List API, BinRAW/repeater and save/delete fixes). Ported the 0.2 changes into Tumoflip applications_user/subghz_wardriving on t-dev-013-004 while preserving the local Companion-only GPS contract and subghz_radio_broker lifecycle; hardware acceptance is not claimed. Retain the exact local WarDriving target from FW Packages Dev056 rather than accepting the upstream artifact.",
+      "changelog": "Reviewed 29dec2026 pack source 21005ff1: base_pack/subghz_wardriving advances to WarDriving 0.2 (Ignore List API, BinRAW/repeater and save/delete fixes). Ported the 0.2 changes into Tumoflip applications_user/subghz_wardriving on t-dev-013-004 while preserving the local Companion-only GPS contract and subghz_radio_broker lifecycle; hardware acceptance is not claimed. Retain the exact local WarDriving target from FW Packages Dev057 rather than accepting the upstream artifact.",
       "fwPackages": {
         "channel": "dev",
-        "revision": 56,
-        "releaseTag": "fw-packages-dev-056"
+        "revision": 57,
+        "releaseTag": "fw-packages-dev-057"
       }
     }
   ]
