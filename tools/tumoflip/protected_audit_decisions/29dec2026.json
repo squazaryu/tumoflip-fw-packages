@@ -1,0 +1,48 @@
+{
+  "schema": 2,
+  "decisions": [
+    {
+      "appId": "quac",
+      "throughAuthorCommit": "a46cffc15fcd437587e9b013ccc21c9439c7ab5e",
+      "sourceCommit": "21005ff17cbac80ab7f63689512c700587cc9c3d",
+      "disposition": "rejected",
+      "changelog": "Reviewed 29dec2026 pack source 21005ff1: delta from 25dec2026p2 adds Sub-GHz WarDriving 0.2 and new non-catalog apps; categories/ReadMe updates are included. base_pack/quac is unchanged and quac.fap was only rebuilt for the pack API. Upstream rdefeo/quac head a46cffc1 is unchanged since the previous review. Retain the exact quac target from FW Packages Dev054; no upstream code was ported and no new hardware acceptance is claimed.",
+      "fwPackages": {
+        "channel": "dev",
+        "revision": 54,
+        "releaseTag": "fw-packages-dev-054"
+      }
+    },
+    {
+      "appId": "totp",
+      "throughAuthorCommit": "816fbd796f22492ebdc7505de6b37b26881ca709",
+      "sourceCommit": "21005ff17cbac80ab7f63689512c700587cc9c3d",
+      "disposition": "rejected",
+      "changelog": "Reviewed 29dec2026 pack source 21005ff1: delta from 25dec2026p2 adds Sub-GHz WarDriving 0.2 and new non-catalog apps; categories/ReadMe updates are included. base_pack/totp is unchanged and totp.fap plus its 14 CLI plugins were only rebuilt for the pack API. Upstream akopachov/flipper-zero_authenticator head 816fbd79 is unchanged since the previous review. Retain the exact totp.fap and 14 CLI plugin targets from FW Packages Dev054.",
+      "fwPackages": {
+        "channel": "dev",
+        "revision": 54,
+        "releaseTag": "fw-packages-dev-054"
+      }
+    },
+    {
+      "appId": "claude_buddy",
+      "throughAuthorCommit": "7e3d1081d0c1e5227a3b148c472fa43ddedbcdc6",
+      "sourceCommit": "21005ff17cbac80ab7f63689512c700587cc9c3d",
+      "disposition": "intentionallyReplaced",
+      "changelog": "Reviewed D4C1-Labs/Flipper-ARF head 7e3d1081 (unchanged); the 29dec2026 Community Pack still ships the upstream claude_remote_ble.fap under /ext/apps/Bluetooth/claude_remote_ble.fap. Tumoflip intentionally replaces Agentic Remote with its separately maintained Claude Buddy implementation and does not ship claude_remote_ble.fap in exact FW Packages or firmware updaters."
+    },
+    {
+      "appId": "subghz_wardriving",
+      "throughAuthorCommit": "21005ff17cbac80ab7f63689512c700587cc9c3d",
+      "sourceCommit": "21005ff17cbac80ab7f63689512c700587cc9c3d",
+      "disposition": "rejected",
+      "changelog": "Reviewed 29dec2026 pack source 21005ff1: base_pack/subghz_wardriving advances to WarDriving 0.2 (Ignore List API, BinRAW/repeater and save/delete fixes). Ported the 0.2 changes into Tumoflip applications_user/subghz_wardriving on t-dev-013-004 while preserving the local Companion-only GPS contract and subghz_radio_broker lifecycle; hardware acceptance is not claimed. Retain the exact local WarDriving target from FW Packages Dev056 rather than accepting the upstream artifact.",
+      "fwPackages": {
+        "channel": "dev",
+        "revision": 56,
+        "releaseTag": "fw-packages-dev-056"
+      }
+    }
+  ]
+}
