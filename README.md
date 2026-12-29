@@ -13,14 +13,15 @@ Install Stable013 firmware/resources first, then Stable010. Compatible existing
 TumoCompanion builds can install the pair; the optional phone panel editor uses
 the existing Feather source. Physical and long-idle acceptance are separate from
 automated release checks. Current Dev packages:
-**Dev056**, a complete144-file snapshot for exact clean **Dev013-003** /
-commit `7031573ee60c80bd1712cd244dbcb990b3d4ec1b` / API88.29 / F7. Install
-firmware013-003 first, then Dev056 with **TumoCompanion 1.12.0 or later** through
-the existing Feather source. The firmware brings the Unleashed NFC parser and
-emulation fixes (FeliCa, ISO15693, SLIX), storage CMD25/16 KB updates with safe
-rename/delete, and the hidden JS modules. Dev055/Dev013-002 and earlier
-snapshots remain immutable rollback pairs. No app-data or capture migration,
-reset, SD cleanup or ESP32 reflash is required.
+**Dev057**, a complete 144-file snapshot for exact clean **Dev013-004** /
+commit `586cee8d0aca4a1649c2379610474fe0f57f44a7` / API 88.30 / F7. Install
+firmware 013-004 first, then Dev057 with **TumoCompanion 1.12.0 or later**
+through the existing Feather source. The firmware brings the Sub-GHz Ignore List
+shared API and built-in scene, the BinRAW ignore guard and the WarDriving 0.2
+port. Dev056/Dev013-003 and earlier snapshots remain immutable rollback pairs;
+note Dev056's package manifest records a dirty packaging worktree and is excluded
+from the protected audit target list. No app-data or capture migration, reset,
+SD cleanup or ESP32 reflash is required.
 
 ## Trust model
 
