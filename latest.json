@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "sourceRepository": "xMasterX/all-the-plugins",
-  "generatedAt": "2026-12-30T08:11:52+00:00",
+  "generatedAt": "2026-12-30T16:17:55+00:00",
   "audits": [
     {
       "sequence": 20260809193105,
@@ -205980,18 +205980,6 @@
           ],
           "targetProvenance": [
             {
-              "targetMD5": "280d74f2e2c90efc9c453354c1d6e7d4",
-              "channel": "dev",
-              "releaseTag": "t-dev-013-005",
-              "manifestSHA256": "6e2d337f7326082af53edd7500489526c496f90a5631ecd392f37f07c1c4944b",
-              "containerKind": "firmwareUpdaterBundle",
-              "containerSHA256": "353440142544cbe92e6761d31e18cf10c410ce4f3d8cfaa4efd34215dcaf76d4",
-              "targetReleaseTag": "t-dev-013-005",
-              "targetSourceCommit": "28b1fbc814dbd0c6c9ac8fa7bd34e6e85138e4e1",
-              "firmwareVersion": "t-dev-013-005",
-              "resourcesSHA256": "f249b4f1d1dc18b9dd631c683fbfedfd38224b6450a31f9de889eb2e360b11cf"
-            },
-            {
               "targetMD5": "79c91ceb33a6b99dbce73845a6d7f529",
               "channel": "dev",
               "releaseTag": "t-dev-004-015",
@@ -206014,6 +206002,18 @@
               "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
               "firmwareVersion": "t-dev-007-001",
               "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "280d74f2e2c90efc9c453354c1d6e7d4",
+              "channel": "dev",
+              "releaseTag": "t-dev-013-006",
+              "manifestSHA256": "37437148c1b8df2bef6ea3199dc7f1bca9b8c5789cfdefa37f11bbc239502961",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "e123c5c52f9b519b44dd5e47675a337ea98403a60d47b318722681018279b497",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4",
+              "firmwareVersion": "t-dev-013-006",
+              "resourcesSHA256": "88557db69b7e5d0af507fc887a4940b09d54672c9e7d132591d47ee6d5a6b5f5"
             },
             {
               "targetMD5": "44ba1e60eec4830ad400357c8bfb8d36",
@@ -206324,6 +206324,16 @@
               "containerSHA256": "8d0d08d4728d9ace2b3fae62c7e5b903d8e1296cc176fb924025cb0148c0aed0",
               "targetReleaseTag": "t-dev-004-015",
               "targetSourceCommit": "89905fa8da20f1ad165b6b2615578d5b66326e75"
+            },
+            {
+              "targetMD5": "280d74f2e2c90efc9c453354c1d6e7d4",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-059",
+              "manifestSHA256": "c8f0990434329c5f473b3cd75dbd90978d0fac108da19d4a22489a3d137ab090",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d89f92acd649c57e51d01d9887469ade785499b54daea00a51d6d7dfafad730",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4"
             },
             {
               "targetMD5": "8b8b44a8009597a927c6a1fd0fb1d5ce",
@@ -206829,6 +206839,16 @@
             {
               "targetMD5": "d147ec629ed4416ec659bc2c408c07e4",
               "channel": "dev",
+              "releaseTag": "fw-packages-dev-059",
+              "manifestSHA256": "c8f0990434329c5f473b3cd75dbd90978d0fac108da19d4a22489a3d137ab090",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d89f92acd649c57e51d01d9887469ade785499b54daea00a51d6d7dfafad730",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4"
+            },
+            {
+              "targetMD5": "d147ec629ed4416ec659bc2c408c07e4",
+              "channel": "dev",
               "releaseTag": "fw-packages-dev-050",
               "manifestSHA256": "9e24dff83f7bb6abaf628cce3077ce0e323b3566216e92ee967f83b2cfbd54fd",
               "containerKind": "fwPackagesZip",
@@ -207258,6 +207278,16 @@
             {
               "targetMD5": "4cb0b11512c61627e6c505a168a6284a",
               "channel": "dev",
+              "releaseTag": "fw-packages-dev-059",
+              "manifestSHA256": "c8f0990434329c5f473b3cd75dbd90978d0fac108da19d4a22489a3d137ab090",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d89f92acd649c57e51d01d9887469ade785499b54daea00a51d6d7dfafad730",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4"
+            },
+            {
+              "targetMD5": "4cb0b11512c61627e6c505a168a6284a",
+              "channel": "dev",
               "releaseTag": "fw-packages-dev-050",
               "manifestSHA256": "9e24dff83f7bb6abaf628cce3077ce0e323b3566216e92ee967f83b2cfbd54fd",
               "containerKind": "fwPackagesZip",
@@ -207373,18 +207403,6 @@
           ],
           "targetProvenance": [
             {
-              "targetMD5": "1092692f9fc4d8d87f4b102bc906ce5a",
-              "channel": "dev",
-              "releaseTag": "t-dev-013-005",
-              "manifestSHA256": "6e2d337f7326082af53edd7500489526c496f90a5631ecd392f37f07c1c4944b",
-              "containerKind": "firmwareUpdaterBundle",
-              "containerSHA256": "353440142544cbe92e6761d31e18cf10c410ce4f3d8cfaa4efd34215dcaf76d4",
-              "targetReleaseTag": "t-dev-013-005",
-              "targetSourceCommit": "28b1fbc814dbd0c6c9ac8fa7bd34e6e85138e4e1",
-              "firmwareVersion": "t-dev-013-005",
-              "resourcesSHA256": "f249b4f1d1dc18b9dd631c683fbfedfd38224b6450a31f9de889eb2e360b11cf"
-            },
-            {
               "targetMD5": "0610b44187e3142cd8708242dff4199e",
               "channel": "dev",
               "releaseTag": "t-dev-004-015",
@@ -207407,6 +207425,18 @@
               "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
               "firmwareVersion": "t-dev-007-001",
               "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "1092692f9fc4d8d87f4b102bc906ce5a",
+              "channel": "dev",
+              "releaseTag": "t-dev-013-006",
+              "manifestSHA256": "37437148c1b8df2bef6ea3199dc7f1bca9b8c5789cfdefa37f11bbc239502961",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "e123c5c52f9b519b44dd5e47675a337ea98403a60d47b318722681018279b497",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4",
+              "firmwareVersion": "t-dev-013-006",
+              "resourcesSHA256": "88557db69b7e5d0af507fc887a4940b09d54672c9e7d132591d47ee6d5a6b5f5"
             },
             {
               "targetMD5": "dcb550e8400f08092590ddb4801ca26e",
@@ -207717,6 +207747,16 @@
               "containerSHA256": "8d0d08d4728d9ace2b3fae62c7e5b903d8e1296cc176fb924025cb0148c0aed0",
               "targetReleaseTag": "t-dev-004-015",
               "targetSourceCommit": "89905fa8da20f1ad165b6b2615578d5b66326e75"
+            },
+            {
+              "targetMD5": "1092692f9fc4d8d87f4b102bc906ce5a",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-059",
+              "manifestSHA256": "c8f0990434329c5f473b3cd75dbd90978d0fac108da19d4a22489a3d137ab090",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d89f92acd649c57e51d01d9887469ade785499b54daea00a51d6d7dfafad730",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4"
             },
             {
               "targetMD5": "48cfa9fbe8613457196e28cfcd48bdd2",
@@ -208165,6 +208205,16 @@
             {
               "targetMD5": "c8f55efdaadcaac57c00ecee9e102656",
               "channel": "dev",
+              "releaseTag": "fw-packages-dev-059",
+              "manifestSHA256": "c8f0990434329c5f473b3cd75dbd90978d0fac108da19d4a22489a3d137ab090",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d89f92acd649c57e51d01d9887469ade785499b54daea00a51d6d7dfafad730",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4"
+            },
+            {
+              "targetMD5": "c8f55efdaadcaac57c00ecee9e102656",
+              "channel": "dev",
               "releaseTag": "fw-packages-dev-050",
               "manifestSHA256": "9e24dff83f7bb6abaf628cce3077ce0e323b3566216e92ee967f83b2cfbd54fd",
               "containerKind": "fwPackagesZip",
@@ -208266,6 +208316,7 @@
             "6cf06ebf6c949ad817aa6978371430fe",
             "9bb93589006137da657d1899d3e6d902",
             "a463806e786af809fb1a815b2c0c9755",
+            "a4e395ce3d6aca81556a2365128eb190",
             "a8a3fb44640ad2f866e1874befde9423",
             "c0450c529684b76e03ba6c8de015f47e",
             "c2580f1dd0e50801e44d84788a3df541",
@@ -208279,18 +208330,6 @@
             "fe920315d36c72a0b92322a2fd43fbd3"
           ],
           "targetProvenance": [
-            {
-              "targetMD5": "49e9009ac31215adfb5b420de8563ed1",
-              "channel": "dev",
-              "releaseTag": "t-dev-013-005",
-              "manifestSHA256": "6e2d337f7326082af53edd7500489526c496f90a5631ecd392f37f07c1c4944b",
-              "containerKind": "firmwareUpdaterBundle",
-              "containerSHA256": "353440142544cbe92e6761d31e18cf10c410ce4f3d8cfaa4efd34215dcaf76d4",
-              "targetReleaseTag": "t-dev-013-005",
-              "targetSourceCommit": "28b1fbc814dbd0c6c9ac8fa7bd34e6e85138e4e1",
-              "firmwareVersion": "t-dev-013-005",
-              "resourcesSHA256": "f249b4f1d1dc18b9dd631c683fbfedfd38224b6450a31f9de889eb2e360b11cf"
-            },
             {
               "targetMD5": "6cf06ebf6c949ad817aa6978371430fe",
               "channel": "dev",
@@ -208314,6 +208353,18 @@
               "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
               "firmwareVersion": "t-dev-007-001",
               "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "a4e395ce3d6aca81556a2365128eb190",
+              "channel": "dev",
+              "releaseTag": "t-dev-013-006",
+              "manifestSHA256": "37437148c1b8df2bef6ea3199dc7f1bca9b8c5789cfdefa37f11bbc239502961",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "e123c5c52f9b519b44dd5e47675a337ea98403a60d47b318722681018279b497",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4",
+              "firmwareVersion": "t-dev-013-006",
+              "resourcesSHA256": "88557db69b7e5d0af507fc887a4940b09d54672c9e7d132591d47ee6d5a6b5f5"
             },
             {
               "targetMD5": "a463806e786af809fb1a815b2c0c9755",
@@ -208626,6 +208677,16 @@
               "targetSourceCommit": "89905fa8da20f1ad165b6b2615578d5b66326e75"
             },
             {
+              "targetMD5": "a4e395ce3d6aca81556a2365128eb190",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-059",
+              "manifestSHA256": "c8f0990434329c5f473b3cd75dbd90978d0fac108da19d4a22489a3d137ab090",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d89f92acd649c57e51d01d9887469ade785499b54daea00a51d6d7dfafad730",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4"
+            },
+            {
               "targetMD5": "f85dfa4c72207aae7f4675b5187f1fc2",
               "channel": "dev",
               "releaseTag": "fw-packages-dev-050",
@@ -208809,18 +208870,6 @@
           ],
           "targetProvenance": [
             {
-              "targetMD5": "d92a5123da631bbd2deaf202f6f51e9b",
-              "channel": "dev",
-              "releaseTag": "t-dev-013-005",
-              "manifestSHA256": "6e2d337f7326082af53edd7500489526c496f90a5631ecd392f37f07c1c4944b",
-              "containerKind": "firmwareUpdaterBundle",
-              "containerSHA256": "353440142544cbe92e6761d31e18cf10c410ce4f3d8cfaa4efd34215dcaf76d4",
-              "targetReleaseTag": "t-dev-013-005",
-              "targetSourceCommit": "28b1fbc814dbd0c6c9ac8fa7bd34e6e85138e4e1",
-              "firmwareVersion": "t-dev-013-005",
-              "resourcesSHA256": "f249b4f1d1dc18b9dd631c683fbfedfd38224b6450a31f9de889eb2e360b11cf"
-            },
-            {
               "targetMD5": "8f72844faf52f1b80539176257bed519",
               "channel": "dev",
               "releaseTag": "t-dev-004-015",
@@ -208843,6 +208892,18 @@
               "targetSourceCommit": "adf7431acdd735dcd3d714fa339d76cef71df0a3",
               "firmwareVersion": "t-dev-007-001",
               "resourcesSHA256": "fd9976ff1ff455982392a8d251ab35f6c48f453c60ba72659ec127b6f2a57577"
+            },
+            {
+              "targetMD5": "d92a5123da631bbd2deaf202f6f51e9b",
+              "channel": "dev",
+              "releaseTag": "t-dev-013-006",
+              "manifestSHA256": "37437148c1b8df2bef6ea3199dc7f1bca9b8c5789cfdefa37f11bbc239502961",
+              "containerKind": "firmwareUpdaterBundle",
+              "containerSHA256": "e123c5c52f9b519b44dd5e47675a337ea98403a60d47b318722681018279b497",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4",
+              "firmwareVersion": "t-dev-013-006",
+              "resourcesSHA256": "88557db69b7e5d0af507fc887a4940b09d54672c9e7d132591d47ee6d5a6b5f5"
             },
             {
               "targetMD5": "996909629616e46a820b59cdca12bee8",
@@ -209153,6 +209214,16 @@
               "containerSHA256": "8d0d08d4728d9ace2b3fae62c7e5b903d8e1296cc176fb924025cb0148c0aed0",
               "targetReleaseTag": "t-dev-004-015",
               "targetSourceCommit": "89905fa8da20f1ad165b6b2615578d5b66326e75"
+            },
+            {
+              "targetMD5": "d92a5123da631bbd2deaf202f6f51e9b",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-059",
+              "manifestSHA256": "c8f0990434329c5f473b3cd75dbd90978d0fac108da19d4a22489a3d137ab090",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d89f92acd649c57e51d01d9887469ade785499b54daea00a51d6d7dfafad730",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4"
             },
             {
               "targetMD5": "b84c1d4c300e73dc33b6489ec1b0a31e",
@@ -209592,6 +209663,16 @@
               "containerSHA256": "88eec3e4be678fb825846b66a7ecc96a3aa4243e929ada4478cda54d6efa291b",
               "targetReleaseTag": "t-dev-011-005",
               "targetSourceCommit": "85f6dbace5cb40e0420e290ff2ef4dd4136da2ea"
+            },
+            {
+              "targetMD5": "d6945bf129597f88f4d49e7c75e239a1",
+              "channel": "dev",
+              "releaseTag": "fw-packages-dev-059",
+              "manifestSHA256": "c8f0990434329c5f473b3cd75dbd90978d0fac108da19d4a22489a3d137ab090",
+              "containerKind": "fwPackagesZip",
+              "containerSHA256": "8d89f92acd649c57e51d01d9887469ade785499b54daea00a51d6d7dfafad730",
+              "targetReleaseTag": "t-dev-013-006",
+              "targetSourceCommit": "e15176401da2289b06e96186708c6db5055a73e4"
             },
             {
               "targetMD5": "d6945bf129597f88f4d49e7c75e239a1",
@@ -210544,7 +210625,7 @@
         }
       ],
       "unresolved": [],
-      "generatedAt": "2026-12-30T08:11:52+00:00"
+      "generatedAt": "2026-12-30T16:17:55+00:00"
     }
   ]
 }
