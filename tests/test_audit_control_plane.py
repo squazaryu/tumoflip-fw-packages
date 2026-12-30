@@ -162,7 +162,7 @@ class AuditControlPlaneTests(unittest.TestCase):
         )
         self.assertEqual(
             contract["implementations"]["dev"]["commit"],
-            "c9eb603aabaad9ffe8c7773111fcb7f004cc0661",
+            "e3b4e0c745b2954d7785514e023e8c0301bcdfb7",
         )
         self.assertEqual(contract["implementation"], contract["implementations"]["dev"])
         firmware = {item["releaseTag"]: item for item in contract["firmware"]}
