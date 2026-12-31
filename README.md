@@ -13,14 +13,13 @@ Install Stable013 firmware/resources first, then Stable010. Compatible existing
 TumoCompanion builds can install the pair; the optional phone panel editor uses
 the existing Feather source. Physical and long-idle acceptance are separate from
 automated release checks. Current Dev packages:
-**Dev060**, a complete 144-file snapshot for exact clean **Dev013-007** /
-commit `768bae0ccb7a474ca5f28f15fb3aec7147c178d5` / API 88.30 / F7. Install
-firmware 013-007 first, then Dev060 with **TumoCompanion 1.12.0 or later**
-through the existing Feather source. The firmware brings Unleashed Sub-GHz
-memory-full Read handling (`1804b3982`, #1449, #1457); package payload is
-144 files with 34 cleanup rules. Dev059 and earlier snapshots remain immutable
-rollback pairs. No app-data or capture migration, reset, SD cleanup or ESP32
-reflash is required.
+**Dev061**, a complete 144-file snapshot for exact clean **Dev013-008** /
+commit `a98f67d8c4d02b359e1a865d0221fa65cc69c482` / API 88.30 / F7. Install
+firmware 013-008 first, then Dev061 with **TumoCompanion 1.12.0 or later**
+through the existing Feather source. The firmware brings the Sub-GHz Read
+hold-Right delete with hold bar (#1461); package payload is 144 files with 34
+cleanup rules. Dev060 and earlier snapshots remain immutable rollback pairs.
+No app-data or capture migration, reset, SD cleanup or ESP32 reflash is required.
 
 ## Trust model
 
