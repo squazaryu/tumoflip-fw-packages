@@ -3,7 +3,7 @@
   "kind": "protectedAuditTargets",
   "implementation": {
     "repository": "squazaryu/tumoflip",
-    "commit": "786d0afa8cbd1a7148b867699a2ec0f072425be3"
+    "commit": "324ea1fd425453111592bed01a636fbf46af16ab"
   },
   "implementations": {
     "stable": {
@@ -12,7 +12,7 @@
     },
     "dev": {
       "repository": "squazaryu/tumoflip",
-      "commit": "786d0afa8cbd1a7148b867699a2ec0f072425be3"
+      "commit": "324ea1fd425453111592bed01a636fbf46af16ab"
     }
   },
   "packages": [
@@ -272,6 +272,41 @@
           "name": "catalog-provenance.json",
           "bytes": 1891,
           "sha256": "957e3efb77a66fcc59278dd0ddf52c462430586f9ddb973a14840f7e2329156b"
+        }
+      }
+    },
+    {
+      "repository": "squazaryu/tumoflip-fw-packages",
+      "releaseTag": "fw-packages-dev-061",
+      "githubReleaseId": 505361784,
+      "tagCommit": "69559302222fe8470735d60aceed3c3e67ce991b",
+      "prerelease": true,
+      "manifestSourceCommit": "a98f67d8c4d02b359e1a865d0221fa65cc69c482",
+      "manifestReleaseId": "1405585d4281219a63165f4f0cfdf810f39bca4936c50b3afc2975a77456fdab",
+      "assets": {
+        "manifest": {
+          "id": 978059367,
+          "name": "tumoflip-packages.json",
+          "bytes": 68488,
+          "sha256": "8fa205c5cf23fd56e81b9778a44a4e7a59cda369c0f03f3c390cde14d7698084"
+        },
+        "archive": {
+          "id": 978059372,
+          "name": "tumoflip-packages.zip",
+          "bytes": 6188272,
+          "sha256": "63790c4c9a90394f2f5461977a470fcc4278ce8213cb136ac3e3c454788eb6f2"
+        },
+        "checksums": {
+          "id": 978059368,
+          "name": "fw-packages-dev-061-SHA256SUMS",
+          "bytes": 177,
+          "sha256": "a9e22f4e409d33422766b48f58372d06b80f69f6c9c71f948bc54919cb44e35e"
+        },
+        "catalogProvenance": {
+          "id": 978059369,
+          "name": "catalog-provenance.json",
+          "bytes": 1891,
+          "sha256": "66304e312549b60469f595e0377687f2c6c08837b95ca6c24aaab9d68a7f462f"
         }
       }
     },

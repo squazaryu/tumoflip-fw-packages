@@ -122,6 +122,7 @@ class AuditControlPlaneTests(unittest.TestCase):
                 502735332,
                 503684909,
                 505235834,
+                505361784,
                 487712240,
             },
         )
@@ -141,7 +142,7 @@ class AuditControlPlaneTests(unittest.TestCase):
                 "fw-packages-dev-031", "fw-packages-stable-007",
                 "fw-packages-dev-032", "fw-packages-dev-033", "fw-packages-dev-034",
                 "fw-packages-dev-035", "fw-packages-dev-036", "fw-packages-dev-037",
-                "fw-packages-dev-038", "fw-packages-dev-039", "fw-packages-dev-040", "fw-packages-dev-041", "fw-packages-dev-042", "fw-packages-dev-047", "fw-packages-dev-048", "fw-packages-dev-049", "fw-packages-dev-050", "fw-packages-dev-051", "fw-packages-dev-052", "fw-packages-dev-053", "fw-packages-dev-054", "fw-packages-dev-055", "fw-packages-dev-057", "fw-packages-dev-058", "fw-packages-dev-059", "fw-packages-dev-060", "fw-packages-stable-008", "fw-packages-stable-009", "fw-packages-stable-010",
+                "fw-packages-dev-038", "fw-packages-dev-039", "fw-packages-dev-040", "fw-packages-dev-041", "fw-packages-dev-042", "fw-packages-dev-047", "fw-packages-dev-048", "fw-packages-dev-049", "fw-packages-dev-050", "fw-packages-dev-051", "fw-packages-dev-052", "fw-packages-dev-053", "fw-packages-dev-054", "fw-packages-dev-055", "fw-packages-dev-057", "fw-packages-dev-058", "fw-packages-dev-059", "fw-packages-dev-060", "fw-packages-dev-061", "fw-packages-stable-008", "fw-packages-stable-009", "fw-packages-stable-010",
             }:
                 self.assertIn("catalogProvenance", item["assets"])
                 self.assertNotIn("migrationProvenance", item["assets"])
@@ -163,7 +164,7 @@ class AuditControlPlaneTests(unittest.TestCase):
         )
         self.assertEqual(
             contract["implementations"]["dev"]["commit"],
-            "786d0afa8cbd1a7148b867699a2ec0f072425be3",
+            "324ea1fd425453111592bed01a636fbf46af16ab",
         )
         self.assertEqual(contract["implementation"], contract["implementations"]["dev"])
         firmware = {item["releaseTag"]: item for item in contract["firmware"]}

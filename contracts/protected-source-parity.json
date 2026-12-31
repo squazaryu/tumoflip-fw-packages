@@ -2,7 +2,7 @@
   "schema": 1,
   "implementation": {
     "repository": "squazaryu/tumoflip",
-    "commit": "786d0afa8cbd1a7148b867699a2ec0f072425be3",
+    "commit": "324ea1fd425453111592bed01a636fbf46af16ab",
     "importsPath": "tools/tumoflip/protected_app_imports.json"
   },
   "community": {
