@@ -88,7 +88,7 @@ class ProtectedSurfaceTests(unittest.TestCase):
         parity = json.loads((root / "contracts/protected-source-parity.json").read_text())
         registry = json.loads((root / "tools/tumoflip/protected_apps_registry.json").read_text())
         native = json.loads((root / "contracts/native-build-policy.json").read_text())
-        expected_dev = "e3b4e0c745b2954d7785514e023e8c0301bcdfb7"
+        expected_dev = "0a6dce6362d1459fad3f9c10279fae54ec26c05a"
         self.assertEqual(surface["schema"], 2)
         self.assertIn("applications_user/subghz_raw_edit", surface["ownedSourcePaths"])
         self.assertTrue(
@@ -108,7 +108,7 @@ class ProtectedSurfaceTests(unittest.TestCase):
         # Specter ownership must not mark unrelated protected audits reviewed.
         self.assertEqual(
             parity["implementation"]["commit"],
-            "e3b4e0c745b2954d7785514e023e8c0301bcdfb7",
+            "0a6dce6362d1459fad3f9c10279fae54ec26c05a",
         )
 
     def test_branch_specific_owned_app_is_not_required_on_other_branch(self) -> None:

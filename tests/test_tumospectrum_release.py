@@ -69,12 +69,12 @@ class TumoSpectrumReleaseTests(unittest.TestCase):
     def test_current_dev_baseline_pins_exact_firmware_snapshot(self):
         baselines = json.loads((ROOT / "contracts/catalog-baselines.json").read_text())
         self.assertEqual(baselines["channels"]["dev"], {
-            "firmwareTag": "t-dev-013-006",
-            "firmwareVersion": "t-dev-013-006",
-            "firmwareCommit": "e15176401da2289b06e96186708c6db5055a73e4",
-            "firmwareReleaseId": "b41d271dfd1518d946c0404cf1ed58ca216813c3a75ec5aab6a1d9564d81c2e7",
-            "packageManifestSHA256": "3c757856d4831a13613f195cbeac99703f17fb19adc5c29430ad8f11a22bcc12",
-            "packageZipSHA256": "8d89f92acd649c57e51d01d9887469ade785499b54daea00a51d6d7dfafad730",
+            "firmwareTag": "t-dev-013-007",
+            "firmwareVersion": "t-dev-013-007",
+            "firmwareCommit": "768bae0ccb7a474ca5f28f15fb3aec7147c178d5",
+            "firmwareReleaseId": "4b4db70d7dd435c92e3a4785a167a5ef5c58637e61deec9784a65a7a6192fe07",
+            "packageManifestSHA256": "f0e31b0a36ecbd81b82613322bb887cce14c2bd3225e8c4b15df1c31aba85515",
+            "packageZipSHA256": "63790c4c9a90394f2f5461977a470fcc4278ce8213cb136ac3e3c454788eb6f2",
             "api": "88.30",
             "target": 7,
         })
