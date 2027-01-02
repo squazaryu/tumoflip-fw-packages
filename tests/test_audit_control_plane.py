@@ -123,6 +123,7 @@ class AuditControlPlaneTests(unittest.TestCase):
                 503684909,
                 505235834,
                 505361784,
+                507547805,
                 487712240,
             },
         )
@@ -142,7 +143,7 @@ class AuditControlPlaneTests(unittest.TestCase):
                 "fw-packages-dev-031", "fw-packages-stable-007",
                 "fw-packages-dev-032", "fw-packages-dev-033", "fw-packages-dev-034",
                 "fw-packages-dev-035", "fw-packages-dev-036", "fw-packages-dev-037",
-                "fw-packages-dev-038", "fw-packages-dev-039", "fw-packages-dev-040", "fw-packages-dev-041", "fw-packages-dev-042", "fw-packages-dev-047", "fw-packages-dev-048", "fw-packages-dev-049", "fw-packages-dev-050", "fw-packages-dev-051", "fw-packages-dev-052", "fw-packages-dev-053", "fw-packages-dev-054", "fw-packages-dev-055", "fw-packages-dev-057", "fw-packages-dev-058", "fw-packages-dev-059", "fw-packages-dev-060", "fw-packages-dev-061", "fw-packages-stable-008", "fw-packages-stable-009", "fw-packages-stable-010",
+                "fw-packages-dev-038", "fw-packages-dev-039", "fw-packages-dev-040", "fw-packages-dev-041", "fw-packages-dev-042", "fw-packages-dev-047", "fw-packages-dev-048", "fw-packages-dev-049", "fw-packages-dev-050", "fw-packages-dev-051", "fw-packages-dev-052", "fw-packages-dev-053", "fw-packages-dev-054", "fw-packages-dev-055", "fw-packages-dev-057", "fw-packages-dev-058", "fw-packages-dev-059", "fw-packages-dev-060", "fw-packages-dev-061", "fw-packages-stable-008", "fw-packages-stable-009", "fw-packages-stable-010", "fw-packages-stable-011",
             }:
                 self.assertIn("catalogProvenance", item["assets"])
                 self.assertNotIn("migrationProvenance", item["assets"])
@@ -250,6 +251,21 @@ class AuditControlPlaneTests(unittest.TestCase):
         self.assertEqual({key: asset["id"] for key, asset in target["assets"].items()}, {
             "manifest": 910262273, "archive": 910262279,
             "checksums": 910262282, "catalogProvenance": 910262275,
+        })
+
+    def test_stable011_binds_verified_catalog_to_exact_stable014(self) -> None:
+        contract = validate_targets(
+            json.loads((self.root / "contracts/protected-audit-targets.json").read_text())
+        )
+        target = next(item for item in contract["packages"] if item["releaseTag"] == "fw-packages-stable-011")
+        self.assertEqual(target["githubReleaseId"], 507547805)
+        self.assertEqual(target["tagCommit"], "e1ed5f9751b26581f6dbce85efe1d8f378677b0a")
+        self.assertEqual(target["manifestSourceCommit"], "2a175e5734d630c769a522f21f9adaf84dd85c51")
+        self.assertEqual(target["manifestReleaseId"], "ab2112a1bddbd4d9dddff2146c66ca8e5e40f32f0ffe60deb2a13529e024f574")
+        self.assertFalse(target["prerelease"])
+        self.assertEqual({key: asset["id"] for key, asset in target["assets"].items()}, {
+            "manifest": 989330271, "archive": 989330327,
+            "checksums": 989330229, "catalogProvenance": 989330136,
         })
 
     def test_legacy_target_manifest_pins_resolve_dev050_to_dev053(self) -> None:

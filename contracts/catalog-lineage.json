@@ -4,10 +4,10 @@
   "sourceRepository": "squazaryu/tumoflip",
   "channels": {
     "stable": {
-      "currentTag": "fw-packages-stable-010",
-      "currentRevision": 10,
-      "nextNativeRevision": 11,
-      "nextNativeTag": "fw-packages-stable-011",
+      "currentTag": "fw-packages-stable-011",
+      "currentRevision": 11,
+      "nextNativeRevision": 12,
+      "nextNativeTag": "fw-packages-stable-012",
       "seededFromLegacy": false
     },
     "dev": {
