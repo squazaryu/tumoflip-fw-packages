@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "repository": "squazaryu/tumoflip-fw-packages",
-  "generated_at": "2026-12-31T12:54:57+00:00",
+  "generated_at": "2027-01-02T11:38:37+00:00",
   "selection_policy": {
     "auto": "highest compatible active revision",
     "manual": "any compatible active or legacy revision",
@@ -9,7 +9,7 @@
   },
   "channels": {
     "stable": {
-      "current_revision": 10,
+      "current_revision": 11,
       "releases": [
         {
           "revision": 1,
@@ -137,6 +137,23 @@
           "release_id": "af6f6fd42c3910841ec6821f610c04b7cbd64ca907737957b131215cadeae63d",
           "manifest_sha256": "d4ef00d7da3518c1edc4075bc979fd0fa9c6ba360babbd6df5cdef8cdada4c1b",
           "archive_sha256": "e8be1c793e39df5461ea2bb3d45e2b1384c3cb62367c3529afd07cbf4b591e13",
+          "state": "active",
+          "compatibility": {
+            "targets": [
+              7
+            ],
+            "api_majors": [
+              88
+            ]
+          }
+        },
+        {
+          "revision": 11,
+          "tag": "fw-packages-stable-011",
+          "repository": "squazaryu/tumoflip-fw-packages",
+          "release_id": "ab2112a1bddbd4d9dddff2146c66ca8e5e40f32f0ffe60deb2a13529e024f574",
+          "manifest_sha256": "a9007b8b9cc0fa010edb0c9f447d85a16241074321524f1a35e5168df5ba863e",
+          "archive_sha256": "185ba19b6ece9c38b6030e559db5cb4d727d4f34775adfe39422386bbc881702",
           "state": "active",
           "compatibility": {
             "targets": [

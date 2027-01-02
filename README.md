@@ -4,15 +4,14 @@ This repository is the distribution and audit control plane for Tumoflip FAP
 packages. Firmware source and firmware images remain in
 [`squazaryu/tumoflip`](https://github.com/squazaryu/tumoflip).
 
-Current Stable pair: **Stable013 / FW Packages Stable010**, an exact clean
-API88.26/F7 snapshot with144 native payloads plus two preserved publisher data
-files (146 total). The firmware promotes the Dev 012-016 line, including Main Menu
-settings with the local Tumoflip layout, Filter Scout 1.7, iButton RW1990
-low-power write, Read preset restore, NFC/Sub-GHz fixes and flash reductions.
-Install Stable013 firmware/resources first, then Stable010. Compatible existing
-TumoCompanion builds can install the pair; the optional phone panel editor uses
-the existing Feather source. Physical and long-idle acceptance are separate from
-automated release checks. Current Dev packages:
+Current Stable pair: **Stable014 / FW Packages Stable011**, an exact clean
+API88.31/F7 snapshot with145 native payloads (including Remote Analyzer) plus two
+preserved publisher data files (147 total). The firmware promotes the Dev 013-009
+line with the full selected Unleashed 0.9.9 integration, Sub-GHz memory-safe Read
+and hold-Right delete, iButton/NFC/RFID/JS updates, Desktop animations/TV fallback
+and public API 88.31. Install Stable014 firmware/resources first, then Stable011.
+Compatible existing TumoCompanion builds can install the pair. Physical and
+long-idle acceptance are separate from automated release checks. Current Dev packages:
 **Dev061**, a complete 144-file snapshot for exact clean **Dev013-008** /
 commit `a98f67d8c4d02b359e1a865d0221fa65cc69c482` / API 88.30 / F7. Install
 firmware 013-008 first, then Dev061 with **TumoCompanion 1.12.0 or later**
@@ -83,10 +82,10 @@ application source, `fbt`, firmware builds, API checks, and firmware releases.
 Package workflows check out that repository by exact commit and never copy its
 source here.
 
-Stable004 was the first independent stable baseline; current Stable010 is an
-exact Stable013 snapshot. Stable009 remains the Stable012 rollback snapshot,
-Stable008 remains the Stable011 snapshot, and Stable007 remains the Stable010
-snapshot.
+Stable004 was the first independent stable baseline; current Stable011 is an
+exact Stable014 snapshot. Stable010 remains the Stable013 rollback snapshot,
+Stable009 remains the Stable012 snapshot, Stable008 remains the Stable011 snapshot,
+and Stable007 remains the Stable010 snapshot.
 The index retains the
 historical legacy stable001 and dev revisions, so a compatible older package
 can be selected without restoring an old firmware image. Overlay builds start
