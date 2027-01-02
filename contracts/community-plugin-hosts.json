@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "description": "Exact artifact-bound host APIs only; not a protected-app acceptance decision. Unknown or changed private host ABI requires review.",
-  "sourceCommit": "1296a4ea1c43ce039de0641a8cdcecb53edc8def",
+  "sourceCommit": "1ac60961b04170bae424e0d1308455d1ccfb88ac",
   "hosts": {
     "base/Tools/Crypto/totp.fap": {
       "sha256": "bba7ea8070692e473886cb350a6fa6fc847105b72d617e00d1b1c94fba729b06",
@@ -29,6 +29,11 @@
         {
           "communityTag": "29dec2026p3",
           "communityCommit": "1296a4ea1c43ce039de0641a8cdcecb53edc8def",
+          "sha256": "bba7ea8070692e473886cb350a6fa6fc847105b72d617e00d1b1c94fba729b06"
+        },
+        {
+          "communityTag": "31dec2026",
+          "communityCommit": "1ac60961b04170bae424e0d1308455d1ccfb88ac",
           "sha256": "bba7ea8070692e473886cb350a6fa6fc847105b72d617e00d1b1c94fba729b06"
         }
       ],
@@ -95,6 +100,11 @@
         {
           "communityTag": "29dec2026p3",
           "communityCommit": "1296a4ea1c43ce039de0641a8cdcecb53edc8def",
+          "sha256": "638976accf20292edc7a2785a4c3c5080f99f451d3837e5af5bf1489e0388cee"
+        },
+        {
+          "communityTag": "31dec2026",
+          "communityCommit": "1ac60961b04170bae424e0d1308455d1ccfb88ac",
           "sha256": "638976accf20292edc7a2785a4c3c5080f99f451d3837e5af5bf1489e0388cee"
         }
       ],
@@ -185,6 +195,11 @@
         {
           "communityTag": "29dec2026p3",
           "communityCommit": "1296a4ea1c43ce039de0641a8cdcecb53edc8def",
+          "sha256": "cba002c33b6e001c5ca7c6d76fa5eb8d51714a9754dbfa5d4e067b420d002bfc"
+        },
+        {
+          "communityTag": "31dec2026",
+          "communityCommit": "1ac60961b04170bae424e0d1308455d1ccfb88ac",
           "sha256": "cba002c33b6e001c5ca7c6d76fa5eb8d51714a9754dbfa5d4e067b420d002bfc"
         }
       ],
@@ -280,6 +295,11 @@
           "communityTag": "29dec2026p3",
           "communityCommit": "1296a4ea1c43ce039de0641a8cdcecb53edc8def",
           "sha256": "d19caaf11e12a3b941c6c0e2380071556fc873e9efd37c5726bbffc501710688"
+        },
+        {
+          "communityTag": "31dec2026",
+          "communityCommit": "1ac60961b04170bae424e0d1308455d1ccfb88ac",
+          "sha256": "d19caaf11e12a3b941c6c0e2380071556fc873e9efd37c5726bbffc501710688"
         }
       ],
       "sourcePath": "non_catalog_apps/seos/seos_app_api_table_i.h",
@@ -346,6 +366,11 @@
           "communityTag": "29dec2026p3",
           "communityCommit": "1296a4ea1c43ce039de0641a8cdcecb53edc8def",
           "sha256": "501331187853a937bb3d328f3ed7b510f3e7130cc0d883c5296479d3ab19de0d"
+        },
+        {
+          "communityTag": "31dec2026",
+          "communityCommit": "1ac60961b04170bae424e0d1308455d1ccfb88ac",
+          "sha256": "501331187853a937bb3d328f3ed7b510f3e7130cc0d883c5296479d3ab19de0d"
         }
       ],
       "sourcePath": "non_catalog_apps/gta_vi_companion/gta_loading_fal.c",
@@ -358,6 +383,11 @@
         {
           "communityTag": "29dec2026p3",
           "communityCommit": "1296a4ea1c43ce039de0641a8cdcecb53edc8def",
+          "sha256": "2ac81ce65b17aeaed8ec1e3336579371f0398f290b1de06bf5abf8e08db7112b"
+        },
+        {
+          "communityTag": "31dec2026",
+          "communityCommit": "1ac60961b04170bae424e0d1308455d1ccfb88ac",
           "sha256": "2ac81ce65b17aeaed8ec1e3336579371f0398f290b1de06bf5abf8e08db7112b"
         }
       ],
@@ -376,6 +406,67 @@
         "subghz_wardriving_txrx_radio_device_get",
         "subghz_wardriving_txrx_radio_device_is_external_connected",
         "subghz_wardriving_txrx_radio_device_set"
+      ]
+    },
+    "base/NFC/MIFARE/nfc_magic.fap": {
+      "sha256": "4b3685346e0833b4626b285c189f7bbb261cb928b794fcc3f4ce2a13363c3a99",
+      "verifiedArtifacts": [
+        {
+          "communityTag": "31dec2026",
+          "communityCommit": "1ac60961b04170bae424e0d1308455d1ccfb88ac",
+          "sha256": "4b3685346e0833b4626b285c189f7bbb261cb928b794fcc3f4ce2a13363c3a99"
+        }
+      ],
+      "sourcePath": "base_pack/nfc_magic/nfc_magic_api_table.cpp",
+      "sourceSHA256": "97c15cf2155bf09f1d500c23018f8acc5ea95096da7733653c67c4282eb5df52",
+      "exports": [
+        "gen2_check_uid_write",
+        "gen2_find_reset_key",
+        "gen2_find_write_key",
+        "gen4_alloc",
+        "gen4_config_dump_size_is_valid",
+        "gen4_config_get_write_uid_len",
+        "gen4_config_is_shadow_mode_on",
+        "gen4_config_size_is_known",
+        "gen4_copy",
+        "gen4_free",
+        "gen4_get_config_size_or_max",
+        "gen4_get_configuration_name",
+        "gen4_get_uid_len_num",
+        "gen4_password_is_set",
+        "gen4_password_reset",
+        "gen4_reset",
+        "magic_model_add_item",
+        "magic_model_select_item",
+        "magic_model_set_message",
+        "magic_view_commit",
+        "magic_view_get_screen",
+        "mfc_write_plan_get_kept",
+        "nfc_magic_app_blink_start",
+        "nfc_magic_app_blink_stop",
+        "nfc_magic_app_enter_write_uid",
+        "nfc_magic_app_get_card_name",
+        "nfc_magic_app_get_write_uid_len",
+        "nfc_magic_app_is_working",
+        "nfc_magic_app_open_card_menu",
+        "nfc_magic_app_open_screen",
+        "nfc_magic_app_show_card_search",
+        "nfc_magic_app_show_fail",
+        "nfc_magic_app_show_progress",
+        "nfc_magic_app_show_screen",
+        "nfc_magic_app_show_success",
+        "nfc_magic_app_start_job",
+        "nfc_magic_app_stop_job",
+        "nfc_magic_app_switch_to_card_menu",
+        "nfc_magic_app_switch_to_start",
+        "nfc_magic_app_update_progress",
+        "nfc_magic_plan_make",
+        "nfc_magic_text_direct_write",
+        "nfc_magic_text_shadow_mode",
+        "nfc_magic_text_uid",
+        "nfc_magic_uid_patch_mf_classic_block_0",
+        "nfc_magic_uid_patch_mf_ultralight_pages",
+        "uscuid_ul_data_is_writable"
       ]
     }
   },
