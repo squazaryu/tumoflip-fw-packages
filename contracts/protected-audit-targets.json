@@ -3,16 +3,16 @@
   "kind": "protectedAuditTargets",
   "implementation": {
     "repository": "squazaryu/tumoflip",
-    "commit": "53a0b076f3012f27d32c4a543e465883f12b70d3"
+    "commit": "d663f29aa746756cb88a30c16d064cc99df5c5e5"
   },
   "implementations": {
     "stable": {
       "repository": "squazaryu/tumoflip",
-      "commit": "b0ed77e058734012e1e161dc8da6ea4fcc45c73a"
+      "commit": "73059b8854462b759be0b83bda1187a2ffe5aa05"
     },
     "dev": {
       "repository": "squazaryu/tumoflip",
-      "commit": "53a0b076f3012f27d32c4a543e465883f12b70d3"
+      "commit": "d663f29aa746756cb88a30c16d064cc99df5c5e5"
     }
   },
   "packages": [

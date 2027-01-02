@@ -161,11 +161,11 @@ class AuditControlPlaneTests(unittest.TestCase):
                 self.assertIn("migrationProvenance", item["assets"])
         self.assertEqual(
             contract["implementations"]["stable"]["commit"],
-            "b0ed77e058734012e1e161dc8da6ea4fcc45c73a",
+            "73059b8854462b759be0b83bda1187a2ffe5aa05",
         )
         self.assertEqual(
             contract["implementations"]["dev"]["commit"],
-            "53a0b076f3012f27d32c4a543e465883f12b70d3",
+            "d663f29aa746756cb88a30c16d064cc99df5c5e5",
         )
         self.assertEqual(contract["implementation"], contract["implementations"]["dev"])
         firmware = {item["releaseTag"]: item for item in contract["firmware"]}
